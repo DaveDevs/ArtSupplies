@@ -1,4 +1,5 @@
 <script>
+  import { imgSrc } from './graph.js';
   // One work as a clickable tile: its image, or a palette card if we can only link to it.
   let { work, height = null, caption = true, note = '' } = $props();
   const ratio = $derived(work.image ? work.image.w / work.image.h : 0.8);
@@ -6,7 +7,7 @@
 
 <a class="thumb" href="#/w/{work.id}" style:--h={height ? height + 'px' : null} class:fixed={height}>
   {#if work.image}
-    <img src="img/{work.id}-t.webp" alt="{work.title} by {work.artist}" loading="lazy"
+    <img src={imgSrc(work, true)} alt="{work.title} by {work.artist}" loading="lazy"
       style:aspect-ratio={ratio} style:background={work.palette[0]} />
   {:else}
     <div class="card" style:aspect-ratio={height ? 0.8 : 0.8}

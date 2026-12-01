@@ -1,8 +1,10 @@
 <script>
   import Thumb from './Thumb.svelte';
-  import { threads, closest, opposites, random, FACETS, valuesOf } from './graph.js';
+  import { imgSrc, threads, closest, opposites, random, FACETS, valuesOf } from './graph.js';
 
   let { work } = $props();
+  let level = $state('n5');
+  const LEVELS = [['n4', 'National 4'], ['n5', 'National 5'], ['h', 'Higher'], ['ah', 'Advanced Higher']];
   const routes = $derived(threads(work));
   const near = $derived(closest(work));
   const far = $derived(opposites(work));
@@ -27,9 +29,13 @@
     <div class="picture">
       {#if work.image}
         {#key work.id}
-          <img src="img/{work.id}.webp" alt="{work.title} by {work.artist}" width={work.image.w} height={work.image.h} />
+          <img src={imgSrc(work)} alt="{work.title} by {work.artist}" width={work.image.w} height={work.image.h} />
         {/key}
+        {#if work.image.local}
+          <p class="credit">In copyright. Shown on this computer only, for personal study; not part of the published site.</p>
+        {:else}
         <p class="credit">Image: <a href={work.image.sourceUrl} target="_blank" rel="noopener">{work.image.credit || 'Wikimedia Commons'}</a> · {work.image.license}</p>
+        {/if}
       {:else}
         <div class="linkcard" style:background="linear-gradient(160deg, {work.palette.join(', ')})">
           <p>This piece is still in copyright, so we can't show it here. These are its colours.</p>
@@ -58,12 +64,51 @@
 
   <section class="think">
     {#if work.look?.length}
-      <div><h2>Look closely</h2><ul>{#each work.look as q}<li>{q}</li>{/each}</ul></div>
+      <div><h2>First look</h2><p class="hint">Before you read anything else. There are no wrong answers, but give a reason.</p>
+        <ul>{#each work.look as q}<li>{q}</li>{/each}</ul></div>
     {/if}
-    {#if work.try?.length}
-      <div><h2>Try it yourself</h2><ul>{#each work.try as q}<li>{q}</li>{/each}</ul></div>
+    {#if work.dig?.length}
+      <div><h2>Dig deeper</h2><p class="hint">Starting points for your own research.</p>
+        <ul>{#each work.dig as q}<li>{q}</li>{/each}</ul></div>
     {/if}
   </section>
+
+  {#if work.prompts?.length}
+    <section class="guide" data-level={level}>
+      <header>
+        <h2>Study guide</h2>
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected={level === 'n5'} class:on={level === 'n5'} onclick={() => (level = 'n5')}>National 5</button>
+          <button role="tab" aria-selected={level === 'higher'} class:on={level === 'higher'} onclick={() => (level = 'higher')}>Higher</button>
+        </div>
+      </header>
+      <p class="hint">
+        {#if level === 'n5'}The exam prompts that suit this piece best. At National 5 you <b>comment</b>: say what you see, then what effect it has.
+        {:else}The exam prompts that suit this piece best. At Higher you <b>analyse</b>: explain how and why it works, and link it to the influences on the maker.{/if}
+        These are starting notes, not finished answers.
+      </p>
+      <div class="cards">
+        {#each work.prompts as p}
+          <div class="card"><h3>{p.label}</h3><p class="lvl n5">{p.n5}</p><p class="lvl higher">{p.higher}</p></div>
+        {/each}
+        {#if work.influences}
+          <div class="card infl"><h3>{level === 'n5' ? 'Influences' : 'Social, cultural and other influences'}</h3><p>{work.influences}</p></div>
+        {/if}
+      </div>
+    </section>
+  {/if}
+
+  {#if work.tasks && Object.keys(work.tasks).length}
+    <section class="make">
+      <h2>Make</h2>
+      <p class="hint">Things to try on your own in the art room. Pick your level, or stretch to the next one.</p>
+      <div class="cards">
+        {#each LEVELS as [key, name]}
+          {#if work.tasks[key]}<div class="card"><h3>{name}</h3><p>{work.tasks[key]}</p></div>{/if}
+        {/each}
+      </div>
+    </section>
+  {/if}
 
   <section class="next">
     <h2 class="big">Where next?</h2>
@@ -118,6 +163,20 @@
   .think h2 { font-family: var(--serif); font-weight: 500; font-size: 1.4rem; margin: 0 0 10px; }
   .think ul { margin: 0; padding-left: 1.1em; line-height: 1.55; }
   .think li + li { margin-top: 8px; }
+  .hint { color: var(--dim); font-size: .88rem; margin: 0 0 12px; line-height: 1.45; }
+  .hint b { color: var(--ink); }
+  .guide, .make { max-width: 1400px; margin: 40px auto 0; padding: 0 28px; }
+  .guide header { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 6px; }
+  .guide h2, .make h2 { font-family: var(--serif); font-weight: 500; font-size: 1.8rem; margin: 0; }
+  .tabs { display: inline-flex; background: #ffffff12; border-radius: 999px; padding: 3px; }
+  .tabs button { all: unset; cursor: pointer; padding: 6px 16px; border-radius: 999px; font-size: .88rem; color: var(--dim); }
+  .tabs button.on { background: var(--accent); color: #1a1405; font-weight: 650; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .card { background: #ffffff0d; border: 1px solid #ffffff14; border-radius: 10px; padding: 16px 20px; backdrop-filter: blur(6px); }
+  .card h3 { margin: 0 0 8px; font: 600 .72rem var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); display: block; }
+  .card p { margin: 0; line-height: 1.55; font-size: .96rem; }
+  .card.infl { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .guide[data-level='n5'] .lvl.higher, .guide[data-level='higher'] .lvl.n5 { display: none; }
   .next { max-width: 1400px; margin: 54px auto 0; }
   .big { font-family: var(--serif); font-weight: 500; font-size: 2.2rem; margin: 0 28px 6px; }
   .thread { margin-top: 26px; }
@@ -135,6 +194,11 @@
     .next, .actions, .credit a::after { display: none; }
     .hero { grid-template-columns: 1fr 1fr; gap: 20px; padding: 0; }
     .picture img { box-shadow: none; max-height: 45vh; animation: none; }
-    .think > div { border: 1px solid #999; background: none; }
+    .think > div, .card { border: 1px solid #999; background: none; break-inside: avoid; }
+    .tabs { display: none; }
+    .guide[data-level] .lvl { display: block !important; }
+    .lvl.n5::before { content: 'National 5: '; font-weight: 700; }
+    .lvl.higher::before { content: 'Higher: '; font-weight: 700; }
+    .lvl + .lvl { margin-top: 6px; }
   }
 </style>

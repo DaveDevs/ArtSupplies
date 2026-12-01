@@ -1446,10 +1446,10 @@
   "page": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)"
  },
  "cold-dark-matter": {
-  "key": "[\"Cold_Dark_Matter:_An_Exploded_View\",null,null,null,null]",
+  "key": "[null,null,null,null,null]",
   "hosted": false,
-  "reason": "maker still in UK copyright",
-  "page": "https://en.wikipedia.org/wiki/Cornelia_Parker"
+  "reason": "no image source given",
+  "page": null
  },
  "striding-arches": {
   "key": "[null,\"Striding Arch sculpture by Andy Goldsworthy on Colt Hill - geograph.org.uk - 1009011.jpg\",null,true,null]",

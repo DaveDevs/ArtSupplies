@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "data": "node scripts/build-data.mjs",
+    "data:local": "node scripts/fetch-local-images.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"

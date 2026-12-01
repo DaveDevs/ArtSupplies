@@ -212,6 +212,31 @@ const cache = JSON.parse(await fs.readFile(CACHE, 'utf8').catch(() => '{}'));
 await fs.mkdir(IMG_DIR, { recursive: true });
 await fs.mkdir(path.dirname(OUT), { recursive: true });
 
+// --- study notes ------------------------------------------------------------
+// data/study/*.md, one block per work:
+//   ## work-id
+//   dig: a research question            (repeatable)
+//   n4: / n5: / h: / ah:  a making task for that level
+//   Colour: National 5 statement || Higher statement     (any SQA prompt as the label)
+//   Influences: social, cultural and other influences
+const STUDY_DIR = path.join(root, 'data/study');
+const study = {};
+for (const f of (await fs.readdir(STUDY_DIR).catch(() => [])).filter((n) => n.endsWith('.md')).sort()) {
+  let cur = null;
+  for (const raw of (await fs.readFile(path.join(STUDY_DIR, f), 'utf8')).split('\n')) {
+    const line = raw.trim();
+    if (line.startsWith('## ')) { cur = study[line.slice(3).trim()] = { dig: [], tasks: {}, prompts: [], influences: '' }; continue; }
+    const m = line.match(/^([^:]{1,40}):\s*(.+)$/);
+    if (!cur || !m) continue;
+    const [, label, text] = m;
+    const key = label.toLowerCase();
+    if (key === 'dig') cur.dig.push(text);
+    else if (['n4', 'n5', 'h', 'ah'].includes(key)) cur.tasks[key] = text;
+    else if (key === 'influences') cur.influences = text;
+    else { const [n5, higher] = text.split('||').map((t) => t.trim()); cur.prompts.push({ label, n5, higher: higher ?? n5 }); }
+  }
+}
+
 const ids = new Set();
 const out = [];
 for (const work of works) {
@@ -236,6 +261,7 @@ for (const work of works) {
   const { wiki, commons, host, palette: _p, ...rest } = work;
   out.push({
     ...rest,
+    ...(study[work.id] ?? {}),
     era: era(work.year),
     colours: coloursFromPalette(palette),
     palette: palette.map((p) => p.hex),
@@ -245,5 +271,8 @@ for (const work of works) {
 }
 
 await fs.writeFile(OUT, JSON.stringify(out));
+const noStudy = out.filter((w) => !study[w.id]).map((w) => w.id);
+if (noStudy.length) console.log(`No study notes yet for: ${noStudy.join(', ')}`);
+for (const id of Object.keys(study)) if (!ids.has(id)) console.log(`Study notes for unknown work: ${id}`);
 const hosted = out.filter((w) => w.image).length;
 console.log(`\n${out.length} works: ${hosted} with images, ${out.length - hosted} link-out cards -> ${path.relative(root, OUT)}`);

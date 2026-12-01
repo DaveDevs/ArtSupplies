@@ -1,216 +1,2135 @@
 [
-{"id":"two-fridas","title":"The Two Fridas","artist":"Frida Kahlo","born":1907,"died":1954,"year":1939,"place":"Mexico","area":"expressive","category":"Painting","genre":["Portraiture"],"materials":["Oil paint"],"technique":["Smooth blending"],"style":["Surrealism"],"elements":["Colour","Shape","Line"],"mood":["Unsettling","Melancholy"],"themes":["Identity","The body","Love"],"size":"173 × 173 cm","where":"Museo de Arte Moderno, Mexico City","wiki":"The_Two_Fridas","host":false,"palette":["#5d6d7e","#e8e4da","#8b1e2d","#2e5a3c","#c9a36b"],
-"about":"Painted as her marriage to Diego Rivera ended, Kahlo shows herself twice: one Frida in a European dress, one in traditional Mexican clothes. Their exposed hearts are joined by a single vein, and only one of them is still loved.",
-"look":["Compare the two costumes. What might each one say about her identity?","How do the stormy sky and the blood affect the mood and atmosphere?","What social and cultural influences can you see: Mexico, illness, her marriage?"],
-"try":["Make a double self-portrait showing two sides of yourself, joined by one object.","Use clothing, not facial expression, to show who someone is."]},
-
-{"id":"guernica","title":"Guernica","artist":"Pablo Picasso","born":1881,"died":1973,"year":1937,"place":"Spain","area":"expressive","category":"Painting","genre":["Figure composition"],"materials":["Oil paint"],"technique":["Flat colour"],"style":["Cubism"],"elements":["Tone","Shape","Line"],"mood":["Dramatic","Unsettling"],"themes":["Conflict","Politics & protest","Animals"],"size":"349 × 777 cm","where":"Museo Reina Sofía, Madrid","wiki":"Guernica_(Picasso)","palette":["#1c1c1e","#5c5f66","#a9abb0","#ecebe6"],
-"about":"Picasso's answer to the bombing of a Basque town during the Spanish Civil War. Nearly eight metres wide and painted only in black, white and grey like a newspaper photograph, it shows people and animals torn apart.",
-"look":["Why might Picasso have used no colour at all?","How does the scale change the impact? Imagine standing in front of it.","How do the broken, overlapping shapes add to the feeling of chaos?"],
-"try":["Respond to a news story using only black, white and grey.","Draw a figure from several viewpoints at once and combine them."]},
-
-{"id":"starry-night","title":"The Starry Night","artist":"Vincent van Gogh","born":1853,"died":1890,"year":1889,"place":"France","area":"expressive","category":"Painting","genre":["Landscape"],"materials":["Oil paint"],"technique":["Impasto","Directional brushstrokes"],"style":["Post-Impressionism"],"elements":["Line","Colour","Texture"],"mood":["Dramatic","Mysterious","Energetic"],"themes":["Nature","Night","Dreams"],"size":"74 × 92 cm","where":"Museum of Modern Art, New York","wiki":"The_Starry_Night",
-"about":"Painted from memory in a hospital room, this is a sky felt rather than seen. Thick strokes of paint swirl like wind or water, while the village below sleeps in straight, quiet lines.",
-"look":["Follow the direction of the brushstrokes. How do they create movement?","How does the thick paint (impasto) add texture and energy?","Compare the sky with the village. Why are they painted so differently?"],
-"try":["Paint a view from your window using only short, visible strokes that follow the forms.","Use complementary colours (blue and orange) to make a night scene glow."]},
-
-{"id":"great-wave","title":"The Great Wave off Kanagawa","artist":"Katsushika Hokusai","born":1760,"died":1849,"year":1831,"yearLabel":"c.1831","place":"Japan","area":"expressive","category":"Printmaking","genre":["Landscape"],"materials":["Paper","Ink"],"technique":["Woodblock printing","Flat colour"],"style":["Ukiyo-e"],"elements":["Line","Shape","Colour"],"mood":["Dramatic","Powerful"],"themes":["Nature","Water","Work"],"size":"26 × 38 cm","wiki":"The_Great_Wave_off_Kanagawa",
-"about":"A wave like a claw about to crash onto three fishing boats, with tiny Mount Fuji watching from the distance. Printed from carved wooden blocks using a new, vivid Prussian blue imported from Europe.",
-"look":["How has Hokusai used line to describe the foam? What does it remind you of?","Look at the scale of wave, boats and mountain. What is the effect?","How do the flat colours and outlines differ from a European painting of the sea?"],
-"try":["Design a print of extreme weather using outline and three flat colours.","Play with scale: make something small look huge by where you place it."]},
-
-{"id":"pearl-earring","title":"Girl with a Pearl Earring","artist":"Johannes Vermeer","born":1632,"died":1675,"year":1665,"yearLabel":"c.1665","place":"Netherlands","area":"expressive","category":"Painting","genre":["Portraiture"],"materials":["Oil paint"],"technique":["Glazing","Smooth blending"],"style":["Dutch Golden Age"],"elements":["Tone","Colour"],"mood":["Calm","Mysterious"],"themes":["Identity","Light","Women"],"size":"44 × 39 cm","where":"Mauritshuis, The Hague","wiki":"Girl_with_a_Pearl_Earring",
-"about":"Nobody knows who she is. Against a dark background, light falls on a turning face, parted lips and a pearl made from just two dabs of paint. The blue was ground from lapis lazuli, worth more than gold.",
-"look":["Where is the light coming from? How does tone create form in the face?","How does the plain dark background affect the mood?","What does her pose and expression communicate to you?"],
-"try":["Photograph or draw a portrait lit from one side against a dark background.","Paint a highlight with a single confident mark."]},
-
-{"id":"scream","title":"The Scream","artist":"Edvard Munch","born":1863,"died":1944,"year":1893,"place":"Norway","area":"expressive","category":"Painting","genre":["Figure composition","Landscape"],"materials":["Tempera","Pastel"],"technique":["Directional brushstrokes"],"style":["Expressionism"],"elements":["Line","Colour"],"mood":["Unsettling","Dramatic"],"themes":["Identity","Dreams","Health & wellbeing"],"size":"91 × 74 cm","where":"National Museum, Oslo","wiki":"The_Scream",
-"about":"Munch described walking at sunset and sensing 'an infinite scream passing through nature'. The whole landscape bends around the figure, as if the anxiety has leaked out into the world.",
-"look":["How do the wavy lines contrast with the straight bridge? What does each suggest?","What effect do the clashing oranges and blues have on the mood?","Is the figure screaming, or hearing a scream? What makes you think so?"],
-"try":["Draw a place so that the lines and colours show how you felt there.","Distort a self-portrait to express one strong emotion."]},
-
-{"id":"basket-of-apples","title":"The Basket of Apples","artist":"Paul Cézanne","born":1839,"died":1906,"year":1893,"yearLabel":"c.1893","place":"France","area":"expressive","category":"Painting","genre":["Still life"],"materials":["Oil paint"],"technique":["Directional brushstrokes"],"style":["Post-Impressionism"],"elements":["Form","Colour","Shape"],"mood":["Calm"],"themes":["Everyday life","Food"],"where":"Art Institute of Chicago","wiki":"The_Basket_of_Apples",
-"about":"Look closely and nothing quite lines up: the table edge breaks, the bottle leans, the basket tips. Cézanne painted each object from a slightly different viewpoint, and opened the door to Cubism.",
-"look":["Find the places where the perspective is 'wrong'. Why might that be deliberate?","How do patches of warm and cool colour build the form of each apple?","How has the cloth been used in the composition?"],
-"try":["Set up a still life and draw each object from a different position in one picture.","Model fruit using colour changes instead of black shading."]},
-
-{"id":"composition-viii","title":"Composition VIII","artist":"Wassily Kandinsky","born":1866,"died":1944,"year":1923,"place":"Germany","area":"expressive","category":"Painting","genre":["Abstract"],"materials":["Oil paint"],"technique":["Flat colour"],"style":["Abstract","Bauhaus"],"elements":["Shape","Line","Colour"],"mood":["Energetic","Playful"],"themes":["Music & dance","Geometry"],"size":"140 × 201 cm","where":"Guggenheim Museum, New York","commons":"Vassily Kandinsky, 1923 - Composition 8, huile sur toile, 140 cm x 201 cm, Musée Guggenheim, New York.jpg",
-"about":"Kandinsky believed colours and shapes could be heard like music. Painted while he taught at the Bauhaus, this is a kind of visual orchestra of circles, triangles and lines with no subject at all.",
-"look":["If this were music, what would it sound like? Which shapes are loud?","How has the artist balanced the composition without symmetry?","Does a painting need subject matter to communicate something?"],
-"try":["Listen to a piece of music and draw it using only geometric shapes and line.","Make a balanced abstract composition from cut coloured paper."]},
-
-{"id":"mondrian","title":"Composition with Red, Blue and Yellow","artist":"Piet Mondrian","born":1872,"died":1944,"year":1930,"place":"Netherlands","area":"expressive","category":"Painting","genre":["Abstract"],"materials":["Oil paint"],"technique":["Flat colour"],"style":["De Stijl","Abstract"],"elements":["Colour","Line","Shape"],"mood":["Calm","Powerful"],"themes":["Geometry"],"where":"Kunsthaus Zürich","wiki":"Composition_with_Red,_Blue_and_Yellow",
-"about":"Mondrian stripped painting down to what he saw as its essentials: straight black lines, white space and the three primary colours. Every line was moved again and again until the balance felt exactly right.",
-"look":["The big red square is off-centre. How is it balanced by the rest?","Are all the black lines the same thickness? Do they all reach the edge?","How has this style influenced design you see today?"],
-"try":["Simplify a drawing of a tree or building in five steps until only lines and blocks remain.","Design a balanced asymmetrical layout with one large and two small blocks of colour."]},
-
-{"id":"the-kiss","title":"The Kiss","artist":"Gustav Klimt","born":1862,"died":1918,"year":1908,"yearLabel":"1907–08","place":"Austria","area":"expressive","category":"Painting","genre":["Figure composition"],"materials":["Oil paint","Gold"],"technique":["Gilding","Flat colour"],"style":["Art Nouveau","Symbolism"],"elements":["Pattern","Colour","Shape"],"mood":["Calm","Elegant"],"themes":["Love","The body"],"size":"180 × 180 cm","where":"Belvedere, Vienna","wiki":"The_Kiss_(Klimt)",
-"about":"Two lovers wrapped in a single golden shape. Klimt, a goldsmith's son, pressed real gold leaf onto the canvas. Only faces, hands and feet are painted realistically; everything else dissolves into pattern.",
-"look":["Compare the patterns on the two robes. What might rectangles and circles stand for?","How does the gold affect the visual impact and mood?","Which parts are realistic and which are flat? Why mix the two?"],
-"try":["Paint two figures as one shape, telling them apart only by pattern.","Add metallic paint, foil or collage to a portrait."]},
-
-{"id":"skating-minister","title":"The Skating Minister","artist":"Henry Raeburn","born":1756,"died":1823,"year":1795,"yearLabel":"c.1795","place":"Scotland","area":"expressive","category":"Painting","genre":["Portraiture"],"materials":["Oil paint"],"technique":["Smooth blending"],"style":["Romanticism"],"elements":["Shape","Tone"],"mood":["Calm","Playful"],"themes":["Everyday life","Movement","Identity"],"where":"Scottish National Gallery, Edinburgh","wiki":"The_Skating_Minister",
-"about":"The Reverend Robert Walker glides across Duddingston Loch, arms folded, perfectly balanced and perfectly serious. One of Scotland's best-loved paintings, it turns a dignified minister into a dark, graceful silhouette.",
-"look":["How does the dark figure stand out against the pale, misty background?","What does the pose tell you about his character?","Look for the skate marks on the ice. Why include them?"],
-"try":["Paint someone you know doing their hobby as a strong silhouette on a pale ground.","Capture a moving figure in a single balanced pose."]},
-
-{"id":"peploe-apples","title":"Still Life: Apples and Jar","artist":"Samuel John Peploe","born":1871,"died":1935,"year":1914,"yearLabel":"c.1912–16","place":"Scotland","area":"expressive","category":"Painting","genre":["Still life"],"materials":["Oil paint"],"technique":["Directional brushstrokes","Flat colour"],"style":["Scottish Colourists","Post-Impressionism"],"elements":["Colour","Shape","Line"],"mood":["Joyful","Calm"],"themes":["Everyday life","Food"],"commons":"Samuel Peploe - Still life- apples and jar - Google Art Project.jpg",
-"about":"Peploe came back from Paris to Edinburgh full of Cézanne and Matisse. He spent days arranging a few objects, then painted them in bold outlines and bright, clean colour, searching for the 'perfect' still life.",
-"look":["How have dark outlines been used around the objects?","Where can you see the influence of Cézanne?","How do warm and cold colours work together in the composition?"],
-"try":["Arrange three objects on a patterned cloth and paint them with strong outlines and no blending.","Limit yourself to a restricted palette of four colours plus white."]},
-
-{"id":"catterline-in-winter","title":"Catterline in Winter","artist":"Joan Eardley","born":1921,"died":1963,"year":1963,"place":"Scotland","area":"expressive","category":"Painting","genre":["Landscape","Built environment"],"materials":["Oil paint"],"technique":["Impasto","Painting outdoors"],"style":["Expressionism"],"elements":["Texture","Tone","Colour"],"mood":["Melancholy","Powerful"],"themes":["Nature","Weather","Community"],"where":"National Galleries of Scotland","wiki":"Joan_Eardley","palette":["#3b3f46","#8a8f8c","#d9d6cc","#6b5a3e","#b0462f"],
-"about":"Eardley painted the fishing village of Catterline outdoors in all weathers, sometimes tying her board down against the gale. The paint is thick and urgent, with a pale moon hanging over a huddle of cottages in the snow.",
-"look":["How does the thick, rough paint suggest the weather?","How has a limited range of colour been used to create atmosphere?","What can you tell about the artist's working methods from the surface?"],
-"try":["Paint outdoors in bad weather for twenty minutes without stopping to tidy up.","Mix sand, grass or sawdust into paint to build a textured landscape."]},
-
-{"id":"heroic-dosser","title":"The Heroic Dosser","artist":"Peter Howson","born":1958,"year":1987,"place":"Scotland","area":"expressive","category":"Painting","genre":["Portraiture","Figure composition"],"materials":["Oil paint"],"technique":["Impasto"],"style":["Figurative","Expressionism"],"elements":["Form","Tone","Line"],"mood":["Powerful","Dramatic"],"themes":["City","Status","The body","Community"],"where":"National Galleries of Scotland","wiki":"Peter_Howson","palette":["#2a2622","#6e4b35","#b08a63","#3d4a5c"],
-"about":"A homeless man from Glasgow's East End, painted like a classical hero. Howson gives him huge muscles and a low viewpoint so that he towers over us, gripping a railing as if climbing out of the dark.",
-"look":["How does the low viewpoint change how we see this man?","How has strong tone been used to exaggerate form and muscle?","Why call someone society ignores 'heroic'?"],
-"try":["Draw someone ordinary from below, lit dramatically, to make them monumental.","Exaggerate the hands in a portrait to show a person's working life."]},
-
-{"id":"propped","title":"Propped","artist":"Jenny Saville","born":1970,"year":1992,"place":"Scotland","area":"expressive","category":"Painting","genre":["Portraiture"],"materials":["Oil paint"],"technique":["Impasto"],"style":["Figurative"],"elements":["Form","Colour","Texture"],"mood":["Powerful","Unsettling"],"themes":["The body","Identity","Women"],"size":"213 × 183 cm","wiki":"Jenny_Saville","palette":["#d9b8a3","#b77b6b","#7a5c58","#e9e2d8"],
-"about":"Painted for her degree show at Glasgow School of Art, this huge self-portrait looks down at us from a stool. Flesh is painted in thick slabs of pink, blue and yellow, with mirror-writing scratched across the surface.",
-"look":["How does the scale and the viewpoint from below affect you?","Look at the range of colours used for skin. How many can you find?","How does this challenge the way women's bodies are usually shown?"],
-"try":["Paint a small area of skin on a large scale using at least six colours.","Scratch text into wet paint (sgraffito) to add another layer of meaning."]},
-
-{"id":"cakes","title":"Cakes","artist":"Wayne Thiebaud","born":1920,"died":2021,"year":1963,"place":"USA","area":"expressive","category":"Painting","genre":["Still life"],"materials":["Oil paint"],"technique":["Impasto"],"style":["Pop Art"],"elements":["Colour","Pattern","Texture"],"mood":["Joyful","Calm"],"themes":["Food","Popular culture","Everyday life"],"where":"National Gallery of Art, Washington","wiki":"Wayne_Thiebaud","palette":["#f3ead9","#f2b5a7","#8ec3d6","#e9c75b","#6b4a3a"],
-"about":"Rows of cakes on stands, painted from memory in paint as thick as icing. Thiebaud lined them up like products in a shop window and gave their shadows unexpected edges of blue and orange.",
-"look":["How has thick paint been used to imitate the subject matter itself?","What colours can you find in the shadows?","How does repetition affect the composition?"],
-"try":["Paint sweets or cakes using a palette knife so the paint behaves like icing.","Line up five similar objects and paint coloured shadows."]},
-
-{"id":"marilyn-diptych","title":"Marilyn Diptych","artist":"Andy Warhol","born":1928,"died":1987,"year":1962,"place":"USA","area":"expressive","category":"Printmaking","genre":["Portraiture"],"materials":["Acrylic paint","Ink"],"technique":["Screen printing","Repetition"],"style":["Pop Art"],"elements":["Colour","Pattern","Tone"],"mood":["Melancholy","Playful"],"themes":["Popular culture","Identity","Memory","Women"],"size":"205 × 289 cm","where":"Tate","wiki":"Marilyn_Diptych","palette":["#f08a1c","#f2d03b","#3fb6b2","#111111","#d9d9d9"],
-"about":"Fifty copies of one publicity photo, made just after Marilyn Monroe died. On the left she is bright as a sweet wrapper; on the right she smudges and fades away in black and white.",
-"look":["What happens to a face when it is repeated fifty times?","Compare the two halves. What might the fading stand for?","Why use a mechanical process like screen printing for a portrait?"],
-"try":["Print or photocopy one portrait many times and alter each copy.","Make a two-part artwork showing the public and private sides of a famous person."]},
-
-{"id":"a-bigger-splash","title":"A Bigger Splash","artist":"David Hockney","born":1937,"year":1967,"place":"England","area":"expressive","category":"Painting","genre":["Built environment"],"materials":["Acrylic paint"],"technique":["Flat colour"],"style":["Pop Art"],"elements":["Shape","Colour","Line"],"mood":["Calm","Playful"],"themes":["Water","Home","Everyday life"],"size":"243 × 244 cm","where":"Tate","wiki":"A_Bigger_Splash","palette":["#3aa0d5","#f0c9a0","#e8e2d0","#c96f5a","#2d6ea3"],
-"about":"A split second that took two weeks to paint. Everything in this Californian scene is flat, still and rolled on smoothly, except the splash, painted with tiny brushes. Whoever dived in has vanished.",
-"look":["How do the flat areas of colour contrast with the splash?","How do horizontals, verticals and the diagonal diving board organise the composition?","Who do you think is missing from the picture?"],
-"try":["Paint a moment of movement in a scene where everything else is flat and still.","Use masking tape to make perfectly crisp edges in a painting of a building."]},
-
-{"id":"basquiat-skull","title":"Untitled (Skull)","artist":"Jean-Michel Basquiat","born":1960,"died":1988,"year":1981,"place":"USA","area":"expressive","category":"Painting","genre":["Portraiture"],"materials":["Acrylic paint","Oil stick"],"technique":["Mark-making","Layering"],"style":["Neo-Expressionism","Street art"],"elements":["Line","Colour","Texture"],"mood":["Energetic","Unsettling"],"themes":["Identity","The body","City"],"where":"The Broad, Los Angeles","wiki":"Untitled_(Skull)","palette":["#1e63b0","#e8b92e","#c9352b","#111111","#e9e3d5"],
-"about":"Part head, part skull, part map of a city. Basquiat began as a graffiti writer in New York, and his paintings keep that speed: scribbled, crossed out and stitched together like an anatomy drawing gone wild.",
-"look":["How many kinds of mark can you find?","Is this a living face or a skull? What makes it feel like both?","What influence of street art and graffiti can you see?"],
-"try":["Draw a head as if you could see inside it, using oil pastel over paint.","Work fast: layer drawing, writing and crossing-out without rubbing anything out."]},
-
-{"id":"persistence-of-memory","title":"The Persistence of Memory","artist":"Salvador Dalí","born":1904,"died":1989,"year":1931,"place":"Spain","area":"expressive","category":"Painting","genre":["Landscape","Fantasy and imagination"],"materials":["Oil paint"],"technique":["Smooth blending"],"style":["Surrealism"],"elements":["Form","Tone","Colour"],"mood":["Mysterious","Unsettling"],"themes":["Dreams","Memory","Time"],"size":"24 × 33 cm","where":"Museum of Modern Art, New York","wiki":"The_Persistence_of_Memory","palette":["#c79a4a","#4a6c8c","#3a2a1c","#e6d9b8"],
-"about":"Soft watches melt over a dream version of the Catalan coast. Dalí painted impossible things with precise, almost photographic detail, which is what makes them so disturbing. The painting is barely bigger than a sheet of A4.",
-"look":["Why paint something impossible in such a realistic style?","How does the empty landscape and long shadow affect the atmosphere?","Does it surprise you how small it is? Does scale matter?"],
-"try":["Draw a hard object as if it were soft, or a soft one as if it were hard.","Combine two unrelated objects in a realistic setting from your own area."]},
-
-{"id":"hiroshige-shower","title":"Sudden Shower over Shin-Ōhashi Bridge and Atake","artist":"Utagawa Hiroshige","born":1797,"died":1858,"year":1857,"place":"Japan","area":"expressive","category":"Printmaking","genre":["Built environment","Landscape"],"materials":["Paper","Ink"],"technique":["Woodblock printing","Flat colour"],"style":["Ukiyo-e"],"elements":["Line","Tone","Shape"],"mood":["Calm","Melancholy"],"themes":["Weather","City","Everyday life","Water"],"wiki":"Sudden_Shower_over_Shin-Ōhashi_bridge_and_Atake",
-"about":"People caught in a downpour hurry across a wooden bridge. The rain is hundreds of fine black lines cut into two separate blocks at slightly different angles. Van Gogh loved this print so much he copied it in oils.",
-"look":["How do the diagonal lines of rain and the angle of the bridge work together?","How has graded tone (dark to light) been used in the sky and water?","We look down from above. What does this viewpoint add?"],
-"try":["Make a print or drawing where weather is shown purely through line.","Draw a familiar street from a high viewpoint with tiny figures."]},
-
-{"id":"durer-rhinoceros","title":"The Rhinoceros","artist":"Albrecht Dürer","born":1471,"died":1528,"year":1515,"place":"Germany","area":"expressive","category":"Printmaking","genre":["Animal study"],"materials":["Paper","Ink"],"technique":["Woodcut","Cross-hatching"],"style":["Renaissance"],"elements":["Line","Texture","Pattern"],"mood":["Powerful","Playful"],"themes":["Animals","Travel","Fantasy"],"wiki":"Dürer's_Rhinoceros",
-"about":"Dürer never saw a rhinoceros. He worked from a written description and someone else's sketch, and imagined an animal wearing riveted plates of armour. For 300 years Europeans believed this was what one looked like.",
-"look":["How many different textures and patterns has Dürer made with line alone?","Which parts are wrong? Why might it look like armour?","How does the animal fill the frame?"],
-"try":["Ask a friend to describe an animal you can't see, and draw it from their words.","Fill an animal outline with as many different line patterns as you can invent."]},
-
-{"id":"woman-with-dead-child","title":"Woman with Dead Child","artist":"Käthe Kollwitz","born":1867,"died":1945,"year":1903,"place":"Germany","area":"expressive","category":"Printmaking","genre":["Figure composition"],"materials":["Paper","Ink"],"technique":["Etching","Cross-hatching"],"style":["Expressionism"],"elements":["Tone","Line","Form"],"mood":["Melancholy","Powerful"],"themes":["Love","Conflict","The body","Memory"],"wiki":"Woman_with_Dead_Child",
-"about":"A mother folds herself around her child like an animal. Kollwitz used herself and her seven-year-old son Peter as the models. Eleven years later, Peter was killed in the First World War.",
-"look":["How have the two bodies been combined into a single form?","How does heavy tone and rough line carry the emotion?","There is no setting at all. Why?"],
-"try":["Draw two figures as one solid shape with no background.","Use charcoal and an eraser to pull a figure out of darkness."]},
-
-{"id":"vitruvian-man","title":"Vitruvian Man","artist":"Leonardo da Vinci","born":1452,"died":1519,"year":1490,"yearLabel":"c.1490","place":"Italy","area":"expressive","category":"Drawing","genre":["Figure study"],"materials":["Paper","Ink"],"technique":["Pen and ink","Cross-hatching"],"style":["Renaissance"],"elements":["Line","Shape"],"mood":["Calm","Elegant"],"themes":["The body","Geometry","Science"],"where":"Gallerie dell'Accademia, Venice","wiki":"Vitruvian_Man",
-"about":"Half art, half science experiment. Leonardo tests an ancient Roman idea that a perfectly proportioned body fits inside both a circle and a square, and surrounds it with notes in his mirror handwriting.",
-"look":["How has one figure been drawn in two poses at once?","What is the relationship between the drawing and the writing?","How does line alone suggest three-dimensional form?"],
-"try":["Measure your own proportions (arm span, height, head) and make a diagram drawing.","Draw a figure in two overlapping poses to show movement."]},
-
-{"id":"david","title":"David","artist":"Michelangelo","born":1475,"died":1564,"year":1504,"yearLabel":"1501–04","place":"Italy","area":"expressive","category":"Sculpture","genre":["Figure study"],"materials":["Marble"],"technique":["Carving"],"style":["Renaissance"],"elements":["Form","Tone","Texture"],"mood":["Powerful","Calm"],"themes":["The body","Myth & story","Conflict"],"size":"517 cm tall","where":"Galleria dell'Accademia, Florence","wiki":"David_(Michelangelo)",
-"about":"Carved from a single block of marble that other sculptors had rejected, when Michelangelo was 26. He shows David before the fight with Goliath, not after: tense, watchful, the sling over his shoulder.",
-"look":["Where is the weight of the body? How does the pose (contrapposto) suggest he could move?","How does light falling on the marble reveal form?","The hands and head are slightly too big. Why might that be?"],
-"try":["Carve a figure from soap or plaster by taking material away.","Draw a classmate standing with their weight on one leg and notice how the body tilts."]},
-
-{"id":"little-dancer","title":"Little Dancer Aged Fourteen","artist":"Edgar Degas","born":1834,"died":1917,"year":1881,"yearLabel":"1878–81","place":"France","area":"expressive","category":"Sculpture","genre":["Figure study","Portraiture"],"materials":["Bronze","Fabric"],"technique":["Casting","Mixed media"],"style":["Impressionism"],"elements":["Form","Texture"],"mood":["Calm","Melancholy"],"themes":["Music & dance","Work","Women","The body"],"wiki":"Little_Dancer_of_Fourteen_Years",
-"about":"Marie van Goethem was a young ballet student from a poor family. Degas modelled her in wax and dressed her in a real tutu, real ribbon and real hair, which horrified critics in 1881. The bronzes were cast after his death.",
-"look":["What does her pose tell you about how she feels?","What is the effect of combining real fabric with sculpture?","Why were people shocked by an ordinary working girl as a subject?"],
-"try":["Model a figure in clay or wire and add real fabric or found materials.","Sketch someone waiting or resting rather than performing."]},
-
-{"id":"angel-of-the-north","title":"Angel of the North","artist":"Antony Gormley","born":1950,"year":1998,"place":"England","area":"expressive","category":"Sculpture","genre":["Site-specific art","Figure study"],"materials":["Steel"],"technique":["Welding","Fabrication"],"style":["Contemporary"],"elements":["Form","Shape","Texture"],"mood":["Powerful","Calm"],"themes":["The body","Community","Work","Memory"],"size":"20 m tall, 54 m wide","where":"Gateshead","wiki":"Angel_of_the_North","publicSpace":true,
-"about":"Standing on the site of an old coal mine, the Angel is built from the same weathering steel as ships and bridges, a nod to the industries the north-east lost. The wings tilt slightly forward, like an embrace.",
-"look":["How does the location add to the meaning?","Why choose steel that rusts? How does the texture and colour suit the subject?","How does it feel to see a human figure at this scale?"],
-"try":["Design a sculpture for a specific place near you that says something about its history.","Make a maquette (small model) from card and photograph it from below to look huge."]},
-
-{"id":"kelpies","title":"The Kelpies","artist":"Andy Scott","born":1964,"year":2013,"place":"Scotland","area":"expressive","category":"Sculpture","genre":["Site-specific art","Animal study"],"materials":["Steel"],"technique":["Welding","Fabrication"],"style":["Contemporary"],"elements":["Form","Shape","Pattern"],"mood":["Powerful","Dramatic"],"themes":["Animals","Myth & story","Work","Water"],"size":"30 m tall","where":"The Helix, Falkirk","wiki":"The_Kelpies","publicSpace":true,
-"about":"Two horse heads the height of a ten-storey building, each a skin of stainless-steel plates over a steel skeleton. Named after shape-shifting water spirits, they also honour the heavy horses that pulled Scotland's canal barges.",
-"look":["How do the separate steel plates describe muscle and form?","How do the sculptures change with the light and the weather?","Why were horses chosen for this location?"],
-"try":["Build an animal head from overlapping card plates on a wire frame.","Research a local legend and design a monument for it."]},
-
-{"id":"paolozzi-newton","title":"Newton","artist":"Eduardo Paolozzi","born":1924,"died":2005,"year":1995,"place":"Scotland","area":"expressive","category":"Sculpture","genre":["Site-specific art","Figure study"],"materials":["Bronze"],"technique":["Casting","Assemblage"],"style":["Pop Art","Contemporary"],"elements":["Form","Shape"],"mood":["Powerful","Mysterious"],"themes":["Science","Machines","The body","Geometry"],"where":"British Library, London","wiki":"Newton_(Paolozzi)","publicSpace":true,
-"about":"Leith-born Paolozzi took William Blake's picture of Isaac Newton and rebuilt him as part man, part machine. The body is sliced and bolted together at the joints, bent over a pair of dividers measuring the universe.",
-"look":["Where does the figure look human and where mechanical?","What does the pose suggest about concentration?","How has an artwork from 200 years earlier influenced this one?"],
-"try":["Take a figure from an old painting and rebuild it in 3D from boxes and junk.","Draw a person as a machine, with visible joints, bolts and sections."]},
-
-{"id":"benin-bronzes","title":"Benin Bronze Plaque","artist":"Edo court artists","year":1550,"yearLabel":"16th–17th century","place":"Nigeria","area":"expressive","category":"Sculpture","genre":["Figure composition"],"materials":["Brass"],"technique":["Casting","Relief"],"style":["Benin court style"],"elements":["Form","Pattern","Texture"],"mood":["Powerful"],"themes":["Status","Conflict","Identity","Memory"],"wiki":"Benin_Bronzes",
-"about":"Hundreds of cast brass plaques once covered the pillars of the royal palace in Benin City, recording its kings and history. British troops looted them in 1897, and many museums are now returning them.",
-"look":["How is the most important figure made to stand out?","How has surface pattern been used on clothing and background?","Who should own these works today, and why?"],
-"try":["Make a relief tile in clay showing an important person, using size to show status.","Press patterns into a clay slab with found objects."]},
-
-{"id":"migrant-mother","title":"Migrant Mother","artist":"Dorothea Lange","born":1895,"died":1965,"year":1936,"place":"USA","area":"expressive","category":"Photography","genre":["Portraiture"],"materials":["Photographic print"],"technique":["Black and white photography"],"style":["Documentary"],"elements":["Tone","Form"],"mood":["Melancholy","Powerful"],"themes":["Work","Community","Women","Politics & protest"],"wiki":"Migrant_Mother","host":true,
-"about":"Florence Owens Thompson, aged 32, with three of her children in a pea-pickers' camp during the Great Depression. Lange was working for the US government, and the photograph prompted emergency food aid within days.",
-"look":["Why do you think the children have turned their faces away?","Where does the mother's gaze go? What does her hand at her chin suggest?","Can a photograph change things? How?"],
-"try":["Take a black and white portrait that tells a story without showing the whole face.","Photograph hands to say something about a person's life."]},
-
-{"id":"untitled-film-still-21","title":"Untitled Film Still #21","artist":"Cindy Sherman","born":1954,"year":1978,"place":"USA","area":"expressive","category":"Photography","genre":["Portraiture"],"materials":["Photographic print"],"technique":["Black and white photography","Staged photography"],"style":["Postmodern"],"elements":["Tone","Shape"],"mood":["Mysterious","Unsettling"],"themes":["Identity","Popular culture","Women","City"],"wiki":"Untitled_Film_Stills","palette":["#1b1b1b","#6f6f6f","#bdbdbd","#efefef"],
-"about":"It looks like a frame from a 1950s film, but the film doesn't exist. Sherman is the photographer, actress, costume designer and director, playing a young woman newly arrived in the big city.",
-"look":["What story do you imagine is happening just outside the frame?","How do the low viewpoint and the tall buildings affect the mood?","Is this a self-portrait if she is playing someone else?"],
-"try":["Stage and photograph a 'still' from a film that was never made, starring yourself.","Use costume and location to become a stereotype, then question it."]},
-
-{"id":"sunflower-seeds","title":"Sunflower Seeds","artist":"Ai Weiwei","born":1957,"year":2010,"place":"China","area":"expressive","category":"Installation","genre":["Installation"],"materials":["Porcelain"],"technique":["Hand painting","Repetition"],"style":["Contemporary","Conceptual"],"elements":["Texture","Pattern"],"mood":["Calm","Powerful"],"themes":["Politics & protest","Work","Community","Identity"],"where":"Tate","wiki":"Sunflower_Seeds_(artwork)","palette":["#8f8f8a","#5c5b57","#c2c0b8","#2e2d2b"],
-"about":"One hundred million sunflower seeds covering the floor of Tate Modern, every one made of porcelain and painted by hand by 1,600 people in the Chinese city of Jingdezhen. From a distance, a grey carpet. Up close, each one unique.",
-"look":["How does the meaning change between seeing the whole and one seed?","What might it say about individuals and crowds, or 'Made in China'?","Does it matter that the artist didn't make them himself?"],
-"try":["Make one small object a hundred times by hand and display them as a mass.","Organise a class to each make one piece of a single large artwork."]},
-
-{"id":"cold-dark-matter","title":"Cold Dark Matter: An Exploded View","artist":"Cornelia Parker","born":1956,"year":1991,"place":"England","area":"expressive","category":"Installation","genre":["Installation","Assemblage"],"materials":["Wood","Found objects"],"technique":["Assemblage","Suspension"],"style":["Contemporary","Conceptual"],"elements":["Tone","Shape","Form"],"mood":["Dramatic","Mysterious"],"themes":["Memory","Science","Home","Conflict"],"where":"Tate","wiki":"Cold_Dark_Matter:_An_Exploded_View","palette":["#0f0f10","#5a4630","#c8a56a","#f1e6c8"],
-"about":"Parker asked the British Army to blow up a garden shed full of ordinary belongings, then hung every fragment on wires around a single light bulb. The explosion is frozen, and the walls fill with shadows.",
-"look":["How important are the shadows and the lighting to the work?","What does a garden shed stand for? Why destroy one?","How do you feel walking around something that seems to be mid-explosion?"],
-"try":["Take apart a broken object and suspend the pieces as an 'exploded' sculpture.","Light a small sculpture from inside and draw only its shadows."]},
-
-{"id":"striding-arches","title":"Striding Arches","artist":"Andy Goldsworthy","born":1956,"year":2008,"yearLabel":"2005–08","place":"Scotland","area":"expressive","category":"Sculpture","genre":["Site-specific art","Landscape"],"materials":["Stone"],"technique":["Dry-stone construction","Land art"],"style":["Land art","Contemporary"],"elements":["Form","Shape","Texture"],"mood":["Calm","Mysterious"],"themes":["Nature","Travel","Memory","Time"],"where":"Cairnhead, Dumfries and Galloway","commons":"Striding Arch sculpture by Andy Goldsworthy on Colt Hill - geograph.org.uk - 1009011.jpg","viewUrl":"https://en.wikipedia.org/wiki/Andy_Goldsworthy","publicSpace":true,
-"about":"Red sandstone arches stand on hilltops around a remote glen, each within sight of the others. Built without mortar, each stone holding up the next, they echo the Scots who emigrated and the arches Goldsworthy built abroad.",
-"look":["How does the arch relate to the shape of the hills around it?","What holds it up? How is the technique part of the meaning?","How will weather and time change the work?"],
-"try":["Make a sculpture outdoors using only what you find there, and photograph it.","Balance or stack natural materials and record how long the work lasts."]},
-
-{"id":"girl-with-balloon","title":"Girl with Balloon","artist":"Banksy","year":2002,"place":"England","area":"expressive","category":"Painting","genre":["Street art","Figure composition"],"materials":["Spray paint"],"technique":["Stencil"],"style":["Street art"],"elements":["Shape","Tone","Colour"],"mood":["Melancholy","Playful"],"themes":["Love","City","Politics & protest","Childhood"],"wiki":"Girl_with_Balloon","palette":["#e9e7e2","#1a1a1a","#c8102e","#8c8c8c"],
-"about":"A black stencilled girl reaches for (or lets go of) a red heart-shaped balloon. It first appeared on a wall by a London bridge. In 2018 a framed copy shredded itself the moment it was sold at auction.",
-"look":["Is she losing the balloon or setting it free? What makes you think so?","Why is the balloon the only colour?","Does it change the meaning whether this is on a street wall or in a gallery?"],
-"try":["Cut a stencil of a figure and add a single object in one bright colour.","Design a piece of street art for a specific wall in your town, and explain why there."]},
-
-{"id":"tar-beach","title":"Tar Beach","artist":"Faith Ringgold","born":1930,"died":2024,"year":1988,"place":"USA","area":"expressive","category":"Textiles","genre":["Figure composition","Built environment"],"materials":["Acrylic paint","Fabric"],"technique":["Quilting","Mixed media"],"style":["Narrative art"],"elements":["Pattern","Colour","Shape"],"mood":["Joyful","Calm"],"themes":["Childhood","City","Dreams","Community","Identity"],"where":"Guggenheim Museum, New York","wiki":"Tar_Beach","palette":["#1c2b5a","#c9462c","#e9c46a","#3e7c59","#f1e9da"],
-"about":"A story quilt about hot summer nights on a Harlem rooftop. While the adults play cards, eight-year-old Cassie flies over the George Washington Bridge and claims the city as her own. The border is pieced from patterned fabric.",
-"look":["How does the patchwork border change how you read the painted centre?","Why make a painting as a quilt? What traditions does it connect to?","How are text and image combined to tell a story?"],
-"try":["Paint a childhood memory and frame it with a border of collaged fabric or patterned paper.","Write a short story around the edge of a picture."]},
-
-{"id":"travelers-among-mountains","title":"Travelers Among Mountains and Streams","artist":"Fan Kuan","died":1030,"year":1000,"yearLabel":"c.1000","place":"China","area":"expressive","category":"Painting","genre":["Landscape"],"materials":["Ink","Silk"],"technique":["Ink wash","Mark-making"],"style":["Song dynasty landscape"],"elements":["Tone","Texture","Line"],"mood":["Calm","Powerful","Mysterious"],"themes":["Nature","Travel","Belief"],"size":"206 × 103 cm","where":"National Palace Museum, Taipei","commons":"Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
-"about":"A wall of mountain fills two-thirds of a two-metre silk scroll. Look hard at the bottom right and you find a mule train, tiny as ants. Fan Kuan lived as a hermit in the mountains he painted.",
-"look":["Find the travellers. What does their scale say about people and nature?","How have small 'raindrop' brush marks built the texture of rock?","How does the band of mist create depth?"],
-"try":["Paint a landscape in ink using only one colour and many dilutions.","Hide a tiny figure in a huge landscape drawing."]},
-
-{"id":"bayeux-tapestry","title":"Bayeux Tapestry","artist":"Unknown English embroiderers","year":1075,"yearLabel":"c.1070s","place":"England","area":"expressive","category":"Textiles","genre":["Figure composition"],"materials":["Wool","Linen"],"technique":["Embroidery"],"style":["Romanesque","Narrative art"],"elements":["Line","Colour","Pattern"],"mood":["Dramatic","Energetic"],"themes":["Conflict","Myth & story","Memory","Politics & protest"],"size":"About 70 m long","where":"Bayeux, France","wiki":"Bayeux_Tapestry",
-"about":"Not a tapestry but an embroidery: seventy metres of linen stitched in wool, telling the Norman conquest of England in 1066 like a giant comic strip, with captions, borders and more than 600 people.",
-"look":["How is the story made to flow from one scene to the next?","How has stitched line been used to show movement in horses and soldiers?","Whose side of the story is this? How can you tell?"],
-"try":["Tell yesterday as a long strip in ten scenes with no gaps between them.","Use only four thread or pen colours to draw a crowded action scene."]},
-
-{"id":"surprised","title":"Surprised!","artist":"Henri Rousseau","born":1844,"died":1910,"year":1891,"place":"France","area":"expressive","category":"Painting","genre":["Landscape","Fantasy and imagination"],"materials":["Oil paint"],"technique":["Layering","Flat colour"],"style":["Naïve art"],"elements":["Pattern","Colour","Shape"],"mood":["Dramatic","Playful"],"themes":["Animals","Nature","Weather","Dreams"],"where":"National Gallery, London","wiki":"Tiger_in_a_Tropical_Storm",
-"about":"Rousseau was a toll collector who never left France. His jungle was invented from visits to the botanical gardens in Paris and pictures in books, built up leaf by leaf in layer upon layer of green.",
-"look":["How many different greens and leaf shapes can you find?","How is the storm shown? Look for the rain and lightning.","Rousseau had no art training. Does it show, and does it matter?"],
-"try":["Draw houseplants and garden weeds, then enlarge them into a jungle with one hidden animal.","Mix ten different greens and use them all in one painting."]},
-
-{"id":"movement-in-squares","title":"Movement in Squares","artist":"Bridget Riley","born":1931,"year":1961,"place":"England","area":"expressive","category":"Painting","genre":["Abstract"],"materials":["Tempera"],"technique":["Flat colour","Repetition"],"style":["Op Art","Abstract"],"elements":["Pattern","Shape","Tone"],"mood":["Energetic","Unsettling"],"themes":["Movement","Geometry"],"wiki":"Bridget_Riley","palette":["#0b0b0b","#f5f5f2","#0b0b0b","#f5f5f2"],
-"about":"A simple chessboard, except the squares get narrower and narrower towards a point where the surface seems to fold in on itself. Nothing moves, but your eyes insist that it does.",
-"look":["Where does the surface seem to bend? How has that been done with flat shapes?","How does it feel to look at for a long time?","Why might black and white be more powerful here than colour?"],
-"try":["Rule a grid where one measurement shrinks step by step, and fill it as a chequerboard.","Create an optical illusion using only repeated stripes or circles."]},
-
-{"id":"the-snail","title":"The Snail","artist":"Henri Matisse","born":1869,"died":1954,"year":1953,"place":"France","area":"expressive","category":"Collage","genre":["Abstract"],"materials":["Paper","Gouache"],"technique":["Collage","Cut-outs"],"style":["Fauvism","Abstract"],"elements":["Colour","Shape"],"mood":["Joyful","Playful"],"themes":["Nature","Animals","Health & wellbeing"],"size":"287 × 288 cm","where":"Tate","wiki":"The_Snail","host":false,"palette":["#e8772e","#2e8b57","#2a4d9b","#d43d5a","#f2c12e","#f4f0e6"],
-"about":"Too ill to stand at an easel, Matisse began 'painting with scissors'. Assistants coloured sheets of paper, he cut them, and they pinned the pieces where he pointed. The blocks spiral round like a snail's shell.",
-"look":["Can you find the spiral? What else suggests a snail?","Which colours are complementary, and what happens where they meet?","How did illness change the way Matisse worked?"],
-"try":["Paint your own papers, then cut and arrange them to suggest an animal with no drawing.","Make a large collaborative collage directed by one person who isn't allowed to touch it."]},
-
-{"id":"progress-of-a-soul","title":"The Progress of a Soul: The Entrance","artist":"Phoebe Anna Traquair","born":1852,"died":1936,"year":1895,"place":"Scotland","area":"expressive","category":"Textiles","genre":["Figure composition","Fantasy and imagination"],"materials":["Silk","Gold","Linen"],"technique":["Embroidery"],"style":["Arts and Crafts","Symbolism"],"elements":["Pattern","Colour","Line"],"mood":["Joyful","Elegant"],"themes":["Belief","Nature","Myth & story","Animals"],"where":"National Galleries of Scotland","commons":"Phoebe Anna Traquair - The Progress of a Soul- The Entrance - Google Art Project.jpg",
-"about":"The first of four huge panels that took Traquair seven years to stitch in silk and gold thread. A young man in an animal skin plays his harp in a garden crammed with birds, beasts and flowers. She was the first woman elected to the Royal Scottish Academy.",
-"look":["How does stitched thread create colour and shine differently from paint?","How has every part of the space been filled with pattern?","What might the story be? What clues suggest innocence or happiness?"],
-"try":["Design the first panel of a four-part story about growing up.","Fill a figure's background completely with drawn plants and animals from life."]}
+ {
+  "id": "two-fridas",
+  "title": "The Two Fridas",
+  "artist": "Frida Kahlo",
+  "born": 1907,
+  "died": 1954,
+  "year": 1939,
+  "place": "Mexico",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Smooth blending"
+  ],
+  "style": [
+   "Surrealism"
+  ],
+  "elements": [
+   "Colour",
+   "Shape",
+   "Line"
+  ],
+  "mood": [
+   "Unsettling",
+   "Melancholy"
+  ],
+  "themes": [
+   "Identity",
+   "The body",
+   "Love"
+  ],
+  "size": "173 × 173 cm",
+  "where": "Museo de Arte Moderno, Mexico City",
+  "wiki": "The_Two_Fridas",
+  "host": false,
+  "palette": [
+   "#5d6d7e",
+   "#e8e4da",
+   "#8b1e2d",
+   "#2e5a3c",
+   "#c9a36b"
+  ],
+  "about": "Painted as her marriage to Diego Rivera ended, Kahlo shows herself twice: one Frida in a European dress, one in traditional Mexican clothes. Their exposed hearts are joined by a single vein, and only one of them is still loved.",
+  "look": [
+   "Compare the two costumes. What might each one say about her identity?",
+   "How do the stormy sky and the blood affect the mood and atmosphere?",
+   "What social and cultural influences can you see: Mexico, illness, her marriage?"
+  ]
+ },
+ {
+  "id": "guernica",
+  "title": "Guernica",
+  "artist": "Pablo Picasso",
+  "born": 1881,
+  "died": 1973,
+  "year": 1937,
+  "place": "Spain",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Figure composition"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Flat colour"
+  ],
+  "style": [
+   "Cubism"
+  ],
+  "elements": [
+   "Tone",
+   "Shape",
+   "Line"
+  ],
+  "mood": [
+   "Dramatic",
+   "Unsettling"
+  ],
+  "themes": [
+   "Conflict",
+   "Politics & protest",
+   "Animals"
+  ],
+  "size": "349 × 777 cm",
+  "where": "Museo Reina Sofía, Madrid",
+  "wiki": "Guernica_(Picasso)",
+  "palette": [
+   "#1c1c1e",
+   "#5c5f66",
+   "#a9abb0",
+   "#ecebe6"
+  ],
+  "about": "Picasso's answer to the bombing of a Basque town during the Spanish Civil War. Nearly eight metres wide and painted only in black, white and grey like a newspaper photograph, it shows people and animals torn apart.",
+  "look": [
+   "Why might Picasso have used no colour at all?",
+   "How does the scale change the impact? Imagine standing in front of it.",
+   "How do the broken, overlapping shapes add to the feeling of chaos?"
+  ]
+ },
+ {
+  "id": "starry-night",
+  "title": "The Starry Night",
+  "artist": "Vincent van Gogh",
+  "born": 1853,
+  "died": 1890,
+  "year": 1889,
+  "place": "France",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Landscape"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Impasto",
+   "Directional brushstrokes"
+  ],
+  "style": [
+   "Post-Impressionism"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Texture"
+  ],
+  "mood": [
+   "Dramatic",
+   "Mysterious",
+   "Energetic"
+  ],
+  "themes": [
+   "Nature",
+   "Night",
+   "Dreams"
+  ],
+  "size": "74 × 92 cm",
+  "where": "Museum of Modern Art, New York",
+  "wiki": "The_Starry_Night",
+  "about": "Painted from memory in a hospital room, this is a sky felt rather than seen. Thick strokes of paint swirl like wind or water, while the village below sleeps in straight, quiet lines.",
+  "look": [
+   "Follow the direction of the brushstrokes. How do they create movement?",
+   "How does the thick paint (impasto) add texture and energy?",
+   "Compare the sky with the village. Why are they painted so differently?"
+  ]
+ },
+ {
+  "id": "great-wave",
+  "title": "The Great Wave off Kanagawa",
+  "artist": "Katsushika Hokusai",
+  "born": 1760,
+  "died": 1849,
+  "year": 1831,
+  "yearLabel": "c.1831",
+  "place": "Japan",
+  "area": "expressive",
+  "category": "Printmaking",
+  "genre": [
+   "Landscape"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Woodblock printing",
+   "Flat colour"
+  ],
+  "style": [
+   "Ukiyo-e"
+  ],
+  "elements": [
+   "Line",
+   "Shape",
+   "Colour"
+  ],
+  "mood": [
+   "Dramatic",
+   "Powerful"
+  ],
+  "themes": [
+   "Nature",
+   "Water",
+   "Work"
+  ],
+  "size": "26 × 38 cm",
+  "wiki": "The_Great_Wave_off_Kanagawa",
+  "about": "A wave like a claw about to crash onto three fishing boats, with tiny Mount Fuji watching from the distance. Printed from carved wooden blocks using a new, vivid Prussian blue imported from Europe.",
+  "look": [
+   "How has Hokusai used line to describe the foam? What does it remind you of?",
+   "Look at the scale of wave, boats and mountain. What is the effect?",
+   "How do the flat colours and outlines differ from a European painting of the sea?"
+  ]
+ },
+ {
+  "id": "pearl-earring",
+  "title": "Girl with a Pearl Earring",
+  "artist": "Johannes Vermeer",
+  "born": 1632,
+  "died": 1675,
+  "year": 1665,
+  "yearLabel": "c.1665",
+  "place": "Netherlands",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Glazing",
+   "Smooth blending"
+  ],
+  "style": [
+   "Dutch Golden Age"
+  ],
+  "elements": [
+   "Tone",
+   "Colour"
+  ],
+  "mood": [
+   "Calm",
+   "Mysterious"
+  ],
+  "themes": [
+   "Identity",
+   "Light",
+   "Women"
+  ],
+  "size": "44 × 39 cm",
+  "where": "Mauritshuis, The Hague",
+  "wiki": "Girl_with_a_Pearl_Earring",
+  "about": "Nobody knows who she is. Against a dark background, light falls on a turning face, parted lips and a pearl made from just two dabs of paint. The blue was ground from lapis lazuli, worth more than gold.",
+  "look": [
+   "Where is the light coming from? How does tone create form in the face?",
+   "How does the plain dark background affect the mood?",
+   "What does her pose and expression communicate to you?"
+  ]
+ },
+ {
+  "id": "scream",
+  "title": "The Scream",
+  "artist": "Edvard Munch",
+  "born": 1863,
+  "died": 1944,
+  "year": 1893,
+  "place": "Norway",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Figure composition",
+   "Landscape"
+  ],
+  "materials": [
+   "Tempera",
+   "Pastel"
+  ],
+  "technique": [
+   "Directional brushstrokes"
+  ],
+  "style": [
+   "Expressionism"
+  ],
+  "elements": [
+   "Line",
+   "Colour"
+  ],
+  "mood": [
+   "Unsettling",
+   "Dramatic"
+  ],
+  "themes": [
+   "Identity",
+   "Dreams",
+   "Health & wellbeing"
+  ],
+  "size": "91 × 74 cm",
+  "where": "National Museum, Oslo",
+  "wiki": "The_Scream",
+  "about": "Munch described walking at sunset and sensing 'an infinite scream passing through nature'. The whole landscape bends around the figure, as if the anxiety has leaked out into the world.",
+  "look": [
+   "How do the wavy lines contrast with the straight bridge? What does each suggest?",
+   "What effect do the clashing oranges and blues have on the mood?",
+   "Is the figure screaming, or hearing a scream? What makes you think so?"
+  ]
+ },
+ {
+  "id": "basket-of-apples",
+  "title": "The Basket of Apples",
+  "artist": "Paul Cézanne",
+  "born": 1839,
+  "died": 1906,
+  "year": 1893,
+  "yearLabel": "c.1893",
+  "place": "France",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Still life"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Directional brushstrokes"
+  ],
+  "style": [
+   "Post-Impressionism"
+  ],
+  "elements": [
+   "Form",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Calm"
+  ],
+  "themes": [
+   "Everyday life",
+   "Food"
+  ],
+  "where": "Art Institute of Chicago",
+  "wiki": "The_Basket_of_Apples",
+  "about": "Look closely and nothing quite lines up: the table edge breaks, the bottle leans, the basket tips. Cézanne painted each object from a slightly different viewpoint, and opened the door to Cubism.",
+  "look": [
+   "Find the places where the perspective is 'wrong'. Why might that be deliberate?",
+   "How do patches of warm and cool colour build the form of each apple?",
+   "How has the cloth been used in the composition?"
+  ]
+ },
+ {
+  "id": "composition-viii",
+  "title": "Composition VIII",
+  "artist": "Wassily Kandinsky",
+  "born": 1866,
+  "died": 1944,
+  "year": 1923,
+  "place": "Germany",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Abstract"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Flat colour"
+  ],
+  "style": [
+   "Abstract",
+   "Bauhaus"
+  ],
+  "elements": [
+   "Shape",
+   "Line",
+   "Colour"
+  ],
+  "mood": [
+   "Energetic",
+   "Playful"
+  ],
+  "themes": [
+   "Music & dance",
+   "Geometry"
+  ],
+  "size": "140 × 201 cm",
+  "where": "Guggenheim Museum, New York",
+  "commons": "Vassily Kandinsky, 1923 - Composition 8, huile sur toile, 140 cm x 201 cm, Musée Guggenheim, New York.jpg",
+  "about": "Kandinsky believed colours and shapes could be heard like music. Painted while he taught at the Bauhaus, this is a kind of visual orchestra of circles, triangles and lines with no subject at all.",
+  "look": [
+   "If this were music, what would it sound like? Which shapes are loud?",
+   "How has the artist balanced the composition without symmetry?",
+   "Does a painting need subject matter to communicate something?"
+  ]
+ },
+ {
+  "id": "mondrian",
+  "title": "Composition with Red, Blue and Yellow",
+  "artist": "Piet Mondrian",
+  "born": 1872,
+  "died": 1944,
+  "year": 1930,
+  "place": "Netherlands",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Abstract"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Flat colour"
+  ],
+  "style": [
+   "De Stijl",
+   "Abstract"
+  ],
+  "elements": [
+   "Colour",
+   "Line",
+   "Shape"
+  ],
+  "mood": [
+   "Calm",
+   "Powerful"
+  ],
+  "themes": [
+   "Geometry"
+  ],
+  "where": "Kunsthaus Zürich",
+  "wiki": "Composition_with_Red,_Blue_and_Yellow",
+  "about": "Mondrian stripped painting down to what he saw as its essentials: straight black lines, white space and the three primary colours. Every line was moved again and again until the balance felt exactly right.",
+  "look": [
+   "The big red square is off-centre. How is it balanced by the rest?",
+   "Are all the black lines the same thickness? Do they all reach the edge?",
+   "How has this style influenced design you see today?"
+  ]
+ },
+ {
+  "id": "the-kiss",
+  "title": "The Kiss",
+  "artist": "Gustav Klimt",
+  "born": 1862,
+  "died": 1918,
+  "year": 1908,
+  "yearLabel": "1907–08",
+  "place": "Austria",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Figure composition"
+  ],
+  "materials": [
+   "Oil paint",
+   "Gold"
+  ],
+  "technique": [
+   "Gilding",
+   "Flat colour"
+  ],
+  "style": [
+   "Art Nouveau",
+   "Symbolism"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Calm",
+   "Elegant"
+  ],
+  "themes": [
+   "Love",
+   "The body"
+  ],
+  "size": "180 × 180 cm",
+  "where": "Belvedere, Vienna",
+  "wiki": "The_Kiss_(Klimt)",
+  "about": "Two lovers wrapped in a single golden shape. Klimt, a goldsmith's son, pressed real gold leaf onto the canvas. Only faces, hands and feet are painted realistically; everything else dissolves into pattern.",
+  "look": [
+   "Compare the patterns on the two robes. What might rectangles and circles stand for?",
+   "How does the gold affect the visual impact and mood?",
+   "Which parts are realistic and which are flat? Why mix the two?"
+  ]
+ },
+ {
+  "id": "skating-minister",
+  "title": "The Skating Minister",
+  "artist": "Henry Raeburn",
+  "born": 1756,
+  "died": 1823,
+  "year": 1795,
+  "yearLabel": "c.1795",
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Smooth blending"
+  ],
+  "style": [
+   "Romanticism"
+  ],
+  "elements": [
+   "Shape",
+   "Tone"
+  ],
+  "mood": [
+   "Calm",
+   "Playful"
+  ],
+  "themes": [
+   "Everyday life",
+   "Movement",
+   "Identity"
+  ],
+  "where": "Scottish National Gallery, Edinburgh",
+  "wiki": "The_Skating_Minister",
+  "about": "The Reverend Robert Walker glides across Duddingston Loch, arms folded, perfectly balanced and perfectly serious. One of Scotland's best-loved paintings, it turns a dignified minister into a dark, graceful silhouette.",
+  "look": [
+   "How does the dark figure stand out against the pale, misty background?",
+   "What does the pose tell you about his character?",
+   "Look for the skate marks on the ice. Why include them?"
+  ]
+ },
+ {
+  "id": "peploe-apples",
+  "title": "Still Life: Apples and Jar",
+  "artist": "Samuel John Peploe",
+  "born": 1871,
+  "died": 1935,
+  "year": 1914,
+  "yearLabel": "c.1912–16",
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Still life"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Directional brushstrokes",
+   "Flat colour"
+  ],
+  "style": [
+   "Scottish Colourists",
+   "Post-Impressionism"
+  ],
+  "elements": [
+   "Colour",
+   "Shape",
+   "Line"
+  ],
+  "mood": [
+   "Joyful",
+   "Calm"
+  ],
+  "themes": [
+   "Everyday life",
+   "Food"
+  ],
+  "commons": "Samuel Peploe - Still life- apples and jar - Google Art Project.jpg",
+  "about": "Peploe came back from Paris to Edinburgh full of Cézanne and Matisse. He spent days arranging a few objects, then painted them in bold outlines and bright, clean colour, searching for the 'perfect' still life.",
+  "look": [
+   "How have dark outlines been used around the objects?",
+   "Where can you see the influence of Cézanne?",
+   "How do warm and cold colours work together in the composition?"
+  ]
+ },
+ {
+  "id": "catterline-in-winter",
+  "title": "Catterline in Winter",
+  "artist": "Joan Eardley",
+  "born": 1921,
+  "died": 1963,
+  "year": 1963,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Landscape",
+   "Built environment"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Impasto",
+   "Painting outdoors"
+  ],
+  "style": [
+   "Expressionism"
+  ],
+  "elements": [
+   "Texture",
+   "Tone",
+   "Colour"
+  ],
+  "mood": [
+   "Melancholy",
+   "Powerful"
+  ],
+  "themes": [
+   "Nature",
+   "Weather",
+   "Community"
+  ],
+  "where": "National Galleries of Scotland",
+  "wiki": "Joan_Eardley",
+  "palette": [
+   "#3b3f46",
+   "#8a8f8c",
+   "#d9d6cc",
+   "#6b5a3e",
+   "#b0462f"
+  ],
+  "about": "Eardley painted the fishing village of Catterline outdoors in all weathers, sometimes tying her board down against the gale. The paint is thick and urgent, with a pale moon hanging over a huddle of cottages in the snow.",
+  "look": [
+   "How does the thick, rough paint suggest the weather?",
+   "How has a limited range of colour been used to create atmosphere?",
+   "What can you tell about the artist's working methods from the surface?"
+  ]
+ },
+ {
+  "id": "heroic-dosser",
+  "title": "The Heroic Dosser",
+  "artist": "Peter Howson",
+  "born": 1958,
+  "year": 1987,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture",
+   "Figure composition"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Impasto"
+  ],
+  "style": [
+   "Figurative",
+   "Expressionism"
+  ],
+  "elements": [
+   "Form",
+   "Tone",
+   "Line"
+  ],
+  "mood": [
+   "Powerful",
+   "Dramatic"
+  ],
+  "themes": [
+   "City",
+   "Status",
+   "The body",
+   "Community"
+  ],
+  "where": "National Galleries of Scotland",
+  "wiki": "Peter_Howson",
+  "palette": [
+   "#2a2622",
+   "#6e4b35",
+   "#b08a63",
+   "#3d4a5c"
+  ],
+  "about": "A homeless man from Glasgow's East End, painted like a classical hero. Howson gives him huge muscles and a low viewpoint so that he towers over us, gripping a railing as if climbing out of the dark.",
+  "look": [
+   "How does the low viewpoint change how we see this man?",
+   "How has strong tone been used to exaggerate form and muscle?",
+   "Why call someone society ignores 'heroic'?"
+  ]
+ },
+ {
+  "id": "propped",
+  "title": "Propped",
+  "artist": "Jenny Saville",
+  "born": 1970,
+  "year": 1992,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Impasto"
+  ],
+  "style": [
+   "Figurative"
+  ],
+  "elements": [
+   "Form",
+   "Colour",
+   "Texture"
+  ],
+  "mood": [
+   "Powerful",
+   "Unsettling"
+  ],
+  "themes": [
+   "The body",
+   "Identity",
+   "Women"
+  ],
+  "size": "213 × 183 cm",
+  "wiki": "Jenny_Saville",
+  "palette": [
+   "#d9b8a3",
+   "#b77b6b",
+   "#7a5c58",
+   "#e9e2d8"
+  ],
+  "about": "Painted for her degree show at Glasgow School of Art, this huge self-portrait looks down at us from a stool. Flesh is painted in thick slabs of pink, blue and yellow, with mirror-writing scratched across the surface.",
+  "look": [
+   "How does the scale and the viewpoint from below affect you?",
+   "Look at the range of colours used for skin. How many can you find?",
+   "How does this challenge the way women's bodies are usually shown?"
+  ]
+ },
+ {
+  "id": "cakes",
+  "title": "Cakes",
+  "artist": "Wayne Thiebaud",
+  "born": 1920,
+  "died": 2021,
+  "year": 1963,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Still life"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Impasto"
+  ],
+  "style": [
+   "Pop Art"
+  ],
+  "elements": [
+   "Colour",
+   "Pattern",
+   "Texture"
+  ],
+  "mood": [
+   "Joyful",
+   "Calm"
+  ],
+  "themes": [
+   "Food",
+   "Popular culture",
+   "Everyday life"
+  ],
+  "where": "National Gallery of Art, Washington",
+  "wiki": "Wayne_Thiebaud",
+  "palette": [
+   "#f3ead9",
+   "#f2b5a7",
+   "#8ec3d6",
+   "#e9c75b",
+   "#6b4a3a"
+  ],
+  "about": "Rows of cakes on stands, painted from memory in paint as thick as icing. Thiebaud lined them up like products in a shop window and gave their shadows unexpected edges of blue and orange.",
+  "look": [
+   "How has thick paint been used to imitate the subject matter itself?",
+   "What colours can you find in the shadows?",
+   "How does repetition affect the composition?"
+  ]
+ },
+ {
+  "id": "marilyn-diptych",
+  "title": "Marilyn Diptych",
+  "artist": "Andy Warhol",
+  "born": 1928,
+  "died": 1987,
+  "year": 1962,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Printmaking",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Acrylic paint",
+   "Ink"
+  ],
+  "technique": [
+   "Screen printing",
+   "Repetition"
+  ],
+  "style": [
+   "Pop Art"
+  ],
+  "elements": [
+   "Colour",
+   "Pattern",
+   "Tone"
+  ],
+  "mood": [
+   "Melancholy",
+   "Playful"
+  ],
+  "themes": [
+   "Popular culture",
+   "Identity",
+   "Memory",
+   "Women"
+  ],
+  "size": "205 × 289 cm",
+  "where": "Tate",
+  "wiki": "Marilyn_Diptych",
+  "palette": [
+   "#f08a1c",
+   "#f2d03b",
+   "#3fb6b2",
+   "#111111",
+   "#d9d9d9"
+  ],
+  "about": "Fifty copies of one publicity photo, made just after Marilyn Monroe died. On the left she is bright as a sweet wrapper; on the right she smudges and fades away in black and white.",
+  "look": [
+   "What happens to a face when it is repeated fifty times?",
+   "Compare the two halves. What might the fading stand for?",
+   "Why use a mechanical process like screen printing for a portrait?"
+  ]
+ },
+ {
+  "id": "a-bigger-splash",
+  "title": "A Bigger Splash",
+  "artist": "David Hockney",
+  "born": 1937,
+  "year": 1967,
+  "place": "England",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Built environment"
+  ],
+  "materials": [
+   "Acrylic paint"
+  ],
+  "technique": [
+   "Flat colour"
+  ],
+  "style": [
+   "Pop Art"
+  ],
+  "elements": [
+   "Shape",
+   "Colour",
+   "Line"
+  ],
+  "mood": [
+   "Calm",
+   "Playful"
+  ],
+  "themes": [
+   "Water",
+   "Home",
+   "Everyday life"
+  ],
+  "size": "243 × 244 cm",
+  "where": "Tate",
+  "wiki": "A_Bigger_Splash",
+  "palette": [
+   "#3aa0d5",
+   "#f0c9a0",
+   "#e8e2d0",
+   "#c96f5a",
+   "#2d6ea3"
+  ],
+  "about": "A split second that took two weeks to paint. Everything in this Californian scene is flat, still and rolled on smoothly, except the splash, painted with tiny brushes. Whoever dived in has vanished.",
+  "look": [
+   "How do the flat areas of colour contrast with the splash?",
+   "How do horizontals, verticals and the diagonal diving board organise the composition?",
+   "Who do you think is missing from the picture?"
+  ]
+ },
+ {
+  "id": "basquiat-skull",
+  "title": "Untitled (Skull)",
+  "artist": "Jean-Michel Basquiat",
+  "born": 1960,
+  "died": 1988,
+  "year": 1981,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Acrylic paint",
+   "Oil stick"
+  ],
+  "technique": [
+   "Mark-making",
+   "Layering"
+  ],
+  "style": [
+   "Neo-Expressionism",
+   "Street art"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Texture"
+  ],
+  "mood": [
+   "Energetic",
+   "Unsettling"
+  ],
+  "themes": [
+   "Identity",
+   "The body",
+   "City"
+  ],
+  "where": "The Broad, Los Angeles",
+  "wiki": "Untitled_(Skull)",
+  "palette": [
+   "#1e63b0",
+   "#e8b92e",
+   "#c9352b",
+   "#111111",
+   "#e9e3d5"
+  ],
+  "about": "Part head, part skull, part map of a city. Basquiat began as a graffiti writer in New York, and his paintings keep that speed: scribbled, crossed out and stitched together like an anatomy drawing gone wild.",
+  "look": [
+   "How many kinds of mark can you find?",
+   "Is this a living face or a skull? What makes it feel like both?",
+   "What influence of street art and graffiti can you see?"
+  ]
+ },
+ {
+  "id": "persistence-of-memory",
+  "title": "The Persistence of Memory",
+  "artist": "Salvador Dalí",
+  "born": 1904,
+  "died": 1989,
+  "year": 1931,
+  "place": "Spain",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Landscape",
+   "Fantasy and imagination"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Smooth blending"
+  ],
+  "style": [
+   "Surrealism"
+  ],
+  "elements": [
+   "Form",
+   "Tone",
+   "Colour"
+  ],
+  "mood": [
+   "Mysterious",
+   "Unsettling"
+  ],
+  "themes": [
+   "Dreams",
+   "Memory",
+   "Time"
+  ],
+  "size": "24 × 33 cm",
+  "where": "Museum of Modern Art, New York",
+  "wiki": "The_Persistence_of_Memory",
+  "palette": [
+   "#c79a4a",
+   "#4a6c8c",
+   "#3a2a1c",
+   "#e6d9b8"
+  ],
+  "about": "Soft watches melt over a dream version of the Catalan coast. Dalí painted impossible things with precise, almost photographic detail, which is what makes them so disturbing. The painting is barely bigger than a sheet of A4.",
+  "look": [
+   "Why paint something impossible in such a realistic style?",
+   "How does the empty landscape and long shadow affect the atmosphere?",
+   "Does it surprise you how small it is? Does scale matter?"
+  ]
+ },
+ {
+  "id": "hiroshige-shower",
+  "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+  "artist": "Utagawa Hiroshige",
+  "born": 1797,
+  "died": 1858,
+  "year": 1857,
+  "place": "Japan",
+  "area": "expressive",
+  "category": "Printmaking",
+  "genre": [
+   "Built environment",
+   "Landscape"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Woodblock printing",
+   "Flat colour"
+  ],
+  "style": [
+   "Ukiyo-e"
+  ],
+  "elements": [
+   "Line",
+   "Tone",
+   "Shape"
+  ],
+  "mood": [
+   "Calm",
+   "Melancholy"
+  ],
+  "themes": [
+   "Weather",
+   "City",
+   "Everyday life",
+   "Water"
+  ],
+  "wiki": "Sudden_Shower_over_Shin-Ōhashi_bridge_and_Atake",
+  "about": "People caught in a downpour hurry across a wooden bridge. The rain is hundreds of fine black lines cut into two separate blocks at slightly different angles. Van Gogh loved this print so much he copied it in oils.",
+  "look": [
+   "How do the diagonal lines of rain and the angle of the bridge work together?",
+   "How has graded tone (dark to light) been used in the sky and water?",
+   "We look down from above. What does this viewpoint add?"
+  ]
+ },
+ {
+  "id": "durer-rhinoceros",
+  "title": "The Rhinoceros",
+  "artist": "Albrecht Dürer",
+  "born": 1471,
+  "died": 1528,
+  "year": 1515,
+  "place": "Germany",
+  "area": "expressive",
+  "category": "Printmaking",
+  "genre": [
+   "Animal study"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Woodcut",
+   "Cross-hatching"
+  ],
+  "style": [
+   "Renaissance"
+  ],
+  "elements": [
+   "Line",
+   "Texture",
+   "Pattern"
+  ],
+  "mood": [
+   "Powerful",
+   "Playful"
+  ],
+  "themes": [
+   "Animals",
+   "Travel",
+   "Fantasy"
+  ],
+  "wiki": "Dürer's_Rhinoceros",
+  "about": "Dürer never saw a rhinoceros. He worked from a written description and someone else's sketch, and imagined an animal wearing riveted plates of armour. For 300 years Europeans believed this was what one looked like.",
+  "look": [
+   "How many different textures and patterns has Dürer made with line alone?",
+   "Which parts are wrong? Why might it look like armour?",
+   "How does the animal fill the frame?"
+  ]
+ },
+ {
+  "id": "woman-with-dead-child",
+  "title": "Woman with Dead Child",
+  "artist": "Käthe Kollwitz",
+  "born": 1867,
+  "died": 1945,
+  "year": 1903,
+  "place": "Germany",
+  "area": "expressive",
+  "category": "Printmaking",
+  "genre": [
+   "Figure composition"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Etching",
+   "Cross-hatching"
+  ],
+  "style": [
+   "Expressionism"
+  ],
+  "elements": [
+   "Tone",
+   "Line",
+   "Form"
+  ],
+  "mood": [
+   "Melancholy",
+   "Powerful"
+  ],
+  "themes": [
+   "Love",
+   "Conflict",
+   "The body",
+   "Memory"
+  ],
+  "wiki": "Woman_with_Dead_Child",
+  "about": "A mother folds herself around her child like an animal. Kollwitz used herself and her seven-year-old son Peter as the models. Eleven years later, Peter was killed in the First World War.",
+  "look": [
+   "How have the two bodies been combined into a single form?",
+   "How does heavy tone and rough line carry the emotion?",
+   "There is no setting at all. Why?"
+  ]
+ },
+ {
+  "id": "vitruvian-man",
+  "title": "Vitruvian Man",
+  "artist": "Leonardo da Vinci",
+  "born": 1452,
+  "died": 1519,
+  "year": 1490,
+  "yearLabel": "c.1490",
+  "place": "Italy",
+  "area": "expressive",
+  "category": "Drawing",
+  "genre": [
+   "Figure study"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Pen and ink",
+   "Cross-hatching"
+  ],
+  "style": [
+   "Renaissance"
+  ],
+  "elements": [
+   "Line",
+   "Shape"
+  ],
+  "mood": [
+   "Calm",
+   "Elegant"
+  ],
+  "themes": [
+   "The body",
+   "Geometry",
+   "Science"
+  ],
+  "where": "Gallerie dell'Accademia, Venice",
+  "wiki": "Vitruvian_Man",
+  "about": "Half art, half science experiment. Leonardo tests an ancient Roman idea that a perfectly proportioned body fits inside both a circle and a square, and surrounds it with notes in his mirror handwriting.",
+  "look": [
+   "How has one figure been drawn in two poses at once?",
+   "What is the relationship between the drawing and the writing?",
+   "How does line alone suggest three-dimensional form?"
+  ]
+ },
+ {
+  "id": "david",
+  "title": "David",
+  "artist": "Michelangelo",
+  "born": 1475,
+  "died": 1564,
+  "year": 1504,
+  "yearLabel": "1501–04",
+  "place": "Italy",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Figure study"
+  ],
+  "materials": [
+   "Marble"
+  ],
+  "technique": [
+   "Carving"
+  ],
+  "style": [
+   "Renaissance"
+  ],
+  "elements": [
+   "Form",
+   "Tone",
+   "Texture"
+  ],
+  "mood": [
+   "Powerful",
+   "Calm"
+  ],
+  "themes": [
+   "The body",
+   "Myth & story",
+   "Conflict"
+  ],
+  "size": "517 cm tall",
+  "where": "Galleria dell'Accademia, Florence",
+  "wiki": "David_(Michelangelo)",
+  "about": "Carved from a single block of marble that other sculptors had rejected, when Michelangelo was 26. He shows David before the fight with Goliath, not after: tense, watchful, the sling over his shoulder.",
+  "look": [
+   "Where is the weight of the body? How does the pose (contrapposto) suggest he could move?",
+   "How does light falling on the marble reveal form?",
+   "The hands and head are slightly too big. Why might that be?"
+  ]
+ },
+ {
+  "id": "little-dancer",
+  "title": "Little Dancer Aged Fourteen",
+  "artist": "Edgar Degas",
+  "born": 1834,
+  "died": 1917,
+  "year": 1881,
+  "yearLabel": "1878–81",
+  "place": "France",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Figure study",
+   "Portraiture"
+  ],
+  "materials": [
+   "Bronze",
+   "Fabric"
+  ],
+  "technique": [
+   "Casting",
+   "Mixed media"
+  ],
+  "style": [
+   "Impressionism"
+  ],
+  "elements": [
+   "Form",
+   "Texture"
+  ],
+  "mood": [
+   "Calm",
+   "Melancholy"
+  ],
+  "themes": [
+   "Music & dance",
+   "Work",
+   "Women",
+   "The body"
+  ],
+  "wiki": "Little_Dancer_of_Fourteen_Years",
+  "about": "Marie van Goethem was a young ballet student from a poor family. Degas modelled her in wax and dressed her in a real tutu, real ribbon and real hair, which horrified critics in 1881. The bronzes were cast after his death.",
+  "look": [
+   "What does her pose tell you about how she feels?",
+   "What is the effect of combining real fabric with sculpture?",
+   "Why were people shocked by an ordinary working girl as a subject?"
+  ]
+ },
+ {
+  "id": "angel-of-the-north",
+  "title": "Angel of the North",
+  "artist": "Antony Gormley",
+  "born": 1950,
+  "year": 1998,
+  "place": "England",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Site-specific art",
+   "Figure study"
+  ],
+  "materials": [
+   "Steel"
+  ],
+  "technique": [
+   "Welding",
+   "Fabrication"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Shape",
+   "Texture"
+  ],
+  "mood": [
+   "Powerful",
+   "Calm"
+  ],
+  "themes": [
+   "The body",
+   "Community",
+   "Work",
+   "Memory"
+  ],
+  "size": "20 m tall, 54 m wide",
+  "where": "Gateshead",
+  "wiki": "Angel_of_the_North",
+  "publicSpace": true,
+  "about": "Standing on the site of an old coal mine, the Angel is built from the same weathering steel as ships and bridges, a nod to the industries the north-east lost. The wings tilt slightly forward, like an embrace.",
+  "look": [
+   "How does the location add to the meaning?",
+   "Why choose steel that rusts? How does the texture and colour suit the subject?",
+   "How does it feel to see a human figure at this scale?"
+  ]
+ },
+ {
+  "id": "kelpies",
+  "title": "The Kelpies",
+  "artist": "Andy Scott",
+  "born": 1964,
+  "year": 2013,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Site-specific art",
+   "Animal study"
+  ],
+  "materials": [
+   "Steel"
+  ],
+  "technique": [
+   "Welding",
+   "Fabrication"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Shape",
+   "Pattern"
+  ],
+  "mood": [
+   "Powerful",
+   "Dramatic"
+  ],
+  "themes": [
+   "Animals",
+   "Myth & story",
+   "Work",
+   "Water"
+  ],
+  "size": "30 m tall",
+  "where": "The Helix, Falkirk",
+  "wiki": "The_Kelpies",
+  "publicSpace": true,
+  "about": "Two horse heads the height of a ten-storey building, each a skin of stainless-steel plates over a steel skeleton. Named after shape-shifting water spirits, they also honour the heavy horses that pulled Scotland's canal barges.",
+  "look": [
+   "How do the separate steel plates describe muscle and form?",
+   "How do the sculptures change with the light and the weather?",
+   "Why were horses chosen for this location?"
+  ]
+ },
+ {
+  "id": "paolozzi-newton",
+  "title": "Newton",
+  "artist": "Eduardo Paolozzi",
+  "born": 1924,
+  "died": 2005,
+  "year": 1995,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Site-specific art",
+   "Figure study"
+  ],
+  "materials": [
+   "Bronze"
+  ],
+  "technique": [
+   "Casting",
+   "Assemblage"
+  ],
+  "style": [
+   "Pop Art",
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Shape"
+  ],
+  "mood": [
+   "Powerful",
+   "Mysterious"
+  ],
+  "themes": [
+   "Science",
+   "Machines",
+   "The body",
+   "Geometry"
+  ],
+  "where": "British Library, London",
+  "wiki": "Newton_(Paolozzi)",
+  "publicSpace": true,
+  "about": "Leith-born Paolozzi took William Blake's picture of Isaac Newton and rebuilt him as part man, part machine. The body is sliced and bolted together at the joints, bent over a pair of dividers measuring the universe.",
+  "look": [
+   "Where does the figure look human and where mechanical?",
+   "What does the pose suggest about concentration?",
+   "How has an artwork from 200 years earlier influenced this one?"
+  ]
+ },
+ {
+  "id": "benin-bronzes",
+  "title": "Benin Bronze Plaque",
+  "artist": "Edo court artists",
+  "year": 1550,
+  "yearLabel": "16th–17th century",
+  "place": "Nigeria",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Figure composition"
+  ],
+  "materials": [
+   "Brass"
+  ],
+  "technique": [
+   "Casting",
+   "Relief"
+  ],
+  "style": [
+   "Benin court style"
+  ],
+  "elements": [
+   "Form",
+   "Pattern",
+   "Texture"
+  ],
+  "mood": [
+   "Powerful"
+  ],
+  "themes": [
+   "Status",
+   "Conflict",
+   "Identity",
+   "Memory"
+  ],
+  "wiki": "Benin_Bronzes",
+  "about": "Hundreds of cast brass plaques once covered the pillars of the royal palace in Benin City, recording its kings and history. British troops looted them in 1897, and many museums are now returning them.",
+  "look": [
+   "How is the most important figure made to stand out?",
+   "How has surface pattern been used on clothing and background?",
+   "Who should own these works today, and why?"
+  ]
+ },
+ {
+  "id": "migrant-mother",
+  "title": "Migrant Mother",
+  "artist": "Dorothea Lange",
+  "born": 1895,
+  "died": 1965,
+  "year": 1936,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Photography",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Photographic print"
+  ],
+  "technique": [
+   "Black and white photography"
+  ],
+  "style": [
+   "Documentary"
+  ],
+  "elements": [
+   "Tone",
+   "Form"
+  ],
+  "mood": [
+   "Melancholy",
+   "Powerful"
+  ],
+  "themes": [
+   "Work",
+   "Community",
+   "Women",
+   "Politics & protest"
+  ],
+  "wiki": "Migrant_Mother",
+  "host": true,
+  "about": "Florence Owens Thompson, aged 32, with three of her children in a pea-pickers' camp during the Great Depression. Lange was working for the US government, and the photograph prompted emergency food aid within days.",
+  "look": [
+   "Why do you think the children have turned their faces away?",
+   "Where does the mother's gaze go? What does her hand at her chin suggest?",
+   "Can a photograph change things? How?"
+  ]
+ },
+ {
+  "id": "untitled-film-still-21",
+  "title": "Untitled Film Still #21",
+  "artist": "Cindy Sherman",
+  "born": 1954,
+  "year": 1978,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Photography",
+  "genre": [
+   "Portraiture"
+  ],
+  "materials": [
+   "Photographic print"
+  ],
+  "technique": [
+   "Black and white photography",
+   "Staged photography"
+  ],
+  "style": [
+   "Postmodern"
+  ],
+  "elements": [
+   "Tone",
+   "Shape"
+  ],
+  "mood": [
+   "Mysterious",
+   "Unsettling"
+  ],
+  "themes": [
+   "Identity",
+   "Popular culture",
+   "Women",
+   "City"
+  ],
+  "wiki": "Untitled_Film_Stills",
+  "local": "en:Untitled Film Still 21 (Cindy Sherman photograph).jpg",
+  "palette": [
+   "#1b1b1b",
+   "#6f6f6f",
+   "#bdbdbd",
+   "#efefef"
+  ],
+  "about": "It looks like a frame from a 1950s film, but the film doesn't exist. Sherman is the photographer, actress, costume designer and director, playing a young woman newly arrived in the big city.",
+  "look": [
+   "What story do you imagine is happening just outside the frame?",
+   "How do the low viewpoint and the tall buildings affect the mood?",
+   "Is this a self-portrait if she is playing someone else?"
+  ]
+ },
+ {
+  "id": "sunflower-seeds",
+  "title": "Sunflower Seeds",
+  "artist": "Ai Weiwei",
+  "born": 1957,
+  "year": 2010,
+  "place": "China",
+  "area": "expressive",
+  "category": "Installation",
+  "genre": [
+   "Installation"
+  ],
+  "materials": [
+   "Porcelain"
+  ],
+  "technique": [
+   "Hand painting",
+   "Repetition"
+  ],
+  "style": [
+   "Contemporary",
+   "Conceptual"
+  ],
+  "elements": [
+   "Texture",
+   "Pattern"
+  ],
+  "mood": [
+   "Calm",
+   "Powerful"
+  ],
+  "themes": [
+   "Politics & protest",
+   "Work",
+   "Community",
+   "Identity"
+  ],
+  "where": "Tate",
+  "wiki": "Sunflower_Seeds_(artwork)",
+  "palette": [
+   "#8f8f8a",
+   "#5c5b57",
+   "#c2c0b8",
+   "#2e2d2b"
+  ],
+  "about": "One hundred million sunflower seeds covering the floor of Tate Modern, every one made of porcelain and painted by hand by 1,600 people in the Chinese city of Jingdezhen. From a distance, a grey carpet. Up close, each one unique.",
+  "look": [
+   "How does the meaning change between seeing the whole and one seed?",
+   "What might it say about individuals and crowds, or 'Made in China'?",
+   "Does it matter that the artist didn't make them himself?"
+  ]
+ },
+ {
+  "id": "cold-dark-matter",
+  "title": "Cold Dark Matter: An Exploded View",
+  "artist": "Cornelia Parker",
+  "born": 1956,
+  "year": 1991,
+  "place": "England",
+  "area": "expressive",
+  "category": "Installation",
+  "genre": [
+   "Installation",
+   "Assemblage"
+  ],
+  "materials": [
+   "Wood",
+   "Found objects"
+  ],
+  "technique": [
+   "Assemblage",
+   "Suspension"
+  ],
+  "style": [
+   "Contemporary",
+   "Conceptual"
+  ],
+  "elements": [
+   "Tone",
+   "Shape",
+   "Form"
+  ],
+  "mood": [
+   "Dramatic",
+   "Mysterious"
+  ],
+  "themes": [
+   "Memory",
+   "Science",
+   "Home",
+   "Conflict"
+  ],
+  "where": "Tate",
+  "viewUrl": "https://en.wikipedia.org/wiki/Cold_Dark_Matter:_An_Exploded_View",
+  "palette": [
+   "#0f0f10",
+   "#5a4630",
+   "#c8a56a",
+   "#f1e6c8"
+  ],
+  "about": "Parker asked the British Army to blow up a garden shed full of ordinary belongings, then hung every fragment on wires around a single light bulb. The explosion is frozen, and the walls fill with shadows.",
+  "look": [
+   "How important are the shadows and the lighting to the work?",
+   "What does a garden shed stand for? Why destroy one?",
+   "How do you feel walking around something that seems to be mid-explosion?"
+  ]
+ },
+ {
+  "id": "striding-arches",
+  "title": "Striding Arches",
+  "artist": "Andy Goldsworthy",
+  "born": 1956,
+  "year": 2008,
+  "yearLabel": "2005–08",
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Sculpture",
+  "genre": [
+   "Site-specific art",
+   "Landscape"
+  ],
+  "materials": [
+   "Stone"
+  ],
+  "technique": [
+   "Dry-stone construction",
+   "Land art"
+  ],
+  "style": [
+   "Land art",
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Shape",
+   "Texture"
+  ],
+  "mood": [
+   "Calm",
+   "Mysterious"
+  ],
+  "themes": [
+   "Nature",
+   "Travel",
+   "Memory",
+   "Time"
+  ],
+  "where": "Cairnhead, Dumfries and Galloway",
+  "commons": "Striding Arch sculpture by Andy Goldsworthy on Colt Hill - geograph.org.uk - 1009011.jpg",
+  "viewUrl": "https://en.wikipedia.org/wiki/Andy_Goldsworthy",
+  "publicSpace": true,
+  "about": "Red sandstone arches stand on hilltops around a remote glen, each within sight of the others. Built without mortar, each stone holding up the next, they echo the Scots who emigrated and the arches Goldsworthy built abroad.",
+  "look": [
+   "How does the arch relate to the shape of the hills around it?",
+   "What holds it up? How is the technique part of the meaning?",
+   "How will weather and time change the work?"
+  ]
+ },
+ {
+  "id": "girl-with-balloon",
+  "title": "Girl with Balloon",
+  "artist": "Banksy",
+  "year": 2002,
+  "place": "England",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Street art",
+   "Figure composition"
+  ],
+  "materials": [
+   "Spray paint"
+  ],
+  "technique": [
+   "Stencil"
+  ],
+  "style": [
+   "Street art"
+  ],
+  "elements": [
+   "Shape",
+   "Tone",
+   "Colour"
+  ],
+  "mood": [
+   "Melancholy",
+   "Playful"
+  ],
+  "themes": [
+   "Love",
+   "City",
+   "Politics & protest",
+   "Childhood"
+  ],
+  "wiki": "Girl_with_Balloon",
+  "palette": [
+   "#e9e7e2",
+   "#1a1a1a",
+   "#c8102e",
+   "#8c8c8c"
+  ],
+  "about": "A black stencilled girl reaches for (or lets go of) a red heart-shaped balloon. It first appeared on a wall by a London bridge. In 2018 a framed copy shredded itself the moment it was sold at auction.",
+  "look": [
+   "Is she losing the balloon or setting it free? What makes you think so?",
+   "Why is the balloon the only colour?",
+   "Does it change the meaning whether this is on a street wall or in a gallery?"
+  ]
+ },
+ {
+  "id": "tar-beach",
+  "title": "Tar Beach",
+  "artist": "Faith Ringgold",
+  "born": 1930,
+  "died": 2024,
+  "year": 1988,
+  "place": "USA",
+  "area": "expressive",
+  "category": "Textiles",
+  "genre": [
+   "Figure composition",
+   "Built environment"
+  ],
+  "materials": [
+   "Acrylic paint",
+   "Fabric"
+  ],
+  "technique": [
+   "Quilting",
+   "Mixed media"
+  ],
+  "style": [
+   "Narrative art"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Joyful",
+   "Calm"
+  ],
+  "themes": [
+   "Childhood",
+   "City",
+   "Dreams",
+   "Community",
+   "Identity"
+  ],
+  "where": "Guggenheim Museum, New York",
+  "wiki": "Tar_Beach",
+  "palette": [
+   "#1c2b5a",
+   "#c9462c",
+   "#e9c46a",
+   "#3e7c59",
+   "#f1e9da"
+  ],
+  "about": "A story quilt about hot summer nights on a Harlem rooftop. While the adults play cards, eight-year-old Cassie flies over the George Washington Bridge and claims the city as her own. The border is pieced from patterned fabric.",
+  "look": [
+   "How does the patchwork border change how you read the painted centre?",
+   "Why make a painting as a quilt? What traditions does it connect to?",
+   "How are text and image combined to tell a story?"
+  ]
+ },
+ {
+  "id": "travelers-among-mountains",
+  "title": "Travelers Among Mountains and Streams",
+  "artist": "Fan Kuan",
+  "died": 1030,
+  "year": 1000,
+  "yearLabel": "c.1000",
+  "place": "China",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Landscape"
+  ],
+  "materials": [
+   "Ink",
+   "Silk"
+  ],
+  "technique": [
+   "Ink wash",
+   "Mark-making"
+  ],
+  "style": [
+   "Song dynasty landscape"
+  ],
+  "elements": [
+   "Tone",
+   "Texture",
+   "Line"
+  ],
+  "mood": [
+   "Calm",
+   "Powerful",
+   "Mysterious"
+  ],
+  "themes": [
+   "Nature",
+   "Travel",
+   "Belief"
+  ],
+  "size": "206 × 103 cm",
+  "where": "National Palace Museum, Taipei",
+  "commons": "Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
+  "about": "A wall of mountain fills two-thirds of a two-metre silk scroll. Look hard at the bottom right and you find a mule train, tiny as ants. Fan Kuan lived as a hermit in the mountains he painted.",
+  "look": [
+   "Find the travellers. What does their scale say about people and nature?",
+   "How have small 'raindrop' brush marks built the texture of rock?",
+   "How does the band of mist create depth?"
+  ]
+ },
+ {
+  "id": "bayeux-tapestry",
+  "title": "Bayeux Tapestry",
+  "artist": "Unknown English embroiderers",
+  "year": 1075,
+  "yearLabel": "c.1070s",
+  "place": "England",
+  "area": "expressive",
+  "category": "Textiles",
+  "genre": [
+   "Figure composition"
+  ],
+  "materials": [
+   "Wool",
+   "Linen"
+  ],
+  "technique": [
+   "Embroidery"
+  ],
+  "style": [
+   "Romanesque",
+   "Narrative art"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Pattern"
+  ],
+  "mood": [
+   "Dramatic",
+   "Energetic"
+  ],
+  "themes": [
+   "Conflict",
+   "Myth & story",
+   "Memory",
+   "Politics & protest"
+  ],
+  "size": "About 70 m long",
+  "where": "Bayeux, France",
+  "wiki": "Bayeux_Tapestry",
+  "about": "Not a tapestry but an embroidery: seventy metres of linen stitched in wool, telling the Norman conquest of England in 1066 like a giant comic strip, with captions, borders and more than 600 people.",
+  "look": [
+   "How is the story made to flow from one scene to the next?",
+   "How has stitched line been used to show movement in horses and soldiers?",
+   "Whose side of the story is this? How can you tell?"
+  ]
+ },
+ {
+  "id": "surprised",
+  "title": "Surprised!",
+  "artist": "Henri Rousseau",
+  "born": 1844,
+  "died": 1910,
+  "year": 1891,
+  "place": "France",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Landscape",
+   "Fantasy and imagination"
+  ],
+  "materials": [
+   "Oil paint"
+  ],
+  "technique": [
+   "Layering",
+   "Flat colour"
+  ],
+  "style": [
+   "Naïve art"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Dramatic",
+   "Playful"
+  ],
+  "themes": [
+   "Animals",
+   "Nature",
+   "Weather",
+   "Dreams"
+  ],
+  "where": "National Gallery, London",
+  "wiki": "Tiger_in_a_Tropical_Storm",
+  "about": "Rousseau was a toll collector who never left France. His jungle was invented from visits to the botanical gardens in Paris and pictures in books, built up leaf by leaf in layer upon layer of green.",
+  "look": [
+   "How many different greens and leaf shapes can you find?",
+   "How is the storm shown? Look for the rain and lightning.",
+   "Rousseau had no art training. Does it show, and does it matter?"
+  ]
+ },
+ {
+  "id": "movement-in-squares",
+  "title": "Movement in Squares",
+  "artist": "Bridget Riley",
+  "born": 1931,
+  "year": 1961,
+  "place": "England",
+  "area": "expressive",
+  "category": "Painting",
+  "genre": [
+   "Abstract"
+  ],
+  "materials": [
+   "Tempera"
+  ],
+  "technique": [
+   "Flat colour",
+   "Repetition"
+  ],
+  "style": [
+   "Op Art",
+   "Abstract"
+  ],
+  "elements": [
+   "Pattern",
+   "Shape",
+   "Tone"
+  ],
+  "mood": [
+   "Energetic",
+   "Unsettling"
+  ],
+  "themes": [
+   "Movement",
+   "Geometry"
+  ],
+  "wiki": "Bridget_Riley",
+  "local": "en:Riley, Movement in Squares.jpg",
+  "palette": [
+   "#0b0b0b",
+   "#f5f5f2",
+   "#0b0b0b",
+   "#f5f5f2"
+  ],
+  "about": "A simple chessboard, except the squares get narrower and narrower towards a point where the surface seems to fold in on itself. Nothing moves, but your eyes insist that it does.",
+  "look": [
+   "Where does the surface seem to bend? How has that been done with flat shapes?",
+   "How does it feel to look at for a long time?",
+   "Why might black and white be more powerful here than colour?"
+  ]
+ },
+ {
+  "id": "the-snail",
+  "title": "The Snail",
+  "artist": "Henri Matisse",
+  "born": 1869,
+  "died": 1954,
+  "year": 1953,
+  "place": "France",
+  "area": "expressive",
+  "category": "Collage",
+  "genre": [
+   "Abstract"
+  ],
+  "materials": [
+   "Paper",
+   "Gouache"
+  ],
+  "technique": [
+   "Collage",
+   "Cut-outs"
+  ],
+  "style": [
+   "Fauvism",
+   "Abstract"
+  ],
+  "elements": [
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Joyful",
+   "Playful"
+  ],
+  "themes": [
+   "Nature",
+   "Animals",
+   "Health & wellbeing"
+  ],
+  "size": "287 × 288 cm",
+  "where": "Tate",
+  "wiki": "The_Snail",
+  "host": false,
+  "palette": [
+   "#e8772e",
+   "#2e8b57",
+   "#2a4d9b",
+   "#d43d5a",
+   "#f2c12e",
+   "#f4f0e6"
+  ],
+  "about": "Too ill to stand at an easel, Matisse began 'painting with scissors'. Assistants coloured sheets of paper, he cut them, and they pinned the pieces where he pointed. The blocks spiral round like a snail's shell.",
+  "look": [
+   "Can you find the spiral? What else suggests a snail?",
+   "Which colours are complementary, and what happens where they meet?",
+   "How did illness change the way Matisse worked?"
+  ]
+ },
+ {
+  "id": "progress-of-a-soul",
+  "title": "The Progress of a Soul: The Entrance",
+  "artist": "Phoebe Anna Traquair",
+  "born": 1852,
+  "died": 1936,
+  "year": 1895,
+  "place": "Scotland",
+  "area": "expressive",
+  "category": "Textiles",
+  "genre": [
+   "Figure composition",
+   "Fantasy and imagination"
+  ],
+  "materials": [
+   "Silk",
+   "Gold",
+   "Linen"
+  ],
+  "technique": [
+   "Embroidery"
+  ],
+  "style": [
+   "Arts and Crafts",
+   "Symbolism"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Line"
+  ],
+  "mood": [
+   "Joyful",
+   "Elegant"
+  ],
+  "themes": [
+   "Belief",
+   "Nature",
+   "Myth & story",
+   "Animals"
+  ],
+  "where": "National Galleries of Scotland",
+  "commons": "Phoebe Anna Traquair - The Progress of a Soul- The Entrance - Google Art Project.jpg",
+  "about": "The first of four huge panels that took Traquair seven years to stitch in silk and gold thread. A young man in an animal skin plays his harp in a garden crammed with birds, beasts and flowers. She was the first woman elected to the Royal Scottish Academy.",
+  "look": [
+   "How does stitched thread create colour and shine differently from paint?",
+   "How has every part of the space been filled with pattern?",
+   "What might the story be? What clues suggest innocence or happiness?"
+  ]
+ }
 ]

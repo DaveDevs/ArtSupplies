@@ -1,13 +1,14 @@
 <script>
   import Home from './lib/Home.svelte';
   import Work from './lib/Work.svelte';
-  import { byId } from './lib/graph.js';
+  import { byId, imgSrc } from './lib/graph.js';
 
   const parse = () => {
-    const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+    const parts = location.hash.replace(/^#\/?/, '').split('?')[0].split('/').map(decodeURIComponent);
     if (parts[0] === 'w' && byId.has(parts[1])) return { work: byId.get(parts[1]) };
-    if (parts[0] === 'tag' && parts[2]) return { filter: { key: parts[1], value: parts[2] } };
-    return {};
+    if (parts[0] === 'tag' && parts[2]) return { filters: { [parts[1]]: parts[2] } };
+    const q = location.hash.split('?')[1];
+    return { filters: q ? Object.fromEntries(new URLSearchParams(q)) : {} };
   };
 
   let route = $state(parse());
@@ -16,7 +17,7 @@
   function onHash() {
     route = parse();
     if (route.work && trail.at(-1) !== route.work.id) trail.push(route.work.id);
-    scrollTo({ top: 0, behavior: 'instant' });
+    if (route.work) scrollTo({ top: 0, behavior: 'instant' });
   }
   onHash();
   $effect(() => localStorage.setItem('trail', JSON.stringify(trail)));
@@ -32,7 +33,7 @@
   <nav class="top"><a href="#/">← All works</a></nav>
   <Work work={route.work} />
 {:else}
-  <Home filter={route.filter ?? null} />
+  <Home filters={route.filters ?? {}} />
 {/if}
 
 {#if trail.length > 1}
@@ -42,7 +43,7 @@
       {#each trail as id, i (i)}
         {@const w = byId.get(id)}
         <a href="#/w/{id}" title="{w.title} — {w.artist}" class:here={route.work?.id === id && i === trail.length - 1}>
-          {#if w.image}<img src="img/{id}-t.webp" alt={w.title} />{:else}<span style:background="linear-gradient(160deg, {w.palette.join(', ')})"></span>{/if}
+          {#if w.image}<img src={imgSrc(w, true)} alt={w.title} />{:else}<span style:background="linear-gradient(160deg, {w.palette.join(', ')})"></span>{/if}
         </a>
       {/each}
     </div>

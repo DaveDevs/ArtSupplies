@@ -6,6 +6,7 @@ export const byId = new Map(works.map((w) => [w.id, w]));
 // The properties pupils can travel along. `key` is a field on each work;
 // values may be a single string or a list.
 export const FACETS = [
+  { key: 'area', label: 'Area', hidden: true },
   { key: 'category', label: 'Medium' },
   { key: 'genre', label: 'Subject' },
   { key: 'materials', label: 'Material' },
@@ -19,6 +20,8 @@ export const FACETS = [
   { key: 'place', label: 'Place' },
   { key: 'artist', label: 'Maker' },
 ];
+
+export const imgSrc = (w, thumb) => `${w.image.local ? 'img-local' : 'img'}/${w.id}${thumb ? '-t' : ''}.webp`;
 
 export const valuesOf = (work, key) => [work[key]].flat().filter(Boolean);
 
@@ -36,7 +39,7 @@ export const facetValues = (key) =>
 /** What two works have in common, as [{label, value}]. */
 export function shared(a, b) {
   const out = [];
-  for (const f of FACETS) {
+  for (const f of FACETS.filter((f) => !f.hidden)) {
     const bv = new Set(valuesOf(b, f.key));
     for (const v of valuesOf(a, f.key)) if (bv.has(v)) out.push({ label: f.label, value: v });
   }
@@ -58,7 +61,7 @@ function seeded(list, seed) {
 /** Every route out of a work: one thread per tag it carries that others share. */
 export function threads(work) {
   const out = [];
-  for (const f of FACETS) {
+  for (const f of FACETS.filter((f) => !f.hidden)) {
     for (const value of valuesOf(work, f.key)) {
       const others = worksWith(f.key, value).filter((w) => w.id !== work.id);
       if (others.length) out.push({ key: f.key, label: f.label, value, works: seeded(others, work.id + value) });
