@@ -1,0 +1,1424 @@
+[
+ {
+  "id": "cycles-perfecta",
+  "title": "Cycles Perfecta",
+  "artist": "Alphonse Mucha",
+  "born": 1860,
+  "died": 1939,
+  "year": 1902,
+  "place": "France",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Lithography"
+  ],
+  "style": [
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Elegant",
+   "Energetic"
+  ],
+  "themes": [
+   "Movement",
+   "Advertising",
+   "Women"
+  ],
+  "commons": "Alfons Mucha - 1902 - Cycles Perfecta.jpg",
+  "about": "An advert for a bicycle company that barely shows the bicycle. Mucha sells a feeling instead: freedom, speed and style, carried by a rider whose hair streams out in the wind.",
+  "look": [
+   "How does the swirling line of the hair suggest movement? Where does your eye travel?",
+   "How much of the product can you see? Why might Mucha have chosen to hide most of it?",
+   "Describe the lettering. How does it fit with the style of the drawing?"
+  ],
+  "try": [
+   "Design a poster for an everyday product that sells a feeling without showing the whole object.",
+   "Draw hair, fabric or smoke using only flowing outlines of different thickness."
+  ]
+ },
+ {
+  "id": "nord-express",
+  "title": "Nord Express",
+  "artist": "A. M. Cassandre",
+  "born": 1901,
+  "died": 1968,
+  "year": 1927,
+  "place": "France",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Lithography"
+  ],
+  "style": [
+   "Art Deco"
+  ],
+  "elements": [
+   "Line",
+   "Shape",
+   "Tone"
+  ],
+  "mood": [
+   "Powerful",
+   "Dramatic"
+  ],
+  "themes": [
+   "Travel",
+   "Machines",
+   "Advertising"
+  ],
+  "wiki": "A._M._Cassandre",
+  "palette": [
+   "#1f2a44",
+   "#3d5a80",
+   "#c9ccd1",
+   "#b3312c"
+  ],
+  "about": "A railway poster that turns a steam train into pure geometry. The low viewpoint and lines racing to a single point on the horizon make the engine look unstoppable.",
+  "look": [
+   "Find the vanishing point. What effect does the extreme perspective have?",
+   "How has Cassandre simplified the train into shapes? What has been left out?",
+   "How is the lettering built into the layout rather than added on top?"
+  ],
+  "try": [
+   "Draw a vehicle from ground level using one-point perspective and only flat shapes.",
+   "Redesign a travel poster for a Scottish rail journey using three colours."
+  ]
+ },
+ {
+  "id": "scher-noise-funk",
+  "title": "Bring in 'da Noise, Bring in 'da Funk",
+  "artist": "Paula Scher",
+  "born": 1948,
+  "year": 1995,
+  "place": "USA",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Typography",
+   "Photography"
+  ],
+  "style": [
+   "Postmodern"
+  ],
+  "elements": [
+   "Shape",
+   "Colour",
+   "Pattern"
+  ],
+  "mood": [
+   "Energetic",
+   "Playful"
+  ],
+  "themes": [
+   "Music & dance",
+   "City",
+   "Advertising"
+  ],
+  "wiki": "Paula_Scher",
+  "palette": [
+   "#f5d21f",
+   "#111111",
+   "#d7261e",
+   "#ffffff"
+  ],
+  "about": "A theatre poster for a tap-dance musical where the words do the dancing. Bold wooden-block type in different sizes and directions fills the yellow sheet like street noise around the dancer.",
+  "look": [
+   "How does the lettering create rhythm and a sense of sound?",
+   "Why do you think Scher used so few colours? How does yellow affect the impact?",
+   "Who is the target audience, and how can you tell?"
+  ],
+  "try": [
+   "Make a poster for a gig using only type: change size, weight and direction to show how the music sounds.",
+   "Cut words from newspapers and arrange them around a photo of a figure in motion."
+  ]
+ },
+ {
+  "id": "moulin-rouge",
+  "title": "Moulin Rouge: La Goulue",
+  "artist": "Henri de Toulouse-Lautrec",
+  "born": 1864,
+  "died": 1901,
+  "year": 1891,
+  "place": "France",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Lithography"
+  ],
+  "style": [
+   "Post-Impressionism",
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Shape",
+   "Line",
+   "Colour"
+  ],
+  "mood": [
+   "Energetic",
+   "Playful"
+  ],
+  "themes": [
+   "Music & dance",
+   "City",
+   "Advertising"
+  ],
+  "wiki": "Moulin_Rouge:_La_Goulue",
+  "about": "The poster that made Toulouse-Lautrec famous overnight. Flat colour, cut-off figures and a crowd reduced to a black silhouette were borrowed from Japanese prints and looked startlingly modern on Paris streets.",
+  "look": [
+   "Which figures are shown as silhouettes? What does that do to the dancer in the middle?",
+   "How many colours can you count? How has the designer made so few do so much?",
+   "Compare this with a Japanese woodblock print. What do they share?"
+  ],
+  "try": [
+   "Design an event poster using silhouettes for the crowd and colour for one star performer.",
+   "Crop a figure boldly at the edge of the page and see how it changes the composition."
+  ]
+ },
+ {
+  "id": "red-wedge",
+  "title": "Beat the Whites with the Red Wedge",
+  "artist": "El Lissitzky",
+  "born": 1890,
+  "died": 1941,
+  "year": 1919,
+  "place": "Russia",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Lithography"
+  ],
+  "style": [
+   "Constructivism",
+   "Abstract"
+  ],
+  "elements": [
+   "Shape",
+   "Colour"
+  ],
+  "mood": [
+   "Powerful",
+   "Dramatic"
+  ],
+  "themes": [
+   "Politics & protest",
+   "Conflict"
+  ],
+  "wiki": "Beat_the_Whites_with_the_Red_Wedge",
+  "about": "A political poster with no people in it. A sharp red triangle pierces a white circle: simple shapes standing for two sides in the Russian Civil War.",
+  "look": [
+   "What makes the red wedge feel aggressive and the white circle feel passive?",
+   "How do diagonal lines change the mood compared with horizontals and verticals?",
+   "Could you understand the message without reading the words?"
+  ],
+  "try": [
+   "Tell a story of conflict or friendship using only three geometric shapes and two colours.",
+   "Design a campaign poster for a cause you care about with no pictures of people."
+  ]
+ },
+ {
+  "id": "hill-house-chair",
+  "title": "Hill House Ladder-back Chair",
+  "artist": "Charles Rennie Mackintosh",
+  "born": 1868,
+  "died": 1928,
+  "year": 1903,
+  "place": "Scotland",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Furniture"
+  ],
+  "materials": [
+   "Wood"
+  ],
+  "technique": [
+   "Joinery"
+  ],
+  "style": [
+   "Glasgow Style",
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Line",
+   "Shape",
+   "Pattern"
+  ],
+  "mood": [
+   "Elegant",
+   "Calm"
+  ],
+  "themes": [
+   "Home",
+   "Geometry"
+  ],
+  "where": "Designed for Hill House, Helensburgh",
+  "commons": "National Museum of Ethnology, Osaka - Chair \"Ladder-back chair\" - Glasgow in United Kingdom - Made by Charles Rennie Mackintosh in 2006 (originally 1903).jpg",
+  "about": "A chair designed more to be looked at than sat on. Mackintosh made its dark, impossibly tall back to stand against the white walls of a bedroom in Helensburgh like a drawing in space. The photo shows a later reproduction.",
+  "look": [
+   "How do the repeated horizontal rungs and the grid at the top create pattern?",
+   "Is this chair mainly about function or aesthetics? What is your evidence?",
+   "How would the dark wood look against a pale room?"
+  ],
+  "try": [
+   "Design a chair where one feature is exaggerated far beyond what is practical.",
+   "Build a model chair from card or balsa using only straight lines and a grid."
+  ]
+ },
+ {
+  "id": "red-blue-chair",
+  "title": "Red and Blue Chair",
+  "artist": "Gerrit Rietveld",
+  "born": 1888,
+  "died": 1964,
+  "year": 1923,
+  "yearLabel": "Designed 1918, painted c.1923",
+  "place": "Netherlands",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Furniture"
+  ],
+  "materials": [
+   "Wood",
+   "Paint"
+  ],
+  "technique": [
+   "Joinery"
+  ],
+  "style": [
+   "De Stijl",
+   "Abstract"
+  ],
+  "elements": [
+   "Colour",
+   "Line",
+   "Shape"
+  ],
+  "mood": [
+   "Playful",
+   "Powerful"
+  ],
+  "themes": [
+   "Home",
+   "Geometry"
+  ],
+  "wiki": "Red_and_Blue_Chair",
+  "palette": [
+   "#c8102e",
+   "#1c3f94",
+   "#f2c80f",
+   "#111111"
+  ],
+  "about": "A Mondrian painting you can sit in. Rietveld built it from standard lengths of timber so it could be mass-produced, then painted each plane a primary colour so the parts seem to float.",
+  "look": [
+   "How do the colours separate the seat, back and frame?",
+   "Which matters more here: comfort or the idea? Would you want to sit in it?",
+   "What links can you see with Mondrian's paintings?"
+  ],
+  "try": [
+   "Design a piece of furniture using only rectangles and three primary colours.",
+   "Take a painting you like and turn it into a 3D object."
+  ]
+ },
+ {
+  "id": "tiffany-lamp",
+  "title": "Tiffany Lamp",
+  "artist": "Tiffany Studios",
+  "died": 1944,
+  "year": 1905,
+  "yearLabel": "c.1900–1910",
+  "place": "USA",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Lighting"
+  ],
+  "materials": [
+   "Glass",
+   "Bronze"
+  ],
+  "technique": [
+   "Stained glass",
+   "Casting"
+  ],
+  "style": [
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Colour",
+   "Pattern",
+   "Texture"
+  ],
+  "mood": [
+   "Elegant",
+   "Calm"
+  ],
+  "themes": [
+   "Nature",
+   "Home",
+   "Light"
+  ],
+  "wiki": "Tiffany_lamp",
+  "about": "Hundreds of pieces of coloured glass, each cut by hand and joined with copper foil, so that the shade glows like a garden when lit. Many of the best designs were by Clara Driscoll and her team of women glass-cutters.",
+  "look": [
+   "How does the lamp change when it is switched on? Which is more important, the object or the light?",
+   "What natural forms can you find in the pattern?",
+   "How has the bronze base been designed to match the shade?"
+  ],
+  "try": [
+   "Design a lampshade from coloured acetate or tissue based on drawings of a plant.",
+   "Make a paper stained-glass panel using black outlines and blocks of colour."
+  ]
+ },
+ {
+  "id": "anglepoise",
+  "title": "Anglepoise Lamp",
+  "artist": "George Carwardine",
+  "born": 1887,
+  "died": 1947,
+  "year": 1932,
+  "place": "England",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Lighting"
+  ],
+  "materials": [
+   "Steel"
+  ],
+  "technique": [
+   "Engineering"
+  ],
+  "style": [
+   "Modernism"
+  ],
+  "elements": [
+   "Line",
+   "Form"
+  ],
+  "mood": [
+   "Playful",
+   "Calm"
+  ],
+  "themes": [
+   "Work",
+   "Machines",
+   "The body"
+  ],
+  "wiki": "Anglepoise_lamp",
+  "about": "Designed by a car-suspension engineer, this lamp uses springs the way your arm uses muscles, so it stays wherever you put it. Nothing is hidden: how it works is how it looks.",
+  "look": [
+   "Which parts of the lamp resemble parts of a human arm?",
+   "How does the design show its function? Is anything there purely for decoration?",
+   "Why has this design lasted for over ninety years?"
+  ],
+  "try": [
+   "Design a product whose form is based on how part of the body moves.",
+   "Draw a mechanical object as a simple line drawing showing how its joints work."
+  ]
+ },
+ {
+  "id": "juicy-salif",
+  "title": "Juicy Salif",
+  "artist": "Philippe Starck",
+  "born": 1949,
+  "year": 1990,
+  "place": "France",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Kitchenware"
+  ],
+  "materials": [
+   "Aluminium"
+  ],
+  "technique": [
+   "Casting"
+  ],
+  "style": [
+   "Postmodern"
+  ],
+  "elements": [
+   "Form",
+   "Line"
+  ],
+  "mood": [
+   "Playful",
+   "Mysterious"
+  ],
+  "themes": [
+   "Home",
+   "Animals",
+   "Food"
+  ],
+  "wiki": "Juicy_Salif",
+  "palette": [
+   "#c9ccd1",
+   "#8d9199",
+   "#2b2d33",
+   "#f4f4f4"
+  ],
+  "about": "A lemon squeezer that looks like a spider or a spaceship, first sketched on a pizzeria napkin. It famously works badly. Starck said it was meant to start conversations, not squeeze lemons.",
+  "look": [
+   "What does the form remind you of? Why might a designer make a kitchen tool look like that?",
+   "Does it matter if a product doesn't function well, if people love how it looks?",
+   "Who is the target market for an object like this?"
+  ],
+  "try": [
+   "Redesign a boring kitchen tool based on an animal or insect.",
+   "Sketch ten quick ideas for one object in ten minutes, on scrap paper."
+  ]
+ },
+ {
+  "id": "imac-g3",
+  "title": "iMac G3",
+  "artist": "Apple (Jonathan Ive)",
+  "year": 1998,
+  "place": "USA",
+  "area": "design",
+  "category": "Product design",
+  "genre": [
+   "Technology"
+  ],
+  "materials": [
+   "Plastic"
+  ],
+  "technique": [
+   "Injection moulding"
+  ],
+  "style": [
+   "Postmodern"
+  ],
+  "elements": [
+   "Colour",
+   "Form"
+  ],
+  "mood": [
+   "Playful",
+   "Joyful"
+  ],
+  "themes": [
+   "Popular culture",
+   "Work",
+   "Machines"
+  ],
+  "wiki": "IMac_G3",
+  "host": true,
+  "about": "When every computer was a beige box, this one arrived in see-through 'Bondi blue' with a handle on top. It made a machine feel friendly, and showed that colour alone can change who wants a product.",
+  "look": [
+   "Why might a see-through case make technology feel less intimidating?",
+   "What is the handle for, if the computer is rarely carried?",
+   "How did colour help this stand out from its competition?"
+  ],
+  "try": [
+   "Redesign a dull piece of technology for a specific audience using colour and curved form.",
+   "Draw an object as if it were transparent, showing what is inside."
+  ]
+ },
+ {
+  "id": "glasgow-school-of-art",
+  "title": "Glasgow School of Art",
+  "artist": "Charles Rennie Mackintosh",
+  "born": 1868,
+  "died": 1928,
+  "year": 1909,
+  "yearLabel": "1897–1909",
+  "place": "Scotland",
+  "area": "design",
+  "category": "Architecture",
+  "genre": [
+   "Public building"
+  ],
+  "materials": [
+   "Stone",
+   "Glass",
+   "Iron"
+  ],
+  "technique": [
+   "Masonry",
+   "Ironwork"
+  ],
+  "style": [
+   "Glasgow Style",
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Line",
+   "Shape",
+   "Tone"
+  ],
+  "mood": [
+   "Powerful",
+   "Elegant"
+  ],
+  "themes": [
+   "Education",
+   "City",
+   "Light"
+  ],
+  "where": "Renfrew Street, Glasgow",
+  "wiki": "Glasgow_School_of_Art",
+  "publicSpace": true,
+  "about": "Mackintosh's masterpiece, begun when he was 28. Huge north-facing studio windows are set in heavy sandstone like a castle, softened by delicate ironwork. It was badly damaged by fires in 2014 and 2018.",
+  "look": [
+   "Why are the studio windows so large, and why do they face north?",
+   "Where can you see decoration, and where is the building left plain?",
+   "How does the building mix traditional Scottish architecture with something new?"
+  ],
+  "try": [
+   "Design the front of a building for a creative purpose, deciding where light needs to get in.",
+   "Draw ironwork details based on a plant, a bird or an insect."
+  ]
+ },
+ {
+  "id": "scottish-parliament",
+  "title": "Scottish Parliament Building",
+  "artist": "Enric Miralles",
+  "born": 1955,
+  "died": 2000,
+  "year": 2004,
+  "place": "Scotland",
+  "area": "design",
+  "category": "Architecture",
+  "genre": [
+   "Public building"
+  ],
+  "materials": [
+   "Concrete",
+   "Steel",
+   "Wood",
+   "Stone"
+  ],
+  "technique": [
+   "Construction"
+  ],
+  "style": [
+   "Postmodern"
+  ],
+  "elements": [
+   "Shape",
+   "Form",
+   "Pattern"
+  ],
+  "mood": [
+   "Playful",
+   "Mysterious"
+  ],
+  "themes": [
+   "Politics & protest",
+   "Nature",
+   "Identity"
+  ],
+  "where": "Holyrood, Edinburgh",
+  "wiki": "Scottish_Parliament_Building",
+  "publicSpace": true,
+  "about": "A parliament designed to grow out of the land rather than tower over it. Miralles took his shapes from upturned boats, leaves and the nearby crags. People still argue about whether it is beautiful.",
+  "look": [
+   "What natural or man-made forms can you find in its shapes?",
+   "How is this different from what you expect a government building to look like? Why might that matter?",
+   "How do the materials connect the building to Scotland?"
+  ],
+  "try": [
+   "Design a building for your community based on shapes from the local landscape.",
+   "Collect leaves, shells or stones and turn their outlines into a floor plan."
+  ]
+ },
+ {
+  "id": "va-dundee",
+  "title": "V&A Dundee",
+  "artist": "Kengo Kuma",
+  "born": 1954,
+  "year": 2018,
+  "place": "Scotland",
+  "area": "design",
+  "category": "Architecture",
+  "genre": [
+   "Public building"
+  ],
+  "materials": [
+   "Concrete",
+   "Steel"
+  ],
+  "technique": [
+   "Construction"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Texture",
+   "Line"
+  ],
+  "mood": [
+   "Powerful",
+   "Dramatic"
+  ],
+  "themes": [
+   "Nature",
+   "Water",
+   "City"
+  ],
+  "where": "Riverside Esplanade, Dundee",
+  "commons": "V&A Dundee (29762937217).jpg", "viewUrl": "https://en.wikipedia.org/wiki/V%26A_Dundee",
+  "publicSpace": true,
+  "about": "Scotland's design museum leans out over the River Tay like the prow of a ship. Its walls are hung with thousands of rough concrete strips, inspired by the layered cliffs of the Scottish coast.",
+  "look": [
+   "How do the horizontal strips create texture and shadow?",
+   "Does it look more like a ship, a cliff or something else? What gives you that impression?",
+   "How does the building relate to the water beside it?"
+  ],
+  "try": [
+   "Build a model from layered strips of card based on a cliff, shell or piece of bark.",
+   "Photograph a natural texture and use it to design the surface of a building."
+  ]
+ },
+ {
+  "id": "sagrada-familia",
+  "title": "Sagrada Família",
+  "artist": "Antoni Gaudí",
+  "born": 1852,
+  "died": 1926,
+  "year": 1882,
+  "yearLabel": "Begun 1882, still being built",
+  "place": "Spain",
+  "area": "design",
+  "category": "Architecture",
+  "genre": [
+   "Religious building"
+  ],
+  "materials": [
+   "Stone",
+   "Glass"
+  ],
+  "technique": [
+   "Masonry",
+   "Stained glass"
+  ],
+  "style": [
+   "Art Nouveau",
+   "Gothic"
+  ],
+  "elements": [
+   "Form",
+   "Texture",
+   "Colour"
+  ],
+  "mood": [
+   "Dramatic",
+   "Mysterious"
+  ],
+  "themes": [
+   "Belief",
+   "Nature",
+   "Light"
+  ],
+  "where": "Barcelona",
+  "wiki": "Sagrada_Família",
+  "publicSpace": true,
+  "about": "A church that looks as if it grew rather than was built. Gaudí based its columns on trees and its towers on termite mounds and honeycomb. It has been under construction for more than 140 years.",
+  "look": [
+   "Where can you find forms taken from nature?",
+   "How does it compare with a traditional church or cathedral you know?",
+   "How would light and colour change the experience inside?"
+  ],
+  "try": [
+   "Design a tower or column based on a close study of a plant stem, bone or shell.",
+   "Make a drip-castle or clay model exploring organic, melting forms."
+  ]
+ },
+ {
+  "id": "taj-mahal",
+  "title": "Taj Mahal",
+  "artist": "Ustad Ahmad Lahori (attributed)",
+  "year": 1648,
+  "yearLabel": "1632–1653",
+  "place": "India",
+  "area": "design",
+  "category": "Architecture",
+  "genre": [
+   "Religious building"
+  ],
+  "materials": [
+   "Marble",
+   "Stone"
+  ],
+  "technique": [
+   "Masonry",
+   "Inlay"
+  ],
+  "style": [
+   "Mughal"
+  ],
+  "elements": [
+   "Shape",
+   "Pattern",
+   "Tone"
+  ],
+  "mood": [
+   "Calm",
+   "Elegant"
+  ],
+  "themes": [
+   "Memory",
+   "Love",
+   "Belief"
+  ],
+  "where": "Agra",
+  "wiki": "Taj_Mahal",
+  "publicSpace": true,
+  "about": "A tomb built by the emperor Shah Jahan for his wife Mumtaz Mahal. Everything is perfectly symmetrical, doubled again in the long pool, and the white marble is inlaid with flowers made from semi-precious stones.",
+  "look": [
+   "Find the line of symmetry. What mood does such perfect balance create?",
+   "How does the reflection in the water add to the design?",
+   "How does the building change with the colour of the sky?"
+  ],
+  "try": [
+   "Design a symmetrical building or garden as a memorial to someone you admire.",
+   "Create a repeating inlay pattern from simplified flower shapes."
+  ]
+ },
+ {
+  "id": "lalique-dragonfly",
+  "title": "Dragonfly Woman Corsage Ornament",
+  "artist": "René Lalique",
+  "born": 1860,
+  "died": 1945,
+  "year": 1898,
+  "yearLabel": "1897–98",
+  "place": "France",
+  "area": "design",
+  "category": "Jewellery",
+  "genre": [
+   "Body adornment"
+  ],
+  "materials": [
+   "Gold",
+   "Enamel",
+   "Gemstones"
+  ],
+  "technique": [
+   "Enamelling",
+   "Goldsmithing"
+  ],
+  "style": [
+   "Art Nouveau"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Form"
+  ],
+  "mood": [
+   "Mysterious",
+   "Elegant",
+   "Unsettling"
+  ],
+  "themes": [
+   "Nature",
+   "Animals",
+   "Myth & story",
+   "Women"
+  ],
+  "where": "Calouste Gulbenkian Museum, Lisbon",
+  "commons": "Gulbenkian-Dragonfly woman.jpg",
+  "about": "Part woman, part dragonfly, part monster with huge claws. Lalique shocked the jewellery world by choosing enamel and glass for their colour over diamonds for their price. The wings are hinged so they move with the wearer.",
+  "look": [
+   "Is this beautiful, frightening or both? Which details give you that feeling?",
+   "How wearable is it? Who might have worn it, and where?",
+   "Why might Lalique have valued colour and craft above expensive stones?"
+  ],
+  "try": [
+   "Design a brooch that combines a human with an insect or bird.",
+   "Study a real insect wing and turn its structure into a pattern for a pendant."
+  ]
+ },
+ {
+  "id": "hunterston-brooch",
+  "title": "Hunterston Brooch",
+  "artist": "Unknown Celtic goldsmith",
+  "year": 700,
+  "yearLabel": "c.700 AD",
+  "place": "Scotland",
+  "area": "design",
+  "category": "Jewellery",
+  "genre": [
+   "Body adornment"
+  ],
+  "materials": [
+   "Silver",
+   "Gold",
+   "Amber"
+  ],
+  "technique": [
+   "Filigree",
+   "Goldsmithing"
+  ],
+  "style": [
+   "Celtic"
+  ],
+  "elements": [
+   "Pattern",
+   "Line",
+   "Texture"
+  ],
+  "mood": [
+   "Elegant",
+   "Mysterious"
+  ],
+  "themes": [
+   "Status",
+   "Animals",
+   "Identity"
+  ],
+  "where": "National Museum of Scotland, Edinburgh",
+  "wiki": "Hunterston_Brooch",
+  "about": "Found in Ayrshire in the 1830s, this cloak fastener is covered in gold wire twisted into interlaced animals so fine you need a magnifying glass to see them. Wearing it told everyone how important you were.",
+  "look": [
+   "Follow one line of the interlace. Where does it start and end?",
+   "What does this brooch tell us about the person who wore it?",
+   "How is function (holding a cloak) combined with decoration?"
+  ],
+  "try": [
+   "Design a badge or fastening that shows your identity using interlaced line.",
+   "Draw a knot pattern and hide a simplified animal inside it."
+  ]
+ },
+ {
+  "id": "strawberry-thief",
+  "title": "Strawberry Thief",
+  "artist": "William Morris",
+  "born": 1834,
+  "died": 1896,
+  "year": 1883,
+  "place": "England",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Textile design"
+  ],
+  "materials": [
+   "Cotton",
+   "Dye"
+  ],
+  "technique": [
+   "Block printing",
+   "Repeat pattern"
+  ],
+  "style": [
+   "Arts and Crafts"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Line"
+  ],
+  "mood": [
+   "Calm",
+   "Playful"
+  ],
+  "themes": [
+   "Nature",
+   "Animals",
+   "Home"
+  ],
+  "wiki": "Strawberry_Thief_(William_Morris)",
+  "about": "Morris watched thrushes stealing strawberries from his garden and turned them into his most famous fabric. It took days to print each length by hand using wooden blocks and natural indigo dye.",
+  "look": [
+   "Find where the pattern repeats and where it mirrors. How big is one unit?",
+   "How has Morris simplified the birds and plants while keeping them recognisable?",
+   "Why did Morris insist on hand-printing when machines were available?"
+  ],
+  "try": [
+   "Draw something from a garden or park and turn it into a mirrored repeat pattern.",
+   "Cut a lino or foam block and print a repeat in two colours."
+  ]
+ },
+ {
+  "id": "mondrian-dress",
+  "title": "Mondrian Dress",
+  "artist": "Yves Saint Laurent",
+  "born": 1936,
+  "died": 2008,
+  "year": 1965,
+  "place": "France",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Fashion"
+  ],
+  "materials": [
+   "Wool"
+  ],
+  "technique": [
+   "Tailoring"
+  ],
+  "style": [
+   "Modernism",
+   "De Stijl"
+  ],
+  "elements": [
+   "Colour",
+   "Shape",
+   "Line"
+  ],
+  "mood": [
+   "Playful",
+   "Elegant"
+  ],
+  "themes": [
+   "Popular culture",
+   "The body",
+   "Geometry"
+  ],
+  "wiki": "The_Mondrian_collection_of_Yves_Saint_Laurent",
+  "palette": [
+   "#f4f1e8",
+   "#c8102e",
+   "#1c3f94",
+   "#f2c80f",
+   "#111111"
+  ],
+  "about": "A painting turned into a dress. Each block of colour is a separate piece of wool jersey, sewn so precisely that the seams vanish into the black lines and the simple shift hangs perfectly flat.",
+  "look": [
+   "How has a flat painting been adapted to fit a moving body?",
+   "Why does such a simple shape suit this bold design?",
+   "Is it fair to borrow an artist's work for fashion? Does it change the meaning?"
+  ],
+  "try": [
+   "Choose an artwork from this site and design a garment based on it.",
+   "Design a T-shirt using only blocks of colour and black lines."
+  ]
+ },
+ {
+  "id": "kente",
+  "title": "Kente Cloth",
+  "artist": "Asante and Ewe weavers",
+  "year": 1700,
+  "yearLabel": "Woven since at least the 1600s",
+  "place": "Ghana",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Textile design"
+  ],
+  "materials": [
+   "Silk",
+   "Cotton"
+  ],
+  "technique": [
+   "Weaving",
+   "Repeat pattern"
+  ],
+  "style": [
+   "Asante"
+  ],
+  "elements": [
+   "Pattern",
+   "Colour",
+   "Shape"
+  ],
+  "mood": [
+   "Joyful",
+   "Powerful"
+  ],
+  "themes": [
+   "Identity",
+   "Status",
+   "Celebration"
+  ],
+  "wiki": "Kente_cloth",
+  "host": true,
+  "about": "Woven in narrow strips then sewn edge to edge, kente was once worn only by Asante royalty. Every colour and pattern has a name and a meaning: gold for wealth, green for growth, black for maturity.",
+  "look": [
+   "How do the strips line up to make a larger pattern? Where does it deliberately break?",
+   "What mood do the colours create together?",
+   "How can cloth communicate who someone is without words?"
+  ],
+  "try": [
+   "Weave paper strips in colours you have chosen to stand for parts of your identity.",
+   "Design a pattern where each colour and shape has a meaning, and write the key."
+  ]
+ },
+ {
+  "id": "platos-atlantis",
+  "title": "Plato's Atlantis",
+  "artist": "Alexander McQueen",
+  "born": 1969,
+  "died": 2010,
+  "year": 2009,
+  "yearLabel": "Spring/Summer 2010",
+  "place": "England",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Fashion"
+  ],
+  "materials": [
+   "Silk",
+   "Leather"
+  ],
+  "technique": [
+   "Digital printing",
+   "Tailoring"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Pattern",
+   "Form",
+   "Colour"
+  ],
+  "mood": [
+   "Unsettling",
+   "Dramatic"
+  ],
+  "themes": [
+   "Nature",
+   "Animals",
+   "Water",
+   "Dreams"
+  ],
+  "wiki": "Plato's_Atlantis",
+  "palette": [
+   "#1d6f7a",
+   "#6fb7a8",
+   "#c9a44c",
+   "#2a2440"
+  ],
+  "about": "McQueen's last complete collection imagined humans evolving to live under the sea. Snake and jellyfish skins were digitally printed and engineered to fit each garment, worn with towering 'Armadillo' boots.",
+  "look": [
+   "How have reptile and sea-creature patterns been placed to fit the body?",
+   "What do the exaggerated silhouettes and shoes do to the human shape?",
+   "Is this clothing, sculpture or performance?"
+  ],
+  "try": [
+   "Photograph animal skin, scales or shells and design a garment where the pattern follows the body.",
+   "Design shoes or a headpiece for a human adapted to live somewhere extreme."
+  ]
+ },
+ {
+  "id": "great-tapestry",
+  "title": "The Great Tapestry of Scotland",
+  "artist": "Andrew Crummy and 1,000 stitchers",
+  "born": 1959,
+  "year": 2013,
+  "place": "Scotland",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Textile design"
+  ],
+  "materials": [
+   "Wool",
+   "Linen"
+  ],
+  "technique": [
+   "Embroidery"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Line",
+   "Colour",
+   "Texture"
+  ],
+  "mood": [
+   "Joyful",
+   "Powerful"
+  ],
+  "themes": [
+   "Memory",
+   "Identity",
+   "Myth & story",
+   "Community"
+  ],
+  "where": "Galashiels, Scottish Borders",
+  "wiki": "Great_Tapestry_of_Scotland",
+  "palette": [
+   "#2f5d50",
+   "#b5651d",
+   "#d9c8a0",
+   "#34495e"
+  ],
+  "about": "The whole story of Scotland, from the Ice Age to today, told in 160 embroidered panels. Volunteers all over the country stitched for 50,000 hours, each group adding its own details and local touches.",
+  "look": [
+   "How do line and stitch create texture in a panel?",
+   "How is a complicated story fitted into a single picture?",
+   "What is gained when a thousand people make one artwork together?"
+  ],
+  "try": [
+   "Design a panel telling one moment in the story of your town or family.",
+   "Translate a line drawing into stitch on a small piece of fabric."
+  ]
+ },
+ {
+  "id": "vertigo-poster",
+  "title": "Vertigo film poster",
+  "artist": "Saul Bass",
+  "born": 1920,
+  "died": 1996,
+  "year": 1958,
+  "place": "USA",
+  "area": "design",
+  "category": "Graphic design",
+  "genre": [
+   "Poster"
+  ],
+  "materials": [
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Typography",
+   "Cut-outs"
+  ],
+  "style": [
+   "Modernism"
+  ],
+  "elements": [
+   "Shape",
+   "Colour",
+   "Line"
+  ],
+  "mood": [
+   "Unsettling",
+   "Dramatic"
+  ],
+  "themes": [
+   "Popular culture",
+   "Advertising",
+   "Dreams"
+  ],
+  "wiki": "Saul_Bass",
+  "palette": [
+   "#e2531f",
+   "#111111",
+   "#f5f1e6"
+  ],
+  "about": "Two tiny figures fall into a white spiral on a field of orange. Bass believed a film poster should boil the whole story down to one simple symbol, and hand-cut his rough, uneven lettering to match.",
+  "look": [
+   "How does the spiral communicate the idea of the film?",
+   "How do the hand-cut lettering and the imagery work together in the layout?",
+   "Why use only three colours? How does that affect visual impact?"
+  ],
+  "try": [
+   "Design a poster for a film you love using one symbol, two colours and cut paper.",
+   "Cut your own lettering from black paper instead of using a font."
+  ]
+ },
+ {
+  "id": "chang-bracelet",
+  "title": "Bracelet",
+  "artist": "Peter Chang",
+  "born": 1944,
+  "died": 2017,
+  "year": 1995,
+  "yearLabel": "1990s",
+  "place": "Scotland",
+  "area": "design",
+  "category": "Jewellery",
+  "genre": [
+   "Body adornment"
+  ],
+  "materials": [
+   "Plastic",
+   "Resin"
+  ],
+  "technique": [
+   "Carving",
+   "Lacquering"
+  ],
+  "style": [
+   "Contemporary",
+   "Postmodern"
+  ],
+  "elements": [
+   "Colour",
+   "Form",
+   "Pattern"
+  ],
+  "mood": [
+   "Playful",
+   "Joyful"
+  ],
+  "themes": [
+   "Nature",
+   "Popular culture",
+   "The body"
+  ],
+  "wiki": "Peter_Chang_(artist)",
+  "palette": [
+   "#e4002b",
+   "#00a36c",
+   "#ffd100",
+   "#1d4ed8",
+   "#111111"
+  ],
+  "about": "Glasgow-based Chang made jewellery from throwaway plastic: old signs, toothbrushes, pens. Carved, layered and polished by hand for weeks, his bangles look like sea creatures or sweets from another planet.",
+  "look": [
+   "What natural forms do the shapes remind you of?",
+   "How wearable is it? Consider size, weight and comfort.",
+   "What does using waste plastic instead of gold say about value?"
+  ],
+  "try": [
+   "Make a bangle from recycled plastic packaging, layered and sanded.",
+   "Design jewellery based on a deep-sea creature in clashing colours."
+  ]
+ },
+ {
+  "id": "skeleton-dress",
+  "title": "Skeleton Dress",
+  "artist": "Iris van Herpen",
+  "born": 1984,
+  "year": 2011,
+  "place": "Netherlands",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Fashion"
+  ],
+  "materials": [
+   "Plastic"
+  ],
+  "technique": [
+   "3D printing"
+  ],
+  "style": [
+   "Contemporary"
+  ],
+  "elements": [
+   "Form",
+   "Line",
+   "Texture"
+  ],
+  "mood": [
+   "Unsettling",
+   "Mysterious",
+   "Elegant"
+  ],
+  "themes": [
+   "The body",
+   "Science",
+   "Nature",
+   "Machines"
+  ],
+  "wiki": "Iris_van_Herpen",
+  "palette": [
+   "#f2efe8",
+   "#cfc8b8",
+   "#8c8577",
+   "#1b1b1b"
+  ],
+  "about": "A dress with no fabric and no stitching. Designed on a computer and 3D-printed in white plastic, it wraps the body in an extra skeleton, as if the wearer's bones were growing on the outside.",
+  "look": [
+   "How has new technology made a form that couldn't be sewn?",
+   "How wearable is it? Who is it for?",
+   "What were the designer's sources of inspiration?"
+  ],
+  "try": [
+   "Design a garment that shows what is normally hidden inside the body.",
+   "Build a wearable structure from card strips, straws or 3D-pen lines."
+  ]
+ },
+ {
+  "id": "glasgow-toile",
+  "title": "Glasgow Toile",
+  "artist": "Timorous Beasties",
+  "year": 2004,
+  "place": "Scotland",
+  "area": "design",
+  "category": "Fashion & textiles",
+  "genre": [
+   "Textile design"
+  ],
+  "materials": [
+   "Linen",
+   "Paper",
+   "Ink"
+  ],
+  "technique": [
+   "Screen printing",
+   "Repeat pattern"
+  ],
+  "style": [
+   "Contemporary",
+   "Postmodern"
+  ],
+  "elements": [
+   "Line",
+   "Pattern",
+   "Tone"
+  ],
+  "mood": [
+   "Playful",
+   "Unsettling"
+  ],
+  "themes": [
+   "City",
+   "Everyday life",
+   "Community",
+   "Home"
+  ],
+  "wiki": "Timorous_Beasties",
+  "palette": [
+   "#f3efe4",
+   "#7a1f2b",
+   "#b98b8f",
+   "#3a2a2a"
+  ],
+  "about": "From across the room it looks like a polite 18th-century French fabric of shepherds and trees. Look closer: tower blocks, a man drinking on a bench, the Glasgow skyline. Traditional pattern, modern city.",
+  "look": [
+   "What do you notice first, and what do you notice second?",
+   "How has a historical style been used to say something about today?",
+   "Who is the target market for wallpaper like this?"
+  ],
+  "try": [
+   "Draw scenes from your own street and arrange them as an old-fashioned repeat pattern.",
+   "Take a traditional pattern and swap in modern imagery."
+  ]
+ }
+]

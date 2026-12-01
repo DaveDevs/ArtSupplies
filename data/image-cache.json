@@ -1,0 +1,1700 @@
+{
+ "cycles-perfecta": {
+  "key": "[null,\"Alfons Mucha - 1902 - Cycles Perfecta.jpg\",null,null,1939]",
+  "hosted": true,
+  "page": null,
+  "file": "Alfons Mucha - 1902 - Cycles Perfecta.jpg",
+  "w": 909,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Alphonse Mucha",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1902_-_Cycles_Perfecta.jpg",
+  "palette": [
+   {
+    "hex": "#a37f4d",
+    "weight": 0.395
+   },
+   {
+    "hex": "#c3a977",
+    "weight": 0.279
+   },
+   {
+    "hex": "#d7caa8",
+    "weight": 0.21
+   },
+   {
+    "hex": "#f0e4be",
+    "weight": 0.067
+   },
+   {
+    "hex": "#f7f3e3",
+    "weight": 0.032
+   }
+  ]
+ },
+ "nord-express": {
+  "key": "[\"A._M._Cassandre\",null,null,null,1968]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Cassandre"
+ },
+ "scher-noise-funk": {
+  "key": "[\"Paula_Scher\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Paula_Scher"
+ },
+ "moulin-rouge": {
+  "key": "[\"Moulin_Rouge:_La_Goulue\",null,null,null,1901]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Moulin_Rouge%3A_La_Goulue",
+  "file": "Henri_de_Toulouse-Lautrec,_Moulin_Rouge_-_La_Goulue,_1891_-_The_Metropolitan_Museum_of_Art.jpg",
+  "w": 796,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Henri de Toulouse-Lautrec",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_Moulin_Rouge_-_La_Goulue,_1891_-_The_Metropolitan_Museum_of_Art.jpg",
+  "palette": [
+   {
+    "hex": "#b2a282",
+    "weight": 0.28
+   },
+   {
+    "hex": "#dfcea8",
+    "weight": 0.263
+   },
+   {
+    "hex": "#7b7166",
+    "weight": 0.213
+   },
+   {
+    "hex": "#162731",
+    "weight": 0.094
+   },
+   {
+    "hex": "#bc7a4a",
+    "weight": 0.084
+   },
+   {
+    "hex": "#f1d047",
+    "weight": 0.066
+   }
+  ]
+ },
+ "red-wedge": {
+  "key": "[\"Beat_the_Whites_with_the_Red_Wedge\",null,null,null,1941]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Beat_the_Whites_with_the_Red_Wedge",
+  "file": "Klinom_Krasnym_Bej_Belych.JPG",
+  "w": 1280,
+  "h": 1024,
+  "license": "Public domain",
+  "credit": "El Lissitzky",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG",
+  "palette": [
+   {
+    "hex": "#f2f1e0",
+    "weight": 0.383
+   },
+   {
+    "hex": "#121314",
+    "weight": 0.217
+   },
+   {
+    "hex": "#b95637",
+    "weight": 0.116
+   },
+   {
+    "hex": "#ddd5c5",
+    "weight": 0.11
+   },
+   {
+    "hex": "#a1978c",
+    "weight": 0.089
+   },
+   {
+    "hex": "#f8faec",
+    "weight": 0.085
+   }
+  ]
+ },
+ "hill-house-chair": {
+  "key": "[null,\"National Museum of Ethnology, Osaka - Chair \\\"Ladder-back chair\\\" - Glasgow in United Kingdom - Made by Charles Rennie Mackintosh in 2006 (originally 1903).jpg\",null,null,1928]",
+  "hosted": true,
+  "page": null,
+  "file": "National Museum of Ethnology, Osaka - Chair \"Ladder-back chair\" - Glasgow in United Kingdom - Made by Charles Rennie Mackintosh in 2006 (originally 1903).jpg",
+  "w": 960,
+  "h": 1280,
+  "license": "CC BY-SA 3.0",
+  "credit": "Yanajin33",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Ethnology,_Osaka_-_Chair_%22Ladder-back_chair%22_-_Glasgow_in_United_Kingdom_-_Made_by_Charles_Rennie_Mackintosh_in_2006_(originally_1903).jpg",
+  "palette": [
+   {
+    "hex": "#98a19e",
+    "weight": 0.6
+   },
+   {
+    "hex": "#6e7571",
+    "weight": 0.155
+   },
+   {
+    "hex": "#2a3030",
+    "weight": 0.128
+   },
+   {
+    "hex": "#b0f4fb",
+    "weight": 0.04
+   },
+   {
+    "hex": "#77aeba",
+    "weight": 0.04
+   },
+   {
+    "hex": "#8ccfdd",
+    "weight": 0.037
+   }
+  ]
+ },
+ "red-blue-chair": {
+  "key": "[\"Red_and_Blue_Chair\",null,null,null,1964]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Red_and_Blue_Chair"
+ },
+ "tiffany-lamp": {
+  "key": "[\"Tiffany_lamp\",null,null,null,1944]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Tiffany_lamp",
+  "file": "Clara_Wolcott_Driscoll_(American,_1861-1944),_Tiffany_Studios_(American,_1902-1932)_-_Peacock_Table_Lamp_-_2018.281_-_Cleveland_Museum_of_Art.jpg",
+  "w": 978,
+  "h": 1280,
+  "license": "CC0",
+  "credit": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clara_Wolcott_Driscoll_(American,_1861-1944),_Tiffany_Studios_(American,_1902-1932)_-_Peacock_Table_Lamp_-_2018.281_-_Cleveland_Museum_of_Art.jpg",
+  "palette": [
+   {
+    "hex": "#080808",
+    "weight": 0.26
+   },
+   {
+    "hex": "#393228",
+    "weight": 0.181
+   },
+   {
+    "hex": "#b6b5a8",
+    "weight": 0.153
+   },
+   {
+    "hex": "#1d1d1c",
+    "weight": 0.148
+   },
+   {
+    "hex": "#57503f",
+    "weight": 0.142
+   },
+   {
+    "hex": "#897e63",
+    "weight": 0.116
+   }
+  ]
+ },
+ "anglepoise": {
+  "key": "[\"Anglepoise_lamp\",null,null,null,1947]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Anglepoise_lamp",
+  "file": "Anglepoise1227.jpg",
+  "w": 318,
+  "h": 480,
+  "license": "Public domain",
+  "credit": "CATMANUM",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anglepoise1227.jpg",
+  "palette": [
+   {
+    "hex": "#161616",
+    "weight": 0.257
+   },
+   {
+    "hex": "#090909",
+    "weight": 0.239
+   },
+   {
+    "hex": "#2f2f2f",
+    "weight": 0.226
+   },
+   {
+    "hex": "#656565",
+    "weight": 0.125
+   },
+   {
+    "hex": "#c5c5c5",
+    "weight": 0.106
+   },
+   {
+    "hex": "#030303",
+    "weight": 0.047
+   }
+  ]
+ },
+ "juicy-salif": {
+  "key": "[\"Juicy_Salif\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Juicy_Salif"
+ },
+ "imac-g3": {
+  "key": "[\"IMac_G3\",null,true,null,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/IMac_G3",
+  "file": "IMac_G3_Bondi_Blue,_three-quarters_view.png",
+  "w": 1280,
+  "h": 1194,
+  "license": "CC BY-SA 4.0",
+  "credit": "Alterations by David Fuchs ; original by Rama , licensed CC-by-SA",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue,_three-quarters_view.png",
+  "palette": [
+   {
+    "hex": "#bfb9bc",
+    "weight": 0.289
+   },
+   {
+    "hex": "#000000",
+    "weight": 0.221
+   },
+   {
+    "hex": "#1c3341",
+    "weight": 0.183
+   },
+   {
+    "hex": "#64686f",
+    "weight": 0.127
+   },
+   {
+    "hex": "#0f1822",
+    "weight": 0.126
+   },
+   {
+    "hex": "#010e20",
+    "weight": 0.054
+   }
+  ]
+ },
+ "glasgow-school-of-art": {
+  "key": "[\"Glasgow_School_of_Art\",null,null,true,1928]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Glasgow_School_of_Art",
+  "file": "Schoolofart1.jpg",
+  "w": 1280,
+  "h": 960,
+  "license": "CC BY-SA 3.0",
+  "credit": "No machine-readable author provided. Twid assumed (based on copyright claims).",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schoolofart1.jpg",
+  "palette": [
+   {
+    "hex": "#5a5c58",
+    "weight": 0.22
+   },
+   {
+    "hex": "#7c7b75",
+    "weight": 0.197
+   },
+   {
+    "hex": "#3b3f40",
+    "weight": 0.193
+   },
+   {
+    "hex": "#181c1d",
+    "weight": 0.145
+   },
+   {
+    "hex": "#fbfcfd",
+    "weight": 0.139
+   },
+   {
+    "hex": "#9ca2a7",
+    "weight": 0.106
+   }
+  ]
+ },
+ "scottish-parliament": {
+  "key": "[\"Scottish_Parliament_Building\",null,null,true,2000]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Scottish_Parliament_Building",
+  "file": "Holyrood_Parliament_Edinburgh_(6096619764).jpg",
+  "w": 1280,
+  "h": 782,
+  "license": "CC BY-SA 2.0",
+  "credit": "dun_deagh",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holyrood_Parliament_Edinburgh_(6096619764).jpg",
+  "palette": [
+   {
+    "hex": "#9c978f",
+    "weight": 0.22
+   },
+   {
+    "hex": "#79736a",
+    "weight": 0.21
+   },
+   {
+    "hex": "#bbc0c9",
+    "weight": 0.167
+   },
+   {
+    "hex": "#5f564a",
+    "weight": 0.164
+   },
+   {
+    "hex": "#3c352e",
+    "weight": 0.149
+   },
+   {
+    "hex": "#5b5621",
+    "weight": 0.089
+   }
+  ]
+ },
+ "va-dundee": {
+  "key": "[null,\"V&A Dundee (29762937217).jpg\",null,true,null]",
+  "hosted": true,
+  "page": null,
+  "file": "V&A Dundee (29762937217).jpg",
+  "w": 1280,
+  "h": 693,
+  "license": "CC BY 2.0",
+  "credit": "Daniel from Glasgow, United Kingdom",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%26A_Dundee_(29762937217).jpg",
+  "palette": [
+   {
+    "hex": "#6b6864",
+    "weight": 0.269
+   },
+   {
+    "hex": "#4f4b4b",
+    "weight": 0.233
+   },
+   {
+    "hex": "#c0c8d2",
+    "weight": 0.144
+   },
+   {
+    "hex": "#e5ecf3",
+    "weight": 0.136
+   },
+   {
+    "hex": "#2b292b",
+    "weight": 0.127
+   },
+   {
+    "hex": "#8c8b88",
+    "weight": 0.091
+   }
+  ]
+ },
+ "sagrada-familia": {
+  "key": "[\"Sagrada_Família\",null,null,true,1926]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+  "file": "SF_maig_2_cropped.jpg",
+  "w": 879,
+  "h": 1280,
+  "license": "CC BY-SA 4.0",
+  "credit": "Canaan",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg",
+  "palette": [
+   {
+    "hex": "#3f3926",
+    "weight": 0.251
+   },
+   {
+    "hex": "#877665",
+    "weight": 0.211
+   },
+   {
+    "hex": "#c7d2de",
+    "weight": 0.179
+   },
+   {
+    "hex": "#e1e7ed",
+    "weight": 0.133
+   },
+   {
+    "hex": "#adb3bb",
+    "weight": 0.127
+   },
+   {
+    "hex": "#eef1f4",
+    "weight": 0.099
+   }
+  ]
+ },
+ "taj-mahal": {
+  "key": "[\"Taj_Mahal\",null,null,true,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Taj_Mahal",
+  "file": "Taj_Mahal_(Edited).jpeg",
+  "w": 1280,
+  "h": 842,
+  "license": "CC BY-SA 4.0",
+  "credit": "Yann ; edited by Jim Carter",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+  "palette": [
+   {
+    "hex": "#a4b2bf",
+    "weight": 0.258
+   },
+   {
+    "hex": "#7899c0",
+    "weight": 0.256
+   },
+   {
+    "hex": "#999485",
+    "weight": 0.168
+   },
+   {
+    "hex": "#cbcfd4",
+    "weight": 0.117
+   },
+   {
+    "hex": "#656749",
+    "weight": 0.114
+   },
+   {
+    "hex": "#2b2f1b",
+    "weight": 0.086
+   }
+  ]
+ },
+ "lalique-dragonfly": {
+  "key": "[null,\"Gulbenkian-Dragonfly woman.jpg\",null,null,1945]",
+  "hosted": true,
+  "page": null,
+  "file": "Gulbenkian-Dragonfly woman.jpg",
+  "w": 1280,
+  "h": 748,
+  "license": "CC BY-SA 3.0",
+  "credit": "Xauxa",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulbenkian-Dragonfly_woman.jpg",
+  "palette": [
+   {
+    "hex": "#000000",
+    "weight": 0.554
+   },
+   {
+    "hex": "#4f4d37",
+    "weight": 0.146
+   },
+   {
+    "hex": "#2c251b",
+    "weight": 0.107
+   },
+   {
+    "hex": "#171110",
+    "weight": 0.081
+   },
+   {
+    "hex": "#8b8263",
+    "weight": 0.067
+   },
+   {
+    "hex": "#070507",
+    "weight": 0.046
+   }
+  ]
+ },
+ "hunterston-brooch": {
+  "key": "[\"Hunterston_Brooch\",null,null,null,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Hunterston_Brooch",
+  "file": "NMSHunterstonBrooch1_(cropped).jpg",
+  "w": 1239,
+  "h": 1280,
+  "license": "CC BY-SA 4.0",
+  "credit": "National Museums Scotland",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMSHunterstonBrooch1_(cropped).jpg",
+  "palette": [
+   {
+    "hex": "#535354",
+    "weight": 0.361
+   },
+   {
+    "hex": "#a69977",
+    "weight": 0.16
+   },
+   {
+    "hex": "#62605c",
+    "weight": 0.157
+   },
+   {
+    "hex": "#897a57",
+    "weight": 0.142
+   },
+   {
+    "hex": "#43413d",
+    "weight": 0.12
+   },
+   {
+    "hex": "#131313",
+    "weight": 0.061
+   }
+  ]
+ },
+ "strawberry-thief": {
+  "key": "[\"Strawberry_Thief_(William_Morris)\",null,null,null,1896]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Strawberry_Thief",
+  "file": "Strawberrythief.jpg",
+  "w": 736,
+  "h": 472,
+  "license": "Public domain",
+  "credit": "The original uploader was VAwebteam at English Wikipedia .",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberrythief.jpg",
+  "palette": [
+   {
+    "hex": "#52514b",
+    "weight": 0.424
+   },
+   {
+    "hex": "#6c6965",
+    "weight": 0.287
+   },
+   {
+    "hex": "#9c8b70",
+    "weight": 0.089
+   },
+   {
+    "hex": "#aea89c",
+    "weight": 0.087
+   },
+   {
+    "hex": "#80858b",
+    "weight": 0.08
+   },
+   {
+    "hex": "#dcd7cd",
+    "weight": 0.032
+   }
+  ]
+ },
+ "mondrian-dress": {
+  "key": "[\"The_Mondrian_collection_of_Yves_Saint_Laurent\",null,null,null,2008]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Mondrian_Collection"
+ },
+ "kente": {
+  "key": "[\"Kente_cloth\",null,true,null,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Kente_cloth",
+  "file": "Kent_wove.jpg",
+  "w": 371,
+  "h": 513,
+  "license": "CC BY-SA 3.0",
+  "credit": "User:Bottracker",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kent_wove.jpg",
+  "palette": [
+   {
+    "hex": "#e4a33a",
+    "weight": 0.193
+   },
+   {
+    "hex": "#a46b1e",
+    "weight": 0.181
+   },
+   {
+    "hex": "#818b6b",
+    "weight": 0.169
+   },
+   {
+    "hex": "#364f37",
+    "weight": 0.164
+   },
+   {
+    "hex": "#307e89",
+    "weight": 0.161
+   },
+   {
+    "hex": "#b0b39a",
+    "weight": 0.133
+   }
+  ]
+ },
+ "platos-atlantis": {
+  "key": "[\"Plato's_Atlantis\",null,null,null,2010]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Plato's_Atlantis"
+ },
+ "great-tapestry": {
+  "key": "[\"Great_Tapestry_of_Scotland\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Great_Tapestry_of_Scotland"
+ },
+ "vertigo-poster": {
+  "key": "[\"Saul_Bass\",null,null,null,1996]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Saul_Bass"
+ },
+ "chang-bracelet": {
+  "key": "[\"Peter_Chang_(artist)\",null,null,null,2017]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Peter_Chang_(artist)"
+ },
+ "skeleton-dress": {
+  "key": "[\"Iris_van_Herpen\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Iris_van_Herpen"
+ },
+ "glasgow-toile": {
+  "key": "[\"Timorous_Beasties\",null,null,null,null]",
+  "hosted": false,
+  "reason": "article has no lead image",
+  "page": "https://en.wikipedia.org/wiki/Timorous_Beasties"
+ },
+ "two-fridas": {
+  "key": "[\"The_Two_Fridas\",null,false,null,1954]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/The_Two_Fridas"
+ },
+ "guernica": {
+  "key": "[\"Guernica_(Picasso)\",null,null,null,1973]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Guernica_(Picasso)"
+ },
+ "starry-night": {
+  "key": "[\"The_Starry_Night\",null,null,null,1890]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "file": "Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "w": 1280,
+  "h": 1014,
+  "license": "Public domain",
+  "credit": "Vincent van Gogh",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "palette": [
+   {
+    "hex": "#556f93",
+    "weight": 0.227
+   },
+   {
+    "hex": "#3b4f7d",
+    "weight": 0.194
+   },
+   {
+    "hex": "#333e4f",
+    "weight": 0.177
+   },
+   {
+    "hex": "#212525",
+    "weight": 0.171
+   },
+   {
+    "hex": "#758a94",
+    "weight": 0.148
+   },
+   {
+    "hex": "#a4ab83",
+    "weight": 0.083
+   }
+  ]
+ },
+ "great-wave": {
+  "key": "[\"The_Great_Wave_off_Kanagawa\",null,null,null,1849]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+  "file": "Tsunami_by_hokusai_19th_century.jpg",
+  "w": 1280,
+  "h": 860,
+  "license": "Public domain",
+  "credit": "Katsushika Hokusai",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "palette": [
+   {
+    "hex": "#f4eeda",
+    "weight": 0.273
+   },
+   {
+    "hex": "#f2e3c2",
+    "weight": 0.207
+   },
+   {
+    "hex": "#ced0c3",
+    "weight": 0.17
+   },
+   {
+    "hex": "#385875",
+    "weight": 0.126
+   },
+   {
+    "hex": "#7a888f",
+    "weight": 0.116
+   },
+   {
+    "hex": "#aeb3ab",
+    "weight": 0.109
+   }
+  ]
+ },
+ "pearl-earring": {
+  "key": "[\"Girl_with_a_Pearl_Earring\",null,null,null,1675]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+  "file": "1665_Girl_with_a_Pearl_Earring.jpg",
+  "w": 1081,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Johannes Vermeer",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+  "palette": [
+   {
+    "hex": "#292419",
+    "weight": 0.267
+   },
+   {
+    "hex": "#241b0f",
+    "weight": 0.219
+   },
+   {
+    "hex": "#b8a58a",
+    "weight": 0.176
+   },
+   {
+    "hex": "#716651",
+    "weight": 0.142
+   },
+   {
+    "hex": "#414139",
+    "weight": 0.102
+   },
+   {
+    "hex": "#20150a",
+    "weight": 0.094
+   }
+  ]
+ },
+ "scream": {
+  "key": "[\"The_Scream\",null,null,null,1944]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Scream",
+  "file": "Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+  "w": 1031,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Edvard Munch",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+  "palette": [
+   {
+    "hex": "#695c54",
+    "weight": 0.23
+   },
+   {
+    "hex": "#4f4a4a",
+    "weight": 0.217
+   },
+   {
+    "hex": "#806d5a",
+    "weight": 0.207
+   },
+   {
+    "hex": "#ab6d4a",
+    "weight": 0.131
+   },
+   {
+    "hex": "#9e5841",
+    "weight": 0.118
+   },
+   {
+    "hex": "#9e7c5c",
+    "weight": 0.098
+   }
+  ]
+ },
+ "basket-of-apples": {
+  "key": "[\"The_Basket_of_Apples\",null,null,null,1906]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Basket_of_Apples",
+  "file": "Paul_Cézanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
+  "w": 1280,
+  "h": 1025,
+  "license": "Public domain",
+  "credit": "Paul Cézanne",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
+  "palette": [
+   {
+    "hex": "#b8bfac",
+    "weight": 0.24
+   },
+   {
+    "hex": "#9ba999",
+    "weight": 0.187
+   },
+   {
+    "hex": "#7b5f30",
+    "weight": 0.172
+   },
+   {
+    "hex": "#423f30",
+    "weight": 0.17
+   },
+   {
+    "hex": "#737d70",
+    "weight": 0.125
+   },
+   {
+    "hex": "#ab8c4c",
+    "weight": 0.106
+   }
+  ]
+ },
+ "composition-viii": {
+  "key": "[null,\"Vassily Kandinsky, 1923 - Composition 8, huile sur toile, 140 cm x 201 cm, Musée Guggenheim, New York.jpg\",null,null,1944]",
+  "hosted": true,
+  "page": null,
+  "file": "Vassily Kandinsky, 1923 - Composition 8, huile sur toile, 140 cm x 201 cm, Musée Guggenheim, New York.jpg",
+  "w": 1090,
+  "h": 755,
+  "license": "Public domain",
+  "credit": "Wassily Kandinsky",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
+  "palette": [
+   {
+    "hex": "#d8cfad",
+    "weight": 0.339
+   },
+   {
+    "hex": "#e6e0c3",
+    "weight": 0.296
+   },
+   {
+    "hex": "#aeb19b",
+    "weight": 0.131
+   },
+   {
+    "hex": "#917d63",
+    "weight": 0.111
+   },
+   {
+    "hex": "#e0b774",
+    "weight": 0.063
+   },
+   {
+    "hex": "#442b32",
+    "weight": 0.06
+   }
+  ]
+ },
+ "the-kiss": {
+  "key": "[\"The_Kiss_(Klimt)\",null,null,null,1918]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+  "file": "The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+  "w": 1276,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Gustav Klimt",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+  "palette": [
+   {
+    "hex": "#97854b",
+    "weight": 0.298
+   },
+   {
+    "hex": "#836e38",
+    "weight": 0.268
+   },
+   {
+    "hex": "#8b8e6a",
+    "weight": 0.162
+   },
+   {
+    "hex": "#bfa651",
+    "weight": 0.16
+   },
+   {
+    "hex": "#b1a37d",
+    "weight": 0.059
+   },
+   {
+    "hex": "#5b4c28",
+    "weight": 0.053
+   }
+  ]
+ },
+ "skating-minister": {
+  "key": "[\"The_Skating_Minister\",null,null,null,1823]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Skating_Minister",
+  "file": "Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg",
+  "w": 1058,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Henry Raeburn",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg",
+  "palette": [
+   {
+    "hex": "#746e60",
+    "weight": 0.247
+   },
+   {
+    "hex": "#6a5f50",
+    "weight": 0.215
+   },
+   {
+    "hex": "#5f6057",
+    "weight": 0.173
+   },
+   {
+    "hex": "#90816e",
+    "weight": 0.16
+   },
+   {
+    "hex": "#4f4b40",
+    "weight": 0.106
+   },
+   {
+    "hex": "#21201f",
+    "weight": 0.099
+   }
+  ]
+ },
+ "peploe-apples": {
+  "key": "[null,\"Samuel Peploe - Still life- apples and jar - Google Art Project.jpg\",null,null,1935]",
+  "hosted": true,
+  "page": null,
+  "file": "Samuel Peploe - Still life- apples and jar - Google Art Project.jpg",
+  "w": 1280,
+  "h": 1153,
+  "license": "Public domain",
+  "credit": "Samuel Peploe",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samuel_Peploe_-_Still_life-_apples_and_jar_-_Google_Art_Project.jpg",
+  "palette": [
+   {
+    "hex": "#1e1818",
+    "weight": 0.209
+   },
+   {
+    "hex": "#2f1e19",
+    "weight": 0.179
+   },
+   {
+    "hex": "#ccc3af",
+    "weight": 0.171
+   },
+   {
+    "hex": "#998864",
+    "weight": 0.166
+   },
+   {
+    "hex": "#6f5338",
+    "weight": 0.146
+   },
+   {
+    "hex": "#43342b",
+    "weight": 0.13
+   }
+  ]
+ },
+ "catterline-in-winter": {
+  "key": "[\"Joan_Eardley\",null,null,null,1963]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Joan_Eardley"
+ },
+ "heroic-dosser": {
+  "key": "[\"Peter_Howson\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Peter_Howson"
+ },
+ "propped": {
+  "key": "[\"Jenny_Saville\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Jenny_Saville"
+ },
+ "cakes": {
+  "key": "[\"Wayne_Thiebaud\",null,null,null,2021]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Wayne_Thiebaud"
+ },
+ "marilyn-diptych": {
+  "key": "[\"Marilyn_Diptych\",null,null,null,1987]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Marilyn_Diptych"
+ },
+ "a-bigger-splash": {
+  "key": "[\"A_Bigger_Splash\",null,null,null,null]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/A_Bigger_Splash"
+ },
+ "basquiat-skull": {
+  "key": "[\"Untitled_(Skull)\",null,null,null,1988]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Untitled_(Skull)"
+ },
+ "persistence-of-memory": {
+  "key": "[\"The_Persistence_of_Memory\",null,null,null,1989]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory"
+ },
+ "hiroshige-shower": {
+  "key": "[\"Sudden_Shower_over_Shin-Ōhashi_bridge_and_Atake\",null,null,null,1858]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake",
+  "file": "Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg",
+  "w": 877,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Utagawa Hiroshige",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg",
+  "palette": [
+   {
+    "hex": "#8e8f80",
+    "weight": 0.437
+   },
+   {
+    "hex": "#5c504b",
+    "weight": 0.3
+   },
+   {
+    "hex": "#e9d2ad",
+    "weight": 0.119
+   },
+   {
+    "hex": "#d3b38f",
+    "weight": 0.082
+   },
+   {
+    "hex": "#ede1cc",
+    "weight": 0.033
+   },
+   {
+    "hex": "#f2ead7",
+    "weight": 0.029
+   }
+  ]
+ },
+ "durer-rhinoceros": {
+  "key": "[\"Dürer's_Rhinoceros\",null,null,null,1528]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/D%C3%BCrer's_Rhinoceros",
+  "file": "The_Rhinoceros_(NGA_1964.8.697)_enhanced.png",
+  "w": 1280,
+  "h": 1010,
+  "license": "Public domain",
+  "credit": "Albrecht Dürer",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Rhinoceros_(NGA_1964.8.697)_enhanced.png",
+  "palette": [
+   {
+    "hex": "#b3a79e",
+    "weight": 0.252
+   },
+   {
+    "hex": "#998c85",
+    "weight": 0.201
+   },
+   {
+    "hex": "#c9bdb4",
+    "weight": 0.168
+   },
+   {
+    "hex": "#ded2c8",
+    "weight": 0.135
+   },
+   {
+    "hex": "#726662",
+    "weight": 0.125
+   },
+   {
+    "hex": "#ede3da",
+    "weight": 0.119
+   }
+  ]
+ },
+ "woman-with-dead-child": {
+  "key": "[\"Woman_with_Dead_Child\",null,null,null,1945]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Woman_with_Dead_Child",
+  "file": "Kollwitz.jpg",
+  "w": 1280,
+  "h": 1123,
+  "license": "Public domain",
+  "credit": "Käthe Kollwitz",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kollwitz.jpg",
+  "palette": [
+   {
+    "hex": "#5e5b53",
+    "weight": 0.293
+   },
+   {
+    "hex": "#8f8677",
+    "weight": 0.264
+   },
+   {
+    "hex": "#baad97",
+    "weight": 0.214
+   },
+   {
+    "hex": "#cec1ac",
+    "weight": 0.163
+   },
+   {
+    "hex": "#dbcfbe",
+    "weight": 0.053
+   }
+  ]
+ },
+ "vitruvian-man": {
+  "key": "[\"Vitruvian_Man\",null,null,null,1519]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Vitruvian_Man",
+  "file": "Da_Vinci_Vitruve_Luc_Viatour.jpg",
+  "w": 942,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Leonardo da Vinci",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+  "palette": [
+   {
+    "hex": "#caa96c",
+    "weight": 0.527
+   },
+   {
+    "hex": "#ebcd95",
+    "weight": 0.382
+   },
+   {
+    "hex": "#8e7650",
+    "weight": 0.053
+   }
+  ]
+ },
+ "david": {
+  "key": "[\"David_(Michelangelo)\",null,null,null,1564]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+  "file": "Michelangelo's_David_-_right_view_2.jpg",
+  "w": 874,
+  "h": 1280,
+  "license": "CC BY-SA 4.0",
+  "credit": "Commonists",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg",
+  "palette": [
+   {
+    "hex": "#797773",
+    "weight": 0.27
+   },
+   {
+    "hex": "#3a2f24",
+    "weight": 0.208
+   },
+   {
+    "hex": "#6a6761",
+    "weight": 0.206
+   },
+   {
+    "hex": "#4a3f34",
+    "weight": 0.151
+   },
+   {
+    "hex": "#5b544b",
+    "weight": 0.118
+   },
+   {
+    "hex": "#acaba9",
+    "weight": 0.046
+   }
+  ]
+ },
+ "little-dancer": {
+  "key": "[\"Little_Dancer_of_Fourteen_Years\",null,null,null,1917]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Little_Dancer_of_Fourteen_Years",
+  "file": "The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg",
+  "w": 924,
+  "h": 1280,
+  "license": "CC0",
+  "credit": "Edgar Degas",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg",
+  "palette": [
+   {
+    "hex": "#747371",
+    "weight": 0.223
+   },
+   {
+    "hex": "#5c5958",
+    "weight": 0.219
+   },
+   {
+    "hex": "#898784",
+    "weight": 0.219
+   },
+   {
+    "hex": "#a9a095",
+    "weight": 0.125
+   },
+   {
+    "hex": "#c8c9c9",
+    "weight": 0.118
+   },
+   {
+    "hex": "#4c2d1f",
+    "weight": 0.096
+   }
+  ]
+ },
+ "angel-of-the-north": {
+  "key": "[\"Angel_of_the_North\",null,null,true,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Angel_of_the_North",
+  "file": "Angel_of_the_North_2010.jpg",
+  "w": 1280,
+  "h": 960,
+  "license": "CC BY-SA 2.0",
+  "credit": "saw2th",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_of_the_North_2010.jpg",
+  "palette": [
+   {
+    "hex": "#4f70ad",
+    "weight": 0.207
+   },
+   {
+    "hex": "#405e90",
+    "weight": 0.187
+   },
+   {
+    "hex": "#9ba8ca",
+    "weight": 0.182
+   },
+   {
+    "hex": "#4c3124",
+    "weight": 0.162
+   },
+   {
+    "hex": "#6c8ec5",
+    "weight": 0.135
+   },
+   {
+    "hex": "#c3c0d4",
+    "weight": 0.127
+   }
+  ]
+ },
+ "kelpies": {
+  "key": "[\"The_Kelpies\",null,null,true,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/The_Kelpies",
+  "file": "The_Kelpies_at_The_Helix_in_Falkirk,_Scotland,_June_2014.jpg",
+  "w": 1280,
+  "h": 853,
+  "license": "CC BY 2.0",
+  "credit": "Steven Straiton",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk,_Scotland,_June_2014.jpg",
+  "palette": [
+   {
+    "hex": "#89919b",
+    "weight": 0.27
+   },
+   {
+    "hex": "#a8abb2",
+    "weight": 0.247
+   },
+   {
+    "hex": "#4e74a6",
+    "weight": 0.148
+   },
+   {
+    "hex": "#6c6f6f",
+    "weight": 0.129
+   },
+   {
+    "hex": "#44473b",
+    "weight": 0.108
+   },
+   {
+    "hex": "#cdcccc",
+    "weight": 0.099
+   }
+  ]
+ },
+ "paolozzi-newton": {
+  "key": "[\"Newton_(Paolozzi)\",null,null,true,2005]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Newton_(Paolozzi)",
+  "file": "Statue_of_Newton_(after_Paolozzi)_in_the_British_Library_courtyard_(13598958575).jpg",
+  "w": 1280,
+  "h": 864,
+  "license": "CC BY-SA 2.0",
+  "credit": "Loco Steve from Bromley , UK",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Newton_(after_Paolozzi)_in_the_British_Library_courtyard_(13598958575).jpg",
+  "palette": [
+   {
+    "hex": "#807669",
+    "weight": 0.25
+   },
+   {
+    "hex": "#413d39",
+    "weight": 0.207
+   },
+   {
+    "hex": "#9eb6cb",
+    "weight": 0.178
+   },
+   {
+    "hex": "#ccd9e5",
+    "weight": 0.176
+   },
+   {
+    "hex": "#b2c9dd",
+    "weight": 0.126
+   },
+   {
+    "hex": "#e7d4b8",
+    "weight": 0.062
+   }
+  ]
+ },
+ "benin-bronzes": {
+  "key": "[\"Benin_Bronzes\",null,null,null,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "file": "Benin_brass_plaque_03_(cropped).jpg",
+  "w": 919,
+  "h": 1280,
+  "license": "CC BY-SA 3.0",
+  "credit": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg",
+  "palette": [
+   {
+    "hex": "#523413",
+    "weight": 0.37
+   },
+   {
+    "hex": "#896032",
+    "weight": 0.339
+   },
+   {
+    "hex": "#bd8d57",
+    "weight": 0.195
+   },
+   {
+    "hex": "#dcb88f",
+    "weight": 0.057
+   },
+   {
+    "hex": "#f8dfbc",
+    "weight": 0.02
+   }
+  ]
+ },
+ "migrant-mother": {
+  "key": "[\"Migrant_Mother\",null,true,null,1965]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Migrant_Mother",
+  "file": "Lange-MigrantMother02.jpg",
+  "w": 985,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Dorothea Lange",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+  "palette": [
+   {
+    "hex": "#6b6b6b",
+    "weight": 0.211
+   },
+   {
+    "hex": "#292929",
+    "weight": 0.198
+   },
+   {
+    "hex": "#a7a7a7",
+    "weight": 0.184
+   },
+   {
+    "hex": "#868686",
+    "weight": 0.178
+   },
+   {
+    "hex": "#4a4a4a",
+    "weight": 0.176
+   },
+   {
+    "hex": "#cdcdcd",
+    "weight": 0.053
+   }
+  ]
+ },
+ "untitled-film-still-21": {
+  "key": "[\"Untitled_Film_Stills\",null,null,null,null]",
+  "hosted": false,
+  "reason": "article has no lead image",
+  "page": "https://en.wikipedia.org/wiki/Untitled_Film_Stills"
+ },
+ "sunflower-seeds": {
+  "key": "[\"Sunflower_Seeds_(artwork)\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)"
+ },
+ "cold-dark-matter": {
+  "key": "[\"Cold_Dark_Matter:_An_Exploded_View\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Cornelia_Parker"
+ },
+ "striding-arches": {
+  "key": "[null,\"Striding Arch sculpture by Andy Goldsworthy on Colt Hill - geograph.org.uk - 1009011.jpg\",null,true,null]",
+  "hosted": true,
+  "page": null,
+  "file": "Striding Arch sculpture by Andy Goldsworthy on Colt Hill - geograph.org.uk - 1009011.jpg",
+  "w": 640,
+  "h": 428,
+  "license": "CC BY-SA 2.0",
+  "credit": "Leslie Barrie",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Striding_Arch_sculpture_by_Andy_Goldsworthy_on_Colt_Hill_-_geograph.org.uk_-_1009011.jpg",
+  "palette": [
+   {
+    "hex": "#595722",
+    "weight": 0.245
+   },
+   {
+    "hex": "#9da4ad",
+    "weight": 0.232
+   },
+   {
+    "hex": "#7f8489",
+    "weight": 0.171
+   },
+   {
+    "hex": "#c1c5cb",
+    "weight": 0.145
+   },
+   {
+    "hex": "#895b35",
+    "weight": 0.145
+   },
+   {
+    "hex": "#2c2515",
+    "weight": 0.062
+   }
+  ]
+ },
+ "girl-with-balloon": {
+  "key": "[\"Girl_with_Balloon\",null,null,null,null]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Girl_with_Balloon"
+ },
+ "tar-beach": {
+  "key": "[\"Tar_Beach\",null,null,null,2024]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/Tar_Beach"
+ },
+ "bayeux-tapestry": {
+  "key": "[\"Bayeux_Tapestry\",null,null,null,null]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+  "file": "Odo_bayeux_tapestry.png",
+  "w": 1280,
+  "h": 928,
+  "license": "Public domain",
+  "credit": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
+  "palette": [
+   {
+    "hex": "#ede1b8",
+    "weight": 0.302
+   },
+   {
+    "hex": "#d2be9b",
+    "weight": 0.17
+   },
+   {
+    "hex": "#9c795b",
+    "weight": 0.152
+   },
+   {
+    "hex": "#7a524a",
+    "weight": 0.141
+   },
+   {
+    "hex": "#b49a7d",
+    "weight": 0.128
+   },
+   {
+    "hex": "#3b3a4e",
+    "weight": 0.108
+   }
+  ]
+ },
+ "surprised": {
+  "key": "[\"Tiger_in_a_Tropical_Storm\",null,null,null,1910]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Tiger_in_a_Tropical_Storm",
+  "file": "Surprised-Rousseau.jpg",
+  "w": 1280,
+  "h": 1023,
+  "license": "Public domain",
+  "credit": "Henri Rousseau",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surprised-Rousseau.jpg",
+  "palette": [
+   {
+    "hex": "#816727",
+    "weight": 0.244
+   },
+   {
+    "hex": "#595131",
+    "weight": 0.202
+   },
+   {
+    "hex": "#746643",
+    "weight": 0.171
+   },
+   {
+    "hex": "#63451e",
+    "weight": 0.148
+   },
+   {
+    "hex": "#2c2b1c",
+    "weight": 0.123
+   },
+   {
+    "hex": "#9d834f",
+    "weight": 0.112
+   }
+  ]
+ },
+ "movement-in-squares": {
+  "key": "[\"Bridget_Riley\",null,null,null,null]",
+  "hosted": false,
+  "reason": "maker still in UK copyright",
+  "page": "https://en.wikipedia.org/wiki/Bridget_Riley"
+ },
+ "the-snail": {
+  "key": "[\"The_Snail\",null,false,null,1954]",
+  "hosted": false,
+  "reason": "image is non-free (not on Commons)",
+  "page": "https://en.wikipedia.org/wiki/The_Snail"
+ },
+ "progress-of-a-soul": {
+  "key": "[null,\"Phoebe Anna Traquair - The Progress of a Soul- The Entrance - Google Art Project.jpg\",null,null,1936]",
+  "hosted": true,
+  "page": null,
+  "file": "Phoebe Anna Traquair - The Progress of a Soul- The Entrance - Google Art Project.jpg",
+  "w": 510,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Phoebe Anna Traquair (1852 - 1936) (Scottish) Details on Google Art Project",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoebe_Anna_Traquair_-_The_Progress_of_a_Soul-_The_Entrance_-_Google_Art_Project.jpg",
+  "palette": [
+   {
+    "hex": "#8e795b",
+    "weight": 0.213
+   },
+   {
+    "hex": "#70644f",
+    "weight": 0.194
+   },
+   {
+    "hex": "#a98f6a",
+    "weight": 0.178
+   },
+   {
+    "hex": "#60503b",
+    "weight": 0.16
+   },
+   {
+    "hex": "#c4ac7f",
+    "weight": 0.131
+   },
+   {
+    "hex": "#826442",
+    "weight": 0.124
+   }
+  ]
+ },
+ "mondrian": {
+  "key": "[\"Composition_with_Red,_Blue_and_Yellow\",null,null,null,1944]",
+  "hosted": true,
+  "page": "https://en.wikipedia.org/wiki/Composition_with_Red%2C_Blue_and_Yellow",
+  "file": "Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+  "w": 1262,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Piet Mondrian",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+  "palette": [
+   {
+    "hex": "#dc2b22",
+    "weight": 0.501
+   },
+   {
+    "hex": "#e9e8e7",
+    "weight": 0.24
+   },
+   {
+    "hex": "#173b57",
+    "weight": 0.109
+   },
+   {
+    "hex": "#ded5cd",
+    "weight": 0.098
+   },
+   {
+    "hex": "#8f8d8b",
+    "weight": 0.032
+   },
+   {
+    "hex": "#e3c89c",
+    "weight": 0.02
+   }
+  ]
+ },
+ "travelers-among-mountains": {
+  "key": "[null,\"Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg\",null,null,1030]",
+  "hosted": true,
+  "page": null,
+  "file": "Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
+  "w": 638,
+  "h": 1280,
+  "license": "Public domain",
+  "credit": "Fan Kuan",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+  "palette": [
+   {
+    "hex": "#423a31",
+    "weight": 0.313
+   },
+   {
+    "hex": "#524637",
+    "weight": 0.223
+   },
+   {
+    "hex": "#2e2928",
+    "weight": 0.197
+   },
+   {
+    "hex": "#62513b",
+    "weight": 0.133
+   },
+   {
+    "hex": "#735a3e",
+    "weight": 0.084
+   },
+   {
+    "hex": "#81623f",
+    "weight": 0.051
+   }
+  ]
+ }
+}
