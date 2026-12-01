@@ -267,6 +267,9 @@ for (const f of (await fs.readdir(MODEL_DIR).catch(() => [])).filter((n) => n.en
   }
 }
 
+// Pictures of in-copyright works, fetched by scripts/fetch-copyright-images.mjs
+const copyrightImages = JSON.parse(await fs.readFile(path.join(root, 'data/copyright-images.json'), 'utf8').catch(() => '{}'));
+
 const ids = new Set();
 const out = [];
 for (const work of works) {
@@ -287,16 +290,23 @@ for (const work of works) {
     await sleep(1500);
   }
 
-  const palette = img.hosted ? img.palette : (work.palette ?? ['#444444', '#888888', '#cccccc']).map((hex, i, a) => ({ hex, weight: +(1 / a.length).toFixed(3) }));
-  const { wiki, commons, host, palette: _p, ...rest } = work;
+  const own = !img.hosted && copyrightImages[work.id];
+  if (own && !own.palette) {
+    own.palette = await paletteOf(await fs.readFile(path.join(IMG_DIR, `${work.id}.webp`)));
+    await fs.writeFile(path.join(root, 'data/copyright-images.json'), JSON.stringify(copyrightImages, null, 1));
+  }
+  const palette = own ? own.palette : img.hosted ? img.palette : (work.palette ?? ['#444444', '#888888', '#cccccc']).map((hex, i, a) => ({ hex, weight: +(1 / a.length).toFixed(3) }));
+  const { wiki, commons, host, source, palette: _p, ...rest } = work;
+  const viewUrl = work.viewUrl ?? img.page ?? (wiki ? `https://en.wikipedia.org/wiki/${wiki}` : null);
   out.push({
     ...rest,
     ...(study[work.id] ?? {}),
     era: era(work.year),
     colours: coloursFromPalette(palette),
     palette: palette.map((p) => p.hex),
-    image: img.hosted ? { w: img.w, h: img.h, license: img.license, credit: img.credit, sourceUrl: img.sourceUrl } : null,
-    viewUrl: work.viewUrl ?? img.page ?? (wiki ? `https://en.wikipedia.org/wiki/${wiki}` : null),
+    image: img.hosted ? { w: img.w, h: img.h, license: img.license, credit: img.credit, sourceUrl: img.sourceUrl }
+      : own ? { w: own.w, h: own.h, copyright: true, sourceUrl: viewUrl } : null,
+    viewUrl,
   });
 }
 
@@ -307,4 +317,4 @@ for (const id of Object.keys(study)) if (!ids.has(id)) console.log(`Study notes 
 const noModel = out.filter((w) => study[w.id] && !(study[w.id].influencesModel && study[w.id].prompts.every((p) => p.model))).map((w) => w.id);
 if (noModel.length) console.log(`Model answers missing or incomplete for: ${noModel.join(', ')}`);
 const hosted = out.filter((w) => w.image).length;
-console.log(`\n${out.length} works: ${hosted} with images, ${out.length - hosted} link-out cards -> ${path.relative(root, OUT)}`);
+console.log(`\n${out.length} works: ${hosted} with images, ${out.length - hosted} without a picture (hidden) -> ${path.relative(root, OUT)}`);

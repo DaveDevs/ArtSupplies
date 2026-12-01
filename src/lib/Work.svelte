@@ -50,8 +50,9 @@
         {#key work.id}
           <img src={imgSrc(work)} alt="{work.title} by {work.artist}" width={work.image.w} height={work.image.h} />
         {/key}
-        {#if work.image.local}
-          <p class="credit">In copyright. Shown on this computer only, for personal study; not part of the published site.</p>
+        {#if work.image.copyright}
+          <p class="credit">© {work.artist}{work.died ? ' estate' : ''} or the rights holder. Shown at reduced size for study, criticism and review.
+            {#if work.image.sourceUrl}<a href={work.image.sourceUrl} target="_blank" rel="noopener">Source ↗</a>{/if}</p>
         {:else}
         <p class="credit">Image: <a href={work.image.sourceUrl} target="_blank" rel="noopener">{work.image.credit || 'Wikimedia Commons'}</a> · {work.image.license}</p>
         {/if}

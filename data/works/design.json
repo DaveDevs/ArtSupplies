@@ -93,7 +93,9 @@
    "Find the vanishing point. What effect does the extreme perspective have?",
    "How has Cassandre simplified the train into shapes? What has been left out?",
    "How is the lettering built into the layout rather than added on top?"
-  ]
+  ],
+  "viewUrl": "https://www.moma.org/collection/works/105963",
+  "source": "https://www.moma.org/media/W1siZiIsIjU4OTE1NiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDE1MzZ4MTUzNlx1MDAzZSJdXQ.jpg?sha=02031053bf79a538"
  },
  {
   "id": "scher-noise-funk",
@@ -144,7 +146,9 @@
    "How does the lettering create rhythm and a sense of sound?",
    "Why do you think Scher used so few colours? How does yellow affect the impact?",
    "Who is the target audience, and how can you tell?"
-  ]
+  ],
+  "viewUrl": "https://www.moma.org/collection/works/8840",
+  "source": "https://www.moma.org/media/W1siZiIsIjUxNDA0OCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDE1MzZ4MTUzNlx1MDAzZSJdXQ.jpg?sha=6bbdb6593b977b45"
  },
  {
   "id": "moulin-rouge",
@@ -1143,7 +1147,6 @@
    "Dreams"
   ],
   "wiki": "Saul_Bass",
-  "local": "commons:Vertigomovie restoration.jpg",
   "palette": [
    "#e2531f",
    "#111111",
@@ -1154,7 +1157,8 @@
    "How does the spiral communicate the idea of the film?",
    "How do the hand-cut lettering and the imagery work together in the layout?",
    "Why use only three colours? How does that affect visual impact?"
-  ]
+  ],
+  "source": "commons:Vertigomovie restoration.jpg"
  },
  {
   "id": "chang-bracelet",
@@ -1260,7 +1264,9 @@
    "How has new technology made a form that couldn't be sewn?",
    "How wearable is it? Who is it for?",
    "What were the designer's sources of inspiration?"
-  ]
+  ],
+  "viewUrl": "https://www.irisvanherpen.com/collections/capriole",
+  "source": "https://www.irisvanherpen.com/_uploaded/capriole-collectie/irisvanherpencapriole-0887-LRG.jpg"
  },
  {
   "id": "glasgow-toile",
@@ -1313,6 +1319,8 @@
    "What do you notice first, and what do you notice second?",
    "How has a historical style been used to say something about today?",
    "Who is the target market for wallpaper like this?"
-  ]
+  ],
+  "viewUrl": "https://www.artic.edu/collection?q=Glasgow%20Toile%20Timorous%20Beasties",
+  "source": "https://www.artic.edu/iiif/2/50e163e6-557c-9f2c-1452-93b96711745b/full/843,/0/default.jpg"
  }
 ]
