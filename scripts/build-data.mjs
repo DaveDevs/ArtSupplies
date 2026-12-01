@@ -216,7 +216,7 @@ await fs.mkdir(path.dirname(OUT), { recursive: true });
 // data/study/*.md, one block per work:
 //   ## work-id
 //   dig: a research question            (repeatable)
-//   n4: / n5: / h: / ah:  a making task for that level
+//   make1: ... make4:  making tasks, from quickest (1) to biggest (4)
 //   Colour: National 5 statement || Higher statement     (any SQA prompt as the label)
 //   Influences: social, cultural and other influences
 const STUDY_DIR = path.join(root, 'data/study');
@@ -231,7 +231,7 @@ for (const f of (await fs.readdir(STUDY_DIR).catch(() => [])).filter((n) => n.en
     const [, label, text] = m;
     const key = label.toLowerCase();
     if (key === 'dig') cur.dig.push(text);
-    else if (['n4', 'n5', 'h', 'ah'].includes(key)) cur.tasks[key] = text;
+    else if (/^make[1-4]$/.test(key)) cur.tasks[key.slice(4)] = text;
     else if (key === 'influences') cur.influences = text;
     else { const [n5, higher] = text.split('||').map((t) => t.trim()); cur.prompts.push({ label, n5, higher: higher ?? n5 }); }
   }

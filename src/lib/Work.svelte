@@ -4,7 +4,8 @@
 
   let { work } = $props();
   let level = $state('n5');
-  const LEVELS = [['n4', 'National 4'], ['n5', 'National 5'], ['h', 'Higher'], ['ah', 'Advanced Higher']];
+  // Making tasks, from quickest to biggest. The names describe the size of the job, not a course level.
+  const STEPS = [['1', 'Quick start'], ['2', 'Build on it'], ['3', 'Push further'], ['4', 'Big project']];
   const routes = $derived(threads(work));
   const near = $derived(closest(work));
   const far = $derived(opposites(work));
@@ -123,10 +124,15 @@
   {#if work.tasks && Object.keys(work.tasks).length}
     <section class="make">
       <h2>Make</h2>
-      <p class="hint">Things to try on your own in the art room. Pick your level, or stretch to the next one.</p>
+      <p class="hint">Things to try on your own in the art room. Start anywhere: the dots show how big each job is.</p>
       <div class="cards">
-        {#each LEVELS as [key, name]}
-          {#if work.tasks[key]}<div class="card"><h3>{name}</h3><p>{work.tasks[key]}</p></div>{/if}
+        {#each STEPS as [key, name], i}
+          {#if work.tasks[key]}
+            <div class="card">
+              <h3><span class="dots" aria-hidden="true">{#each STEPS as _, j}<i class:on={j <= i}></i>{/each}</span>{name}</h3>
+              <p>{work.tasks[key]}</p>
+            </div>
+          {/if}
         {/each}
       </div>
     </section>
@@ -208,6 +214,9 @@
   .www dd { margin: 0; font-family: var(--serif); font-size: 1.02rem; line-height: 1.5; color: var(--ink); }
   .model .mark { margin-top: 12px; font-size: .8rem; color: var(--dim); line-height: 1.4; }
   .model .mark b { color: var(--accent); }
+  .dots { display: inline-flex; gap: 3px; margin-right: 8px; vertical-align: middle; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--accent); }
+  .dots i.on { background: var(--accent); }
   .card.infl { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .guide[data-level='n5'] .lvl.higher, .guide[data-level='higher'] .lvl.n5 { display: none; }
   .next { max-width: 1400px; margin: 54px auto 0; }
