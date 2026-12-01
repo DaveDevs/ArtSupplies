@@ -237,6 +237,25 @@ for (const f of (await fs.readdir(STUDY_DIR).catch(() => [])).filter((n) => n.en
   }
 }
 
+// --- model answers ----------------------------------------------------------
+// data/models/*.md, same layout as the study notes. Each line answers the prompt
+// with the same label:   Colour: National 5 answer || Higher answer
+const MODEL_DIR = path.join(root, 'data/models');
+for (const f of (await fs.readdir(MODEL_DIR).catch(() => [])).filter((n) => n.endsWith('.md')).sort()) {
+  let cur = null, id = null;
+  for (const raw of (await fs.readFile(path.join(MODEL_DIR, f), 'utf8')).split('\n')) {
+    const line = raw.trim();
+    if (line.startsWith('## ')) { id = line.slice(3).trim(); cur = study[id]; if (!cur) console.log(`Model answers for unknown work: ${id}`); continue; }
+    const m = line.match(/^([^:]{1,40}):\s*(.+)$/);
+    if (!cur || !m) continue;
+    const [n5, higher] = m[2].split('||').map((t) => t.trim());
+    if (m[1].toLowerCase() === 'influences') { cur.influencesModel = { n5, higher: higher ?? n5 }; continue; }
+    const prompt = cur.prompts.find((p) => p.label === m[1]);
+    if (prompt) prompt.model = { n5, higher: higher ?? n5 };
+    else console.log(`${id}: no prompt called "${m[1]}"`);
+  }
+}
+
 const ids = new Set();
 const out = [];
 for (const work of works) {
@@ -274,5 +293,7 @@ await fs.writeFile(OUT, JSON.stringify(out));
 const noStudy = out.filter((w) => !study[w.id]).map((w) => w.id);
 if (noStudy.length) console.log(`No study notes yet for: ${noStudy.join(', ')}`);
 for (const id of Object.keys(study)) if (!ids.has(id)) console.log(`Study notes for unknown work: ${id}`);
+const noModel = out.filter((w) => study[w.id] && !(study[w.id].influencesModel && study[w.id].prompts.every((p) => p.model))).map((w) => w.id);
+if (noModel.length) console.log(`Model answers missing or incomplete for: ${noModel.join(', ')}`);
 const hosted = out.filter((w) => w.image).length;
 console.log(`\n${out.length} works: ${hosted} with images, ${out.length - hosted} link-out cards -> ${path.relative(root, OUT)}`);

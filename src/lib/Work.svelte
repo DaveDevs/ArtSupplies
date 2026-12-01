@@ -24,6 +24,15 @@
   const why = (list) => list.slice(0, 3).map((s) => s.value).join(' · ');
 </script>
 
+{#snippet model(m)}
+  {#key work.id}
+    <details class="model">
+      <summary>Model answer</summary>
+      <p class="lvl n5">{m.n5}</p><p class="lvl higher">{m.higher}</p>
+    </details>
+  {/key}
+{/snippet}
+
 <article class="work" style:--c0={work.palette[0]} style:--c1={work.palette[1] ?? work.palette[0]} style:--c2={work.palette[2] ?? work.palette[0]}>
   <section class="hero">
     <div class="picture">
@@ -85,14 +94,16 @@
       <p class="hint">
         {#if level === 'n5'}The exam prompts that suit this piece best. At National 5 you <b>comment</b>: say what you see, then what effect it has.
         {:else}The exam prompts that suit this piece best. At Higher you <b>analyse</b>: explain how and why it works, and link it to the influences on the maker.{/if}
-        These are starting notes, not finished answers.
+        Try writing your own answer before you reveal the model one.
       </p>
       <div class="cards">
         {#each work.prompts as p}
-          <div class="card"><h3>{p.label}</h3><p class="lvl n5">{p.n5}</p><p class="lvl higher">{p.higher}</p></div>
+          <div class="card"><h3>{p.label}</h3><p class="lvl n5">{p.n5}</p><p class="lvl higher">{p.higher}</p>
+            {#if p.model}{@render model(p.model)}{/if}</div>
         {/each}
         {#if work.influences}
-          <div class="card infl"><h3>{level === 'n5' ? 'Influences' : 'Social, cultural and other influences'}</h3><p>{work.influences}</p></div>
+          <div class="card infl"><h3>{level === 'n5' ? 'Influences' : 'Social, cultural and other influences'}</h3><p>{work.influences}</p>
+            {#if work.influencesModel}{@render model(work.influencesModel)}{/if}</div>
         {/if}
       </div>
     </section>
@@ -175,6 +186,13 @@
   .card { background: #ffffff0d; border: 1px solid #ffffff14; border-radius: 10px; padding: 16px 20px; backdrop-filter: blur(6px); }
   .card h3 { margin: 0 0 8px; font: 600 .72rem var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); display: block; }
   .card p { margin: 0; line-height: 1.55; font-size: .96rem; }
+  .model { margin-top: 12px; border-top: 1px dashed #ffffff26; padding-top: 10px; }
+  .model summary { cursor: pointer; font-size: .82rem; font-weight: 600; color: var(--accent); list-style: none; display: inline-flex; align-items: center; gap: 6px; }
+  .model summary::-webkit-details-marker { display: none; }
+  .model summary::before { content: '+'; display: inline-grid; place-content: center; width: 18px; height: 18px; border: 1px solid currentColor; border-radius: 50%; font-weight: 400; }
+  .model[open] summary::before { content: '–'; }
+  .model[open] summary::after { content: ' (hide)'; font-weight: 400; color: var(--dim); }
+  .model p { margin-top: 10px; font-family: var(--serif); font-size: 1.02rem; line-height: 1.6; }
   .card.infl { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .guide[data-level='n5'] .lvl.higher, .guide[data-level='higher'] .lvl.n5 { display: none; }
   .next { max-width: 1400px; margin: 54px auto 0; }
@@ -196,6 +214,8 @@
     .picture img { box-shadow: none; max-height: 45vh; animation: none; }
     .think > div, .card { border: 1px solid #999; background: none; break-inside: avoid; }
     .tabs { display: none; }
+    .model:not([open]) { display: none; }
+    .model summary { color: #000; }
     .guide[data-level] .lvl { display: block !important; }
     .lvl.n5::before { content: 'National 5: '; font-weight: 700; }
     .lvl.higher::before { content: 'Higher: '; font-weight: 700; }
