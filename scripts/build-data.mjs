@@ -239,8 +239,18 @@ for (const f of (await fs.readdir(STUDY_DIR).catch(() => [])).filter((n) => n.en
 
 // --- model answers ----------------------------------------------------------
 // data/models/*.md, same layout as the study notes. Each line answers the prompt
-// with the same label:   Colour: National 5 answer || Higher answer
+// with the same label. Every answer is ONE point worth one mark, in three parts:
+//   Colour: what | where | why || what | where | why        (National 5 || Higher)
+//   what  = the point being made
+//   where = the specific part of the work that shows it
+//   why   = the effect: on impact or understanding, or (design) on function,
+//           effectiveness or target market
 const MODEL_DIR = path.join(root, 'data/models');
+const parts = (text, where) => {
+  const [what, at, why] = (text ?? '').split(' | ').map((t) => t.trim());
+  if (!what || !at || !why) console.log(`${where}: needs "what | where | why"`);
+  return { what, where: at, why };
+};
 for (const f of (await fs.readdir(MODEL_DIR).catch(() => [])).filter((n) => n.endsWith('.md')).sort()) {
   let cur = null, id = null;
   for (const raw of (await fs.readFile(path.join(MODEL_DIR, f), 'utf8')).split('\n')) {
@@ -248,10 +258,11 @@ for (const f of (await fs.readdir(MODEL_DIR).catch(() => [])).filter((n) => n.en
     if (line.startsWith('## ')) { id = line.slice(3).trim(); cur = study[id]; if (!cur) console.log(`Model answers for unknown work: ${id}`); continue; }
     const m = line.match(/^([^:]{1,40}):\s*(.+)$/);
     if (!cur || !m) continue;
-    const [n5, higher] = m[2].split('||').map((t) => t.trim());
-    if (m[1].toLowerCase() === 'influences') { cur.influencesModel = { n5, higher: higher ?? n5 }; continue; }
+    const [n5, higher] = m[2].split('||');
+    const model = { n5: parts(n5, `${id} / ${m[1]} (N5)`), higher: parts(higher, `${id} / ${m[1]} (Higher)`) };
+    if (m[1].toLowerCase() === 'influences') { cur.influencesModel = model; continue; }
     const prompt = cur.prompts.find((p) => p.label === m[1]);
-    if (prompt) prompt.model = { n5, higher: higher ?? n5 };
+    if (prompt) prompt.model = model;
     else console.log(`${id}: no prompt called "${m[1]}"`);
   }
 }

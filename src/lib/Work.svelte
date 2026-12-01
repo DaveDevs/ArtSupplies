@@ -24,11 +24,21 @@
   const why = (list) => list.slice(0, 3).map((s) => s.value).join(' · ');
 </script>
 
+{#snippet answer(a)}
+  <dl class="www">
+    <dt>What</dt><dd>{a.what}</dd>
+    <dt>Where</dt><dd>{a.where}</dd>
+    <dt>Why</dt><dd>{a.why}</dd>
+  </dl>
+{/snippet}
+
 {#snippet model(m)}
   {#key work.id}
     <details class="model">
       <summary>Model answer</summary>
-      <p class="lvl n5">{m.n5}</p><p class="lvl higher">{m.higher}</p>
+      <div class="lvl n5">{@render answer(m.n5)}</div>
+      <div class="lvl higher">{@render answer(m.higher)}</div>
+      <p class="mark"><b>1 mark.</b> A point earns its mark when it says <em>what</em>, shows <em>where</em> and explains <em>why</em>.</p>
     </details>
   {/key}
 {/snippet}
@@ -94,7 +104,7 @@
       <p class="hint">
         {#if level === 'n5'}The exam prompts that suit this piece best. At National 5 you <b>comment</b>: say what you see, then what effect it has.
         {:else}The exam prompts that suit this piece best. At Higher you <b>analyse</b>: explain how and why it works, and link it to the influences on the maker.{/if}
-        Try writing your own answer before you reveal the model one.
+        Try your own answer first. Each model answer shows one point worth 1 mark; in the exam you need several for each prompt.
       </p>
       <div class="cards">
         {#each work.prompts as p}
@@ -192,7 +202,11 @@
   .model summary::before { content: '+'; display: inline-grid; place-content: center; width: 18px; height: 18px; border: 1px solid currentColor; border-radius: 50%; font-weight: 400; }
   .model[open] summary::before { content: '–'; }
   .model[open] summary::after { content: ' (hide)'; font-weight: 400; color: var(--dim); }
-  .model p { margin-top: 10px; font-family: var(--serif); font-size: 1.02rem; line-height: 1.6; }
+  .www { display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; margin: 12px 0 0; font-size: .96rem; }
+  .www dt { font: 700 .66rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: #1a1405; background: var(--accent); border-radius: 4px; padding: 3px 7px; align-self: start; margin-top: 3px; text-align: center; }
+  .www dd { margin: 0; font-family: var(--serif); font-size: 1.02rem; line-height: 1.5; color: var(--ink); }
+  .model .mark { margin-top: 12px; font-size: .8rem; color: var(--dim); line-height: 1.4; }
+  .model .mark b { color: var(--accent); }
   .card.infl { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .guide[data-level='n5'] .lvl.higher, .guide[data-level='higher'] .lvl.n5 { display: none; }
   .next { max-width: 1400px; margin: 54px auto 0; }
@@ -216,6 +230,8 @@
     .tabs { display: none; }
     .model:not([open]) { display: none; }
     .model summary { color: #000; }
+    .www dt { background: none; border: 1px solid #000; color: #000; }
+    div.lvl.n5::before, div.lvl.higher::before { display: block; margin-top: 8px; }
     .guide[data-level] .lvl { display: block !important; }
     .lvl.n5::before { content: 'National 5: '; font-weight: 700; }
     .lvl.higher::before { content: 'Higher: '; font-weight: 700; }
