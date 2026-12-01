@@ -621,7 +621,9 @@
    "How does the thick, rough paint suggest the weather?",
    "How has a limited range of colour been used to create atmosphere?",
    "What can you tell about the artist's working methods from the surface?"
-  ]
+  ],
+  "viewUrl": "https://artuk.org/discover/artworks/catterline-in-winter-211283",
+  "source": "https://d3d00swyhr67nd.cloudfront.net/w944h944/collection/NGS/NGS/NGS_NGS_GMA_888-001.jpg"
  },
  {
   "id": "heroic-dosser",
@@ -674,7 +676,9 @@
    "How does the low viewpoint change how we see this man?",
    "How has strong tone been used to exaggerate form and muscle?",
    "Why call someone society ignores 'heroic'?"
-  ]
+  ],
+  "viewUrl": "https://www.nationalgalleries.org/art-and-artists/613",
+  "source": "https://d3d00swyhr67nd.cloudfront.net/w944h944/collection/NGS/NGS/NGS_NGS_GMA_3460-001.jpg"
  },
  {
   "id": "propped",
@@ -724,7 +728,9 @@
    "How does the scale and the viewpoint from below affect you?",
    "Look at the range of colours used for skin. How many can you find?",
    "How does this challenge the way women's bodies are usually shown?"
-  ]
+  ],
+  "viewUrl": "https://www.sothebys.com/en/auctions/ecatalogue/2018/history-of-now-collection-david-teiger-l18623/lot.6.html",
+  "source": "https://sothebys-brightspot.s3.amazonaws.com/dotcom/b1/27/a6/99414e5017005dfa2aba158ead2c25d36fcd061adfd3574527996a6ccb/912l18623-9t43l-wall.jpg"
  },
  {
   "id": "cakes",
@@ -776,7 +782,9 @@
    "How has thick paint been used to imitate the subject matter itself?",
    "What colours can you find in the shadows?",
    "How does repetition affect the composition?"
-  ]
+  ],
+  "viewUrl": "https://www.nga.gov/artworks/72040-cakes",
+  "source": "https://api.nga.gov/iiif/c99cf3d3-ca11-47df-98c0-4e232b861286/full/!1200,1200/0/default.jpg"
  },
  {
   "id": "marilyn-diptych",
@@ -1550,7 +1558,6 @@
    "City"
   ],
   "wiki": "Untitled_Film_Stills",
-  "local": "en:Untitled Film Still 21 (Cindy Sherman photograph).jpg",
   "palette": [
    "#1b1b1b",
    "#6f6f6f",
@@ -1562,7 +1569,8 @@
    "What story do you imagine is happening just outside the frame?",
    "How do the low viewpoint and the tall buildings affect the mood?",
    "Is this a self-portrait if she is playing someone else?"
-  ]
+  ],
+  "source": "en:Untitled Film Still 21 (Cindy Sherman photograph).jpg"
  },
  {
   "id": "sunflower-seeds",
@@ -1657,7 +1665,7 @@
    "Conflict"
   ],
   "where": "Tate",
-  "viewUrl": "https://en.wikipedia.org/wiki/Cold_Dark_Matter:_An_Exploded_View",
+  "viewUrl": "https://www.tate.org.uk/art/artworks/parker-cold-dark-matter-an-exploded-view-t06949",
   "palette": [
    "#0f0f10",
    "#5a4630",
@@ -1669,7 +1677,8 @@
    "How important are the shadows and the lighting to the work?",
    "What does a garden shed stand for? Why destroy one?",
    "How do you feel walking around something that seems to be mid-explosion?"
-  ]
+  ],
+  "source": "https://media.tate.org.uk/art/images/work/T/T06/T06949_9.jpg"
  },
  {
   "id": "striding-arches",
@@ -2011,7 +2020,6 @@
    "Geometry"
   ],
   "wiki": "Bridget_Riley",
-  "local": "en:Riley, Movement in Squares.jpg",
   "palette": [
    "#0b0b0b",
    "#f5f5f2",
@@ -2023,7 +2031,8 @@
    "Where does the surface seem to bend? How has that been done with flat shapes?",
    "How does it feel to look at for a long time?",
    "Why might black and white be more powerful here than colour?"
-  ]
+  ],
+  "source": "en:Riley, Movement in Squares.jpg"
  },
  {
   "id": "the-snail",

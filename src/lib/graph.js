@@ -1,6 +1,7 @@
-import works from '../generated/catalogue.json';
+import catalogue from '../generated/catalogue.json';
 
-export { works };
+// Rule: a work is only listed if we can show a picture of it.
+export const works = catalogue.filter((w) => w.image);
 export const byId = new Map(works.map((w) => [w.id, w]));
 
 // The properties pupils can travel along. `key` is a field on each work;
@@ -21,7 +22,7 @@ export const FACETS = [
   { key: 'artist', label: 'Maker' },
 ];
 
-export const imgSrc = (w, thumb) => `${w.image.local ? 'img-local' : 'img'}/${w.id}${thumb ? '-t' : ''}.webp`;
+export const imgSrc = (w, thumb) => `img/${w.id}${thumb ? '-t' : ''}.webp`;
 
 export const valuesOf = (work, key) => [work[key]].flat().filter(Boolean);
 
