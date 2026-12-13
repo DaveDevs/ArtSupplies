@@ -292,7 +292,7 @@ for (const work of works) {
 
   const own = !img.hosted && copyrightImages[work.id];
   if (own && !own.palette) {
-    own.palette = await paletteOf(await fs.readFile(path.join(IMG_DIR, `${work.id}.webp`)));
+    own.palette = await paletteOf(await fs.readFile(path.join(root, 'local/img', `${work.id}.webp`)));
     await fs.writeFile(path.join(root, 'data/copyright-images.json'), JSON.stringify(copyrightImages, null, 1));
   }
   const palette = own ? own.palette : img.hosted ? img.palette : (work.palette ?? ['#444444', '#888888', '#cccccc']).map((hex, i, a) => ({ hex, weight: +(1 / a.length).toFixed(3) }));
@@ -305,7 +305,9 @@ for (const work of works) {
     colours: coloursFromPalette(palette),
     palette: palette.map((p) => p.hex),
     image: img.hosted ? { w: img.w, h: img.h, license: img.license, credit: img.credit, sourceUrl: img.sourceUrl }
-      : own ? { w: own.w, h: own.h, copyright: true, sourceUrl: viewUrl } : null,
+      : null,
+    // In-copyright picture kept on this computer only (local/img); never published.
+    localImage: own ? { w: own.w, h: own.h } : null,
     viewUrl,
   });
 }
@@ -317,4 +319,5 @@ for (const id of Object.keys(study)) if (!ids.has(id)) console.log(`Study notes 
 const noModel = out.filter((w) => study[w.id] && !(study[w.id].influencesModel && study[w.id].prompts.every((p) => p.model))).map((w) => w.id);
 if (noModel.length) console.log(`Model answers missing or incomplete for: ${noModel.join(', ')}`);
 const hosted = out.filter((w) => w.image).length;
-console.log(`\n${out.length} works: ${hosted} with images, ${out.length - hosted} without a picture (hidden) -> ${path.relative(root, OUT)}`);
+const localOnly = out.filter((w) => w.localImage).length;
+console.log(`\n${out.length} works: ${hosted} with images, ${localOnly} with a picture on this computer only, ${out.length - hosted - localOnly} with none -> ${path.relative(root, OUT)}`);

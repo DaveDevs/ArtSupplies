@@ -1,5 +1,13 @@
 import catalogue from '../generated/catalogue.json';
 
+// On your own computer only (npm run dev): show the in-copyright pictures kept
+// in local/img. They are never part of the published site.
+if (import.meta.env.DEV) {
+  for (const w of catalogue) {
+    if (!w.image && w.localImage) w.image = { ...w.localImage, local: true, sourceUrl: w.viewUrl };
+  }
+}
+
 // Rule: a work is only listed if we can show a picture of it.
 export const works = catalogue.filter((w) => w.image);
 export const byId = new Map(works.map((w) => [w.id, w]));
@@ -22,7 +30,7 @@ export const FACETS = [
   { key: 'artist', label: 'Maker' },
 ];
 
-export const imgSrc = (w, thumb) => `img/${w.id}${thumb ? '-t' : ''}.webp`;
+export const imgSrc = (w, thumb) => `${w.image.local ? 'img-local' : 'img'}/${w.id}${thumb ? '-t' : ''}.webp`;
 
 export const valuesOf = (work, key) => [work[key]].flat().filter(Boolean);
 

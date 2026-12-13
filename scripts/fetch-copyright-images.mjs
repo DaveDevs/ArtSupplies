@@ -1,6 +1,6 @@
 // Fetches pictures of in-copyright works that Wikimedia Commons cannot host.
-// They are published at a modest size (max 1000px) with a credit and a link to
-// the source, for study, criticism and review. Sizes are recorded in
+// PERSONAL USE ONLY: they are saved to local/img, which git ignores and the
+// build never copies, so they are never published. Sizes are recorded in
 // data/copyright-images.json so the catalogue build knows about them.
 //
 //   npm run data:copyright      then      npm run data
@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = path.join(root, 'public/img');
+const DIR = path.join(root, 'local/img');
 const UA = 'ArtCatalogueBuilder/0.1 (static educational site build script)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -65,4 +65,4 @@ for (const w of works) {
   await fs.writeFile(indexFile, JSON.stringify(index, null, 1));
   await sleep(1500);
 }
-console.log(`\n${Object.keys(index).length} in-copyright pictures in public/img`);
+console.log(`\n${Object.keys(index).length} in-copyright pictures in local/img (this computer only)`);
